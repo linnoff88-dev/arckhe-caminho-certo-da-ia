@@ -4,22 +4,22 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="caminho-certo-da-ia" name="inema-course"/>
-<title>Módulo 2.2 · Habilidades de relação e caráter | O Caminho Certo da IA</title>
+<meta content="caminho-certo-da-ia" name="ARCKHÉ-course"/>
+<title>MÃ³dulo 2.2 Â· Habilidades de relaÃ§Ã£o e carÃ¡ter | O Caminho Certo da IA</title>
 <!-- ===== MANIFESTO DO CURSO (erro #28) ===== -->
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "caminho-certo-da-ia",
   "courseTitle": "O Caminho Certo da IA",
   "tracks": [
     { "n": "1", "slug": "trilha1", "title": "Alavancar com IA", "color": "emerald",
       "modules": [
-        { "id": "1-1", "slug": "modulo-1-1", "title": "Usar IA como ofício", "topics": 7, "href": "curso/trilha1/modulo-1-1.html" }
+        { "id": "1-1", "slug": "modulo-1-1", "title": "Usar IA como ofÃ­cio", "topics": 7, "href": "curso/trilha1/modulo-1-1.html" }
       ] },
-    { "n": "2", "slug": "trilha2", "title": "Ser insubstituível", "color": "blue",
+    { "n": "2", "slug": "trilha2", "title": "Ser insubstituÃ­vel", "color": "blue",
       "modules": [
         { "id": "2-1", "slug": "modulo-2-1", "title": "Habilidades de mente", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "slug": "modulo-2-2", "title": "Habilidades de relação e caráter", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" }
+        { "id": "2-2", "slug": "modulo-2-2", "title": "Habilidades de relaÃ§Ã£o e carÃ¡ter", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" }
       ] }
   ]
 }
@@ -29,22 +29,22 @@
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--inema-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
       var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -67,7 +67,7 @@
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
     section[id^="topico-"] { scroll-margin-top: 5rem; }
-    [data-inema-topic] { scroll-margin-top: 5rem; }
+    [data-ARCKHÉ-topic] { scroll-margin-top: 5rem; }
 
     html:not(.dark) body { background-color: #f8fafc; }
     html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
@@ -116,31 +116,31 @@
     }
     @media (prefers-reduced-motion: reduce) { .wf-a { animation: none !important; } }
   </style>
-<link href="https://inematds.github.io/caminho-certo-da-ia/curso/trilha2/modulo-2-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/caminho-certo-da-ia/en/curso/trilha2/modulo-2-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/caminho-certo-da-ia/es/curso/trilha2/modulo-2-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
-<a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-blue-600 focus:text-white focus:rounded-lg" href="#conteudo">Pular para o conteúdo</a>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-blue-600 focus:text-white focus:rounded-lg" href="#conteudo">Pular para o conteÃºdo</a>
 <!-- ===== NAV ===== -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-primary hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">🧭</span>
+<span class="text-2xl">ðŸ§­</span>
 <span class="font-bold text-lg hidden sm:inline">O Caminho Certo da IA</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
 <span class="sm:hidden">T1</span><span class="hidden sm:inline">Alavancar com IA</span>
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
-<span class="sm:hidden">T2</span><span class="hidden sm:inline">Ser insubstituível</span>
+<span class="sm:hidden">T2</span><span class="hidden sm:inline">Ser insubstituÃ­vel</span>
 </a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button">
-<span aria-hidden="true">◷</span><span>Minha jornada</span>
-<span aria-hidden="true" class="inema-journey-badge hidden"></span>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button">
+<span aria-hidden="true">â—·</span><span>Minha jornada</span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span>
 </button>
 <button aria-label="Alternar tema claro/escuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -151,262 +151,262 @@
 </div>
 </nav>
 <!-- ===== BREADCRUMB ===== -->
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaÃ§Ã£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-blue-400" href="../../index.html">Início</a><span>/</span>
+<a class="hover:text-blue-400" href="../../index.html">InÃ­cio</a><span>/</span>
 <a class="hover:text-blue-400" href="index.html">Trilha 2</a><span>/</span>
-<span class="text-blue-400">Módulo 2.2</span>
+<span class="text-blue-400">MÃ³dulo 2.2</span>
 </div>
 </nav>
-<!-- ===== HEADER DO MÓDULO ===== -->
-<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-inema-module="2-2" data-inema-track="2">
+<!-- ===== HEADER DO MÃ“DULO ===== -->
+<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="2-2" data-ARCKHÉ-track="2">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">🤝 Habilidades de relação e caráter</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">As seis habilidades que a máquina não <em>sente</em>: empatia genuína, conexão humana, vontade e propósito, lidar com incerteza, aprender a aprender e coragem ética. Quanto mais digital o mundo, mais valiosas elas ficam — e o WEF confirma isso.</p>
+<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÃ“DULO 2.2</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ¤ Habilidades de relaÃ§Ã£o e carÃ¡ter</h1>
+<p class="text-lg text-neutral-400 max-w-3xl">As seis habilidades que a mÃ¡quina nÃ£o <em>sente</em>: empatia genuÃ­na, conexÃ£o humana, vontade e propÃ³sito, lidar com incerteza, aprender a aprender e coragem Ã©tica. Quanto mais digital o mundo, mais valiosas elas ficam â€” e o WEF confirma isso.</p>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">TÃ³picos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~90</div><div class="text-xs text-neutral-400">Minutos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Essencial</div><div class="text-xs text-neutral-400">Nível</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Caráter</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Essencial</div><div class="text-xs text-neutral-400">NÃ­vel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">CarÃ¡ter</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progresso do módulo 2.2" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-inema-meter="modulo:2-2" role="progressbar">
+<div aria-label="Progresso do mÃ³dulo 2.2" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-ARCKHÉ-meter="modulo:2-2" role="progressbar">
 <div class="flex items-center justify-between text-sm mb-1">
-<span class="inema-meter-label text-neutral-400" data-inema-meter-frac="">0 de 6</span>
-<span class="text-blue-400 font-semibold" data-inema-meter-pct="">0%</span>
+<span class="ARCKHÉ-meter-label text-neutral-400" data-ARCKHÉ-meter-frac="">0 de 6</span>
+<span class="text-blue-400 font-semibold" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar h-2 rounded-full bg-dark-700 overflow-hidden"><div class="inema-bar__fill h-full rounded-full bg-blue-500" data-inema-meter-fill="" style="width:0%"></div></div>
+<div class="ARCKHÉ-bar h-2 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHÉ-bar__fill h-full rounded-full bg-blue-500" data-ARCKHÉ-meter-fill="" style="width:0%"></div></div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[220px_1fr] lg:gap-10">
 <!-- ===== TOC sticky ===== -->
-<nav aria-label="Índice da página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-2">Seção <span class="inema-toc-pos" data-inema-section-counter="">1</span> de 6</p>
+<nav aria-label="Ãndice da pÃ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-2">SeÃ§Ã£o <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter="">1</span> de 6</p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-1">1. Empatia genuína</a></li>
-<li><a class="inema-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-2">2. Conexão humana</a></li>
-<li><a class="inema-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-3">3. Vontade e propósito</a></li>
-<li><a class="inema-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-4">4. Lidar com incerteza</a></li>
-<li><a class="inema-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-5">5. Aprender a aprender</a></li>
-<li><a class="inema-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-6">6. Coragem ética</a></li>
+<li><a class="ARCKHÉ-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-1">1. Empatia genuÃ­na</a></li>
+<li><a class="ARCKHÉ-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-2">2. ConexÃ£o humana</a></li>
+<li><a class="ARCKHÉ-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-3">3. Vontade e propÃ³sito</a></li>
+<li><a class="ARCKHÉ-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-4">4. Lidar com incerteza</a></li>
+<li><a class="ARCKHÉ-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-5">5. Aprender a aprender</a></li>
+<li><a class="ARCKHÉ-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-6">6. Coragem Ã©tica</a></li>
 </ul>
 </nav>
 <main class="min-w-0" id="conteudo">
 <!-- SVG de abertura: o que a IA simula vs. o que o humano sente -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-10 overflow-hidden">
-<svg aria-label="De um lado a IA simula relações em palavras; do outro o humano sente e cria vínculo real — empatia, vínculo, propósito, resiliência, aprendizado e ética" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
+<svg aria-label="De um lado a IA simula relaÃ§Ãµes em palavras; do outro o humano sente e cria vÃ­nculo real â€” empatia, vÃ­nculo, propÃ³sito, resiliÃªncia, aprendizado e Ã©tica" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
 <lineargradient id="m22-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60a5fa"></stop><stop offset="1" stop-color="#3b82f6"></stop></lineargradient>
 <filter height="180%" id="m22-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
 <pattern height="32" id="m22-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.12" r="1.3"></circle></pattern>
 </defs>
 <rect fill="url(#m22-grid)" height="220" width="1000" x="0" y="0"></rect>
-<!-- divisória -->
+<!-- divisÃ³ria -->
 <line stroke="#374151" stroke-dasharray="9 9" stroke-width="2" x1="500" x2="500" y1="20" y2="200"></line>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="250" y="34">A IA simula (palavras)</text>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="752" y="34">O humano sente (vínculo)</text>
-<!-- lado IA: caixa única fria -->
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="752" y="34">O humano sente (vÃ­nculo)</text>
+<!-- lado IA: caixa Ãºnica fria -->
 <rect fill="#0e1b26" height="60" rx="13" stroke="#38bdf8" stroke-width="2" width="200" x="150" y="86"></rect>
 <text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="250" y="112">resposta gerada</text>
-<text fill="#7fb8d8" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="250" y="132">soa empática, não sente</text>
-<!-- lado humano: rede de vínculos (foco) -->
+<text fill="#7fb8d8" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="250" y="132">soa empÃ¡tica, nÃ£o sente</text>
+<!-- lado humano: rede de vÃ­nculos (foco) -->
 <g font-family="Inter,sans-serif" font-size="11.5" font-weight="600">
 <g filter="url(#m22-glow)"><circle cx="752" cy="112" fill="#0e1622" r="42" stroke="url(#m22-grad)" stroke-width="2.5"></circle></g>
-<text fill="#60a5fa" font-size="12" font-weight="700" text-anchor="middle" x="752" y="108">você</text>
+<text fill="#60a5fa" font-size="12" font-weight="700" text-anchor="middle" x="752" y="108">vocÃª</text>
 <text fill="#bfdbfe" font-size="10.5" text-anchor="middle" x="752" y="124">+ pessoas</text>
 <circle cx="640" cy="58" fill="#0e1b26" r="26" stroke="#38bdf8" stroke-width="1.8"></circle><text fill="#bfe6ff" text-anchor="middle" x="640" y="62">empatia</text>
-<circle cx="880" cy="58" fill="#0e1b26" r="26" stroke="#38bdf8" stroke-width="1.8"></circle><text fill="#bfe6ff" text-anchor="middle" x="880" y="62">propósito</text>
-<circle cx="624" cy="170" fill="#0e1b26" r="26" stroke="#38bdf8" stroke-width="1.8"></circle><text fill="#bfe6ff" text-anchor="middle" x="624" y="174">ética</text>
-<circle cx="896" cy="170" fill="#0e1b26" r="26" stroke="#38bdf8" stroke-width="1.8"></circle><text fill="#bfe6ff" text-anchor="middle" x="896" y="174">vínculo</text>
+<circle cx="880" cy="58" fill="#0e1b26" r="26" stroke="#38bdf8" stroke-width="1.8"></circle><text fill="#bfe6ff" text-anchor="middle" x="880" y="62">propÃ³sito</text>
+<circle cx="624" cy="170" fill="#0e1b26" r="26" stroke="#38bdf8" stroke-width="1.8"></circle><text fill="#bfe6ff" text-anchor="middle" x="624" y="174">Ã©tica</text>
+<circle cx="896" cy="170" fill="#0e1b26" r="26" stroke="#38bdf8" stroke-width="1.8"></circle><text fill="#bfe6ff" text-anchor="middle" x="896" y="174">vÃ­nculo</text>
 </g>
 <g fill="none" opacity="0.5" stroke="#60a5fa" stroke-width="1.6">
 <path d="M718,86 L658,78"></path><path d="M786,86 L862,78"></path><path d="M722,140 L642,158"></path><path d="M790,140 L878,158"></path>
 </g>
 </svg>
-<p class="text-xs text-neutral-400 mt-2 px-1">À esquerda, a IA gera uma resposta que <em>soa</em> empática (ciano isolado). À direita, o humano vive uma <strong class="text-blue-400">rede de vínculos reais</strong> — empatia, propósito, ética, conexão. É esse lado que este módulo desenvolve.</p>
+<p class="text-xs text-neutral-400 mt-2 px-1">Ã€ esquerda, a IA gera uma resposta que <em>soa</em> empÃ¡tica (ciano isolado). Ã€ direita, o humano vive uma <strong class="text-blue-400">rede de vÃ­nculos reais</strong> â€” empatia, propÃ³sito, Ã©tica, conexÃ£o. Ã‰ esse lado que este mÃ³dulo desenvolve.</p>
 </div>
-<h2 class="text-2xl font-bold mb-8">Conteúdo detalhado</h2>
-<!-- ===================== TÓPICO 1 — EMPATIA GENUÍNA ===================== -->
-<section class="mb-16" data-inema-module="2-2" data-inema-topic="modulo-2-2#topico-1" data-inema-track="2" id="topico-1">
+<h2 class="text-2xl font-bold mb-8">ConteÃºdo detalhado</h2>
+<!-- ===================== TÃ“PICO 1 â€” EMPATIA GENUÃNA ===================== -->
+<section class="mb-16" data-ARCKHÉ-module="2-2" data-ARCKHÉ-topic="modulo-2-2#topico-1" data-ARCKHÉ-track="2" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">❤️ Empatia genuína</h2>
+<h2 class="text-2xl font-bold">â¤ï¸ Empatia genuÃ­na</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dúvida</span>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
 </button>
 </div>
-<div class="inema-prose">
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t1-p1">Empatia genuína é <strong class="text-blue-400">colocar-se no lugar do outro com profundidade</strong> — entender dores, medos e contexto — e agir a partir disso, não só reconhecer a emoção em palavras.</p>
-<h3 class="text-xl font-bold mb-3 text-neutral-100">O que é</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t1-p2">Tem duas partes: a <strong>escuta ativa</strong> (ouvir para entender, não para responder) e o <strong>cuidado</strong> (fazer algo com o que se entendeu). A IA produz frases empáticas com facilidade, mas é <em>empatia simulada</em>: ela imita a forma sem o sentir e sem assumir o vínculo.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p1">Empatia genuÃ­na Ã© <strong class="text-blue-400">colocar-se no lugar do outro com profundidade</strong> â€” entender dores, medos e contexto â€” e agir a partir disso, nÃ£o sÃ³ reconhecer a emoÃ§Ã£o em palavras.</p>
+<h3 class="text-xl font-bold mb-3 text-neutral-100">O que Ã©</h3>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p2">Tem duas partes: a <strong>escuta ativa</strong> (ouvir para entender, nÃ£o para responder) e o <strong>cuidado</strong> (fazer algo com o que se entendeu). A IA produz frases empÃ¡ticas com facilidade, mas Ã© <em>empatia simulada</em>: ela imita a forma sem o sentir e sem assumir o vÃ­nculo.</p>
 <div class="bg-dark-700/60 border border-dark-600 rounded-lg p-4 mb-6 text-sm">
-<p class="text-neutral-300"><strong class="text-blue-400">Escuta ativa</strong> é ouvir com a intenção de compreender de verdade — repetir o que entendeu, perguntar mais, não interromper para já dar a solução. É o oposto de esperar a sua vez de falar.</p>
+<p class="text-neutral-300"><strong class="text-blue-400">Escuta ativa</strong> Ã© ouvir com a intenÃ§Ã£o de compreender de verdade â€” repetir o que entendeu, perguntar mais, nÃ£o interromper para jÃ¡ dar a soluÃ§Ã£o. Ã‰ o oposto de esperar a sua vez de falar.</p>
 </div>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">Por que aprender</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t1-p3">Num mundo onde respostas viram commodity, o que diferencia é o <strong class="text-blue-400">vínculo real</strong>. Para trabalho crítico e sensível, as pessoas ainda preferem — e confiam — em outras pessoas. Empatia é o alicerce disso.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p3">Num mundo onde respostas viram commodity, o que diferencia Ã© o <strong class="text-blue-400">vÃ­nculo real</strong>. Para trabalho crÃ­tico e sensÃ­vel, as pessoas ainda preferem â€” e confiam â€” em outras pessoas. Empatia Ã© o alicerce disso.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
 <h4 class="font-bold text-blue-400 mb-4">Empatia simulada (IA)</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start gap-2"><span class="text-blue-400">•</span><span>Reconhece a emoção na frase.</span></li>
-<li class="flex items-start gap-2"><span class="text-blue-400">•</span><span>Gera uma resposta de conforto plausível.</span></li>
-<li class="flex items-start gap-2"><span class="text-blue-400">•</span><span>Não sente, não lembra de você, não se importa.</span></li>
+<li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span>Reconhece a emoÃ§Ã£o na frase.</span></li>
+<li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span>Gera uma resposta de conforto plausÃ­vel.</span></li>
+<li class="flex items-start gap-2"><span class="text-blue-400">â€¢</span><span>NÃ£o sente, nÃ£o lembra de vocÃª, nÃ£o se importa.</span></li>
 </ul>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">Empatia genuína (humano)</h4>
+<h4 class="font-bold text-emerald-400 mb-4">Empatia genuÃ­na (humano)</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Entende o contexto inteiro da pessoa.</span></li>
-<li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Cria vínculo e assume responsabilidade.</span></li>
-<li class="flex items-start gap-2"><span class="text-emerald-400">✓</span><span>Age — não só responde bonito.</span></li>
+<li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Entende o contexto inteiro da pessoa.</span></li>
+<li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Cria vÃ­nculo e assume responsabilidade.</span></li>
+<li class="flex items-start gap-2"><span class="text-emerald-400">âœ“</span><span>Age â€” nÃ£o sÃ³ responde bonito.</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">📌</span> Por que isso importa (dado WEF)</h3>
-<p class="text-neutral-300 text-sm"><strong>Empatia e escuta ativa são a 7ª habilidade central</strong> do <em>Future of Jobs 2025</em>: essenciais para 50% das empresas. Mesmo na era da automação, metade do mercado coloca o entender-o-outro entre as competências que mais importam.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ“Œ</span> Por que isso importa (dado WEF)</h3>
+<p class="text-neutral-300 text-sm"><strong>Empatia e escuta ativa sÃ£o a 7Âª habilidade central</strong> do <em>Future of Jobs 2025</em>: essenciais para 50% das empresas. Mesmo na era da automaÃ§Ã£o, metade do mercado coloca o entender-o-outro entre as competÃªncias que mais importam.</p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Empatia simulada ≠ sentida</div><p class="text-xs text-neutral-400">A IA imita a forma, não o vínculo.</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Escuta ativa</div><p class="text-xs text-neutral-400">Ouvir para entender, não para responder.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Empatia simulada â‰  sentida</div><p class="text-xs text-neutral-400">A IA imita a forma, nÃ£o o vÃ­nculo.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Escuta ativa</div><p class="text-xs text-neutral-400">Ouvir para entender, nÃ£o para responder.</p></div>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Cuidado que age</div><p class="text-xs text-neutral-400">Fazer algo com o que se entendeu.</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">WEF #7 · 50%</div><p class="text-xs text-neutral-400">Empatia e escuta ativa.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">WEF #7 Â· 50%</div><p class="text-xs text-neutral-400">Empatia e escuta ativa.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">â—</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
-<!-- ===================== TÓPICO 2 — CONEXÃO HUMANA ===================== -->
-<section class="mb-16" data-inema-module="2-2" data-inema-topic="modulo-2-2#topico-2" data-inema-track="2" id="topico-2">
+<!-- ===================== TÃ“PICO 2 â€” CONEXÃƒO HUMANA ===================== -->
+<section class="mb-16" data-ARCKHÉ-module="2-2" data-ARCKHÉ-topic="modulo-2-2#topico-2" data-ARCKHÉ-track="2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">🤝 Conexão humana</h2>
+<h2 class="text-2xl font-bold">ðŸ¤ ConexÃ£o humana</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dúvida</span>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
 </button>
 </div>
-<div class="inema-prose">
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t2-p1">Conexão humana é <strong class="text-blue-400">criar confiança, colaboração e relacionamento real</strong> — a base de liderar, influenciar e construir junto.</p>
-<h3 class="text-xl font-bold mb-3 text-neutral-100">O que é</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t2-p2">Enquanto empatia é entender o outro, conexão é o <strong>vínculo continuado</strong>: presença, confiança acumulada e influência social — fazer as pessoas quererem caminhar com você. É o que sustenta times, vendas e parcerias ao longo do tempo.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p1">ConexÃ£o humana Ã© <strong class="text-blue-400">criar confianÃ§a, colaboraÃ§Ã£o e relacionamento real</strong> â€” a base de liderar, influenciar e construir junto.</p>
+<h3 class="text-xl font-bold mb-3 text-neutral-100">O que Ã©</h3>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p2">Enquanto empatia Ã© entender o outro, conexÃ£o Ã© o <strong>vÃ­nculo continuado</strong>: presenÃ§a, confianÃ§a acumulada e influÃªncia social â€” fazer as pessoas quererem caminhar com vocÃª. Ã‰ o que sustenta times, vendas e parcerias ao longo do tempo.</p>
 <div class="bg-dark-700/60 border border-dark-600 rounded-lg p-4 mb-6 text-sm">
-<p class="text-neutral-300"><strong class="text-blue-400">Influência social</strong> não é manipulação: é a capacidade de mobilizar pessoas em torno de uma ideia pela confiança que você construiu — exatamente o que o WEF chama de "liderança e influência social".</p>
+<p class="text-neutral-300"><strong class="text-blue-400">InfluÃªncia social</strong> nÃ£o Ã© manipulaÃ§Ã£o: Ã© a capacidade de mobilizar pessoas em torno de uma ideia pela confianÃ§a que vocÃª construiu â€” exatamente o que o WEF chama de "lideranÃ§a e influÃªncia social".</p>
 </div>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">Por que aprender</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t2-p3">Quanto mais digital o mundo, <strong class="text-blue-400">mais valiosa a conexão verdadeira</strong>. Pessoas confiam e compram de pessoas. A IA pode redigir a mensagem, mas não constrói a relação por você.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p3">Quanto mais digital o mundo, <strong class="text-blue-400">mais valiosa a conexÃ£o verdadeira</strong>. Pessoas confiam e compram de pessoas. A IA pode redigir a mensagem, mas nÃ£o constrÃ³i a relaÃ§Ã£o por vocÃª.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">📌</span> Por que isso importa (dado WEF)</h3>
-<p class="text-neutral-300 text-sm"><strong>Liderança e influência social é a 3ª habilidade central</strong> do WEF: 61% das empresas a consideram essencial — mais valorizada que criatividade e que alfabetização tecnológica. Conexão é um diferencial econômico, não só pessoal.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ“Œ</span> Por que isso importa (dado WEF)</h3>
+<p class="text-neutral-300 text-sm"><strong>LideranÃ§a e influÃªncia social Ã© a 3Âª habilidade central</strong> do WEF: 61% das empresas a consideram essencial â€” mais valorizada que criatividade e que alfabetizaÃ§Ã£o tecnolÃ³gica. ConexÃ£o Ã© um diferencial econÃ´mico, nÃ£o sÃ³ pessoal.</p>
 </div>
-<!-- Timeline: como a confiança se constrói -->
+<!-- Timeline: como a confianÃ§a se constrÃ³i -->
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-neutral-100 mb-2">Presença consistente</h4>
-<p class="text-neutral-300 text-sm">Confiança nasce de aparecer e cumprir, repetidamente. Não há atalho automatizável para o histórico que você constrói com alguém.</p>
+<h4 class="font-semibold text-neutral-100 mb-2">PresenÃ§a consistente</h4>
+<p class="text-neutral-300 text-sm">ConfianÃ§a nasce de aparecer e cumprir, repetidamente. NÃ£o hÃ¡ atalho automatizÃ¡vel para o histÃ³rico que vocÃª constrÃ³i com alguÃ©m.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-neutral-100 mb-2">Vulnerabilidade e honestidade</h4>
-<p class="text-neutral-300 text-sm">Admitir o que não sabe e o que errou aproxima. A IA nunca tem nada em jogo; você tem — e é isso que cria laço.</p>
+<p class="text-neutral-300 text-sm">Admitir o que nÃ£o sabe e o que errou aproxima. A IA nunca tem nada em jogo; vocÃª tem â€” e Ã© isso que cria laÃ§o.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-neutral-100 mb-2">Influência pelo benefício do outro</h4>
-<p class="text-neutral-300 text-sm">Influência sustentável serve a quem você lidera, não só a você. É a diferença entre liderança e manipulação.</p>
+<h4 class="font-semibold text-neutral-100 mb-2">InfluÃªncia pelo benefÃ­cio do outro</h4>
+<p class="text-neutral-300 text-sm">InfluÃªncia sustentÃ¡vel serve a quem vocÃª lidera, nÃ£o sÃ³ a vocÃª. Ã‰ a diferenÃ§a entre lideranÃ§a e manipulaÃ§Ã£o.</p>
 </div>
 </div>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Confiança</div><p class="text-xs text-neutral-400">Construída no tempo, não na mensagem.</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Presença</div><p class="text-xs text-neutral-400">Aparecer e cumprir, repetidamente.</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Influência social</div><p class="text-xs text-neutral-400">Mobilizar pela confiança, não pela força.</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">WEF #3 · 61%</div><p class="text-xs text-neutral-400">Liderança e influência social.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">ConfianÃ§a</div><p class="text-xs text-neutral-400">ConstruÃ­da no tempo, nÃ£o na mensagem.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">PresenÃ§a</div><p class="text-xs text-neutral-400">Aparecer e cumprir, repetidamente.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">InfluÃªncia social</div><p class="text-xs text-neutral-400">Mobilizar pela confianÃ§a, nÃ£o pela forÃ§a.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">WEF #3 Â· 61%</div><p class="text-xs text-neutral-400">LideranÃ§a e influÃªncia social.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">â—</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
-<!-- ===================== TÓPICO 3 — VONTADE E PROPÓSITO ===================== -->
-<section class="mb-16" data-inema-module="2-2" data-inema-topic="modulo-2-2#topico-3" data-inema-track="2" id="topico-3">
+<!-- ===================== TÃ“PICO 3 â€” VONTADE E PROPÃ“SITO ===================== -->
+<section class="mb-16" data-ARCKHÉ-module="2-2" data-ARCKHÉ-topic="modulo-2-2#topico-3" data-ARCKHÉ-track="2" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">🔥 Vontade e propósito</h2>
+<h2 class="text-2xl font-bold">ðŸ”¥ Vontade e propÃ³sito</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dúvida</span>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
 </button>
 </div>
-<div class="inema-prose">
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t3-p1"><strong class="text-blue-400">Vontade é a energia para agir; propósito é a clareza do porquê.</strong> Juntos, dão direção — eles decidem para onde toda a sua capacidade (e a da IA) vai apontar.</p>
-<h3 class="text-xl font-bold mb-3 text-neutral-100">O que é</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t3-p2">É a <strong>motivação intrínseca</strong> (querer por dentro, não por recompensa externa) somada à <strong>autoconsciência</strong> (saber o que move você). A IA não tem desejo próprio: ela não quer construir uma vida, realizar um sonho ou defender uma causa. Esse "querer" é exclusivamente humano — e é o que dá rumo à ferramenta.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p1"><strong class="text-blue-400">Vontade Ã© a energia para agir; propÃ³sito Ã© a clareza do porquÃª.</strong> Juntos, dÃ£o direÃ§Ã£o â€” eles decidem para onde toda a sua capacidade (e a da IA) vai apontar.</p>
+<h3 class="text-xl font-bold mb-3 text-neutral-100">O que Ã©</h3>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p2">Ã‰ a <strong>motivaÃ§Ã£o intrÃ­nseca</strong> (querer por dentro, nÃ£o por recompensa externa) somada Ã  <strong>autoconsciÃªncia</strong> (saber o que move vocÃª). A IA nÃ£o tem desejo prÃ³prio: ela nÃ£o quer construir uma vida, realizar um sonho ou defender uma causa. Esse "querer" Ã© exclusivamente humano â€” e Ã© o que dÃ¡ rumo Ã  ferramenta.</p>
 <div class="bg-dark-700/60 border border-dark-600 rounded-lg p-4 mb-6 text-sm">
-<p class="text-neutral-300"><strong class="text-blue-400">Motivação intrínseca</strong> é fazer algo porque importa para você, não pela nota ou pelo chefe. <strong class="text-blue-400">Autoconsciência</strong> é enxergar com honestidade seus pontos fortes, gatilhos e valores. Sem as duas, você executa bem tarefas que não escolheu.</p>
+<p class="text-neutral-300"><strong class="text-blue-400">MotivaÃ§Ã£o intrÃ­nseca</strong> Ã© fazer algo porque importa para vocÃª, nÃ£o pela nota ou pelo chefe. <strong class="text-blue-400">AutoconsciÃªncia</strong> Ã© enxergar com honestidade seus pontos fortes, gatilhos e valores. Sem as duas, vocÃª executa bem tarefas que nÃ£o escolheu.</p>
 </div>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">Por que aprender</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t3-p3">Quando a execução fica barata, a pergunta "<em>fazer o quê e por quê?</em>" fica mais valiosa. Propósito é o que evita usar todo esse poder para acelerar coisas que não importam — é o motor por trás de "definir o que fazer" (módulo 2.1).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p3">Quando a execuÃ§Ã£o fica barata, a pergunta "<em>fazer o quÃª e por quÃª?</em>" fica mais valiosa. PropÃ³sito Ã© o que evita usar todo esse poder para acelerar coisas que nÃ£o importam â€” Ã© o motor por trÃ¡s de "definir o que fazer" (mÃ³dulo 2.1).</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">📌</span> Por que isso importa (dado WEF)</h3>
-<p class="text-neutral-300 text-sm"><strong>Motivação e autoconsciência são a 5ª habilidade central</strong> do WEF: 52% das empresas as consideram essenciais. O que o mercado valoriza não é só capacidade técnica — é gente que sabe o que quer e tem energia para sustentar.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ“Œ</span> Por que isso importa (dado WEF)</h3>
+<p class="text-neutral-300 text-sm"><strong>MotivaÃ§Ã£o e autoconsciÃªncia sÃ£o a 5Âª habilidade central</strong> do WEF: 52% das empresas as consideram essenciais. O que o mercado valoriza nÃ£o Ã© sÃ³ capacidade tÃ©cnica â€” Ã© gente que sabe o que quer e tem energia para sustentar.</p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Vontade</div><p class="text-xs text-neutral-400">A energia que move a ação.</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Propósito</div><p class="text-xs text-neutral-400">A clareza do porquê.</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">A IA não deseja</div><p class="text-xs text-neutral-400">Querer é exclusivamente humano.</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">WEF #5 · 52%</div><p class="text-xs text-neutral-400">Motivação e autoconsciência.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Vontade</div><p class="text-xs text-neutral-400">A energia que move a aÃ§Ã£o.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">PropÃ³sito</div><p class="text-xs text-neutral-400">A clareza do porquÃª.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">A IA nÃ£o deseja</div><p class="text-xs text-neutral-400">Querer Ã© exclusivamente humano.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">WEF #5 Â· 52%</div><p class="text-xs text-neutral-400">MotivaÃ§Ã£o e autoconsciÃªncia.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">â—</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
-<!-- ===================== TÓPICO 4 — LIDAR COM INCERTEZA ===================== -->
-<section class="mb-16" data-inema-module="2-2" data-inema-topic="modulo-2-2#topico-4" data-inema-track="2" id="topico-4">
+<!-- ===================== TÃ“PICO 4 â€” LIDAR COM INCERTEZA ===================== -->
+<section class="mb-16" data-ARCKHÉ-module="2-2" data-ARCKHÉ-topic="modulo-2-2#topico-4" data-ARCKHÉ-track="2" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">🌊 Lidar com incerteza</h2>
+<h2 class="text-2xl font-bold">ðŸŒŠ Lidar com incerteza</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dúvida</span>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
 </button>
 </div>
-<div class="inema-prose">
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t4-p1">Lidar com incerteza é <strong class="text-blue-400">agir e adaptar-se sem ter todas as respostas</strong> — seguir mesmo quando o terreno muda debaixo dos pés.</p>
-<h3 class="text-xl font-bold mb-3 text-neutral-100">O que é</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t4-p2">É <strong>resiliência</strong> (recuperar-se de tropeços), <strong>flexibilidade</strong> (mudar de plano sem travar) e <strong>agilidade</strong> (ajustar rápido). A tática prática é a <strong class="text-blue-400">pequena aposta</strong>: testar barato em vez de esperar a certeza total — que nunca chega.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t4-p1">Lidar com incerteza Ã© <strong class="text-blue-400">agir e adaptar-se sem ter todas as respostas</strong> â€” seguir mesmo quando o terreno muda debaixo dos pÃ©s.</p>
+<h3 class="text-xl font-bold mb-3 text-neutral-100">O que Ã©</h3>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t4-p2">Ã‰ <strong>resiliÃªncia</strong> (recuperar-se de tropeÃ§os), <strong>flexibilidade</strong> (mudar de plano sem travar) e <strong>agilidade</strong> (ajustar rÃ¡pido). A tÃ¡tica prÃ¡tica Ã© a <strong class="text-blue-400">pequena aposta</strong>: testar barato em vez de esperar a certeza total â€” que nunca chega.</p>
 <div class="bg-dark-700/60 border border-dark-600 rounded-lg p-4 mb-6 text-sm">
-<p class="text-neutral-300"><strong class="text-blue-400">Pequena aposta</strong> é um experimento pequeno e reversível: você arrisca pouco, aprende rápido com o resultado e ajusta. É o antídoto da paralisia — e conversa direto com "trabalhar por iteração" do eixo 1.</p>
+<p class="text-neutral-300"><strong class="text-blue-400">Pequena aposta</strong> Ã© um experimento pequeno e reversÃ­vel: vocÃª arrisca pouco, aprende rÃ¡pido com o resultado e ajusta. Ã‰ o antÃ­doto da paralisia â€” e conversa direto com "trabalhar por iteraÃ§Ã£o" do eixo 1.</p>
 </div>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">Por que aprender</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t4-p3">O mundo muda rápido e a IA acelera ainda mais. Quem <strong class="text-red-400">precisa de segurança absoluta para agir fica paralisado</strong>; quem se adapta tem vantagem. Com ~39% das habilidades mudando até 2030, a incerteza é o cenário-padrão.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t4-p3">O mundo muda rÃ¡pido e a IA acelera ainda mais. Quem <strong class="text-red-400">precisa de seguranÃ§a absoluta para agir fica paralisado</strong>; quem se adapta tem vantagem. Com ~39% das habilidades mudando atÃ© 2030, a incerteza Ã© o cenÃ¡rio-padrÃ£o.</p>
 </div>
-<!-- SVG: ciclo de adaptação (pequenas apostas) -->
+<!-- SVG: ciclo de adaptaÃ§Ã£o (pequenas apostas) -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-<svg aria-label="Ciclo de adaptação: pequena aposta, observar o resultado, aprender, ajustar — repetindo, em vez de esperar a certeza total" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
+<svg aria-label="Ciclo de adaptaÃ§Ã£o: pequena aposta, observar o resultado, aprender, ajustar â€” repetindo, em vez de esperar a certeza total" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs>
 <filter height="180%" id="m22d-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
 <lineargradient id="m22d-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60a5fa"></stop><stop offset="1" stop-color="#3b82f6"></stop></lineargradient>
@@ -426,152 +426,152 @@
 <path d="M734,100 L834,100" fill="none" marker-end="url(#m22d-ahc)" opacity="0.6" stroke="#38bdf8" stroke-width="1.8"></path>
 <rect fill="#0e1b26" height="48" rx="13" stroke="#38bdf8" stroke-width="2" width="120" x="836" y="76"></rect>
 <text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="896" y="105">ajustar</text>
-<!-- volta ao início (ciclo) -->
+<!-- volta ao inÃ­cio (ciclo) -->
 <path d="M896,124 C896,170 145,170 145,124" fill="none" marker-end="url(#m22d-ah)" opacity="0.45" stroke="#60a5fa" stroke-dasharray="7 7" stroke-width="1.6"></path>
-<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="11" font-weight="600" text-anchor="middle" x="520" y="188">repete — sem esperar a certeza total</text>
+<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="11" font-weight="600" text-anchor="middle" x="520" y="188">repete â€” sem esperar a certeza total</text>
 </svg>
-<p class="text-xs text-neutral-400 mt-2 px-1">Em vez de esperar ter todas as respostas, você roda o ciclo: <strong class="text-blue-400">aposta pequena → observa → aprende → ajusta</strong>, e volta ao começo. A incerteza vira matéria-prima de aprendizado, não motivo de paralisia.</p>
+<p class="text-xs text-neutral-400 mt-2 px-1">Em vez de esperar ter todas as respostas, vocÃª roda o ciclo: <strong class="text-blue-400">aposta pequena â†’ observa â†’ aprende â†’ ajusta</strong>, e volta ao comeÃ§o. A incerteza vira matÃ©ria-prima de aprendizado, nÃ£o motivo de paralisia.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">📌</span> Por que isso importa (dado WEF)</h3>
-<p class="text-neutral-300 text-sm"><strong>Resiliência, flexibilidade e agilidade são a 2ª habilidade central</strong> do WEF: 67% das empresas as consideram essenciais — atrás só do pensamento analítico. Adaptar-se virou competência de primeira linha.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ“Œ</span> Por que isso importa (dado WEF)</h3>
+<p class="text-neutral-300 text-sm"><strong>ResiliÃªncia, flexibilidade e agilidade sÃ£o a 2Âª habilidade central</strong> do WEF: 67% das empresas as consideram essenciais â€” atrÃ¡s sÃ³ do pensamento analÃ­tico. Adaptar-se virou competÃªncia de primeira linha.</p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Resiliência</div><p class="text-xs text-neutral-400">Recuperar-se de tropeços.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">ResiliÃªncia</div><p class="text-xs text-neutral-400">Recuperar-se de tropeÃ§os.</p></div>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Pequena aposta</div><p class="text-xs text-neutral-400">Testar barato em vez de esperar.</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Agilidade</div><p class="text-xs text-neutral-400">Ajustar rápido quando muda.</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">WEF #2 · 67%</div><p class="text-xs text-neutral-400">Resiliência, flexibilidade e agilidade.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Agilidade</div><p class="text-xs text-neutral-400">Ajustar rÃ¡pido quando muda.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">WEF #2 Â· 67%</div><p class="text-xs text-neutral-400">ResiliÃªncia, flexibilidade e agilidade.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">â—</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
-<!-- ===================== TÓPICO 5 — APRENDER A APRENDER ===================== -->
-<section class="mb-16" data-inema-module="2-2" data-inema-topic="modulo-2-2#topico-5" data-inema-track="2" id="topico-5">
+<!-- ===================== TÃ“PICO 5 â€” APRENDER A APRENDER ===================== -->
+<section class="mb-16" data-ARCKHÉ-module="2-2" data-ARCKHÉ-topic="modulo-2-2#topico-5" data-ARCKHÉ-track="2" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">🧠 Aprender a aprender</h2>
+<h2 class="text-2xl font-bold">ðŸ§  Aprender a aprender</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dúvida</span>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
 </button>
 </div>
-<div class="inema-prose">
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t5-p1">Aprender a aprender é <strong class="text-blue-400">estudar continuamente, largar o que ficou ultrapassado e reaprender o que mudou</strong> — manter a própria mente atualizada de propósito.</p>
-<h3 class="text-xl font-bold mb-3 text-neutral-100">O que é</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t5-p2">Tem três movimentos: aprender (o novo), <strong>desaprender</strong> (largar a prática antiga que não serve mais) e reaprender (refazer com o que mudou). É a habilidade que você usa para dominar qualquer outra — inclusive as deste curso.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t5-p1">Aprender a aprender Ã© <strong class="text-blue-400">estudar continuamente, largar o que ficou ultrapassado e reaprender o que mudou</strong> â€” manter a prÃ³pria mente atualizada de propÃ³sito.</p>
+<h3 class="text-xl font-bold mb-3 text-neutral-100">O que Ã©</h3>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t5-p2">Tem trÃªs movimentos: aprender (o novo), <strong>desaprender</strong> (largar a prÃ¡tica antiga que nÃ£o serve mais) e reaprender (refazer com o que mudou). Ã‰ a habilidade que vocÃª usa para dominar qualquer outra â€” inclusive as deste curso.</p>
 <div class="bg-dark-700/60 border border-dark-600 rounded-lg p-4 mb-6 text-sm">
-<p class="text-neutral-300"><strong class="text-blue-400">Desaprender</strong> é abrir mão de um hábito ou crença que já foi útil e hoje atrapalha. Costuma ser mais difícil que aprender, porque mexe na sua identidade profissional — mas é o que separa quem se atualiza de quem trava.</p>
+<p class="text-neutral-300"><strong class="text-blue-400">Desaprender</strong> Ã© abrir mÃ£o de um hÃ¡bito ou crenÃ§a que jÃ¡ foi Ãºtil e hoje atrapalha. Costuma ser mais difÃ­cil que aprender, porque mexe na sua identidade profissional â€” mas Ã© o que separa quem se atualiza de quem trava.</p>
 </div>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">Por que aprender</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t5-p3">Com a IA, o conhecimento técnico envelhece rápido: <strong class="text-blue-400">~39% das habilidades mudam até 2030</strong> (WEF). E há uma ironia reveladora — a própria IA falha justamente por <em>não</em> saber aprender: o MIT identificou a "lacuna de aprendizado" (a ferramenta esquece o contexto e não evolui) como a causa raiz das falhas corporativas. Saber aprender é a vantagem humana que a máquina ainda não tem.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t5-p3">Com a IA, o conhecimento tÃ©cnico envelhece rÃ¡pido: <strong class="text-blue-400">~39% das habilidades mudam atÃ© 2030</strong> (WEF). E hÃ¡ uma ironia reveladora â€” a prÃ³pria IA falha justamente por <em>nÃ£o</em> saber aprender: o MIT identificou a "lacuna de aprendizado" (a ferramenta esquece o contexto e nÃ£o evolui) como a causa raiz das falhas corporativas. Saber aprender Ã© a vantagem humana que a mÃ¡quina ainda nÃ£o tem.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">📌</span> Por que isso importa (dado WEF + MIT)</h3>
-<p class="text-neutral-300 text-sm"><strong>Curiosidade e aprendizado ao longo da vida são a 8ª habilidade central do WEF</strong> (50% das empresas). E o MIT mostra o outro lado: a <strong>"lacuna de aprendizado" da IA</strong> — ela não aprende com seu feedback (65% reclamam disso) nem retém contexto (60%) — é a razão nº 1 dos projetos falharem. O que falta à máquina é exatamente sua vantagem.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ“Œ</span> Por que isso importa (dado WEF + MIT)</h3>
+<p class="text-neutral-300 text-sm"><strong>Curiosidade e aprendizado ao longo da vida sÃ£o a 8Âª habilidade central do WEF</strong> (50% das empresas). E o MIT mostra o outro lado: a <strong>"lacuna de aprendizado" da IA</strong> â€” ela nÃ£o aprende com seu feedback (65% reclamam disso) nem retÃ©m contexto (60%) â€” Ã© a razÃ£o nÂº 1 dos projetos falharem. O que falta Ã  mÃ¡quina Ã© exatamente sua vantagem.</p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Desaprender</div><p class="text-xs text-neutral-400">Largar o que não serve mais.</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">~39% mudam</div><p class="text-xs text-neutral-400">Das habilidades, até 2030 (WEF).</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Lacuna da IA</div><p class="text-xs text-neutral-400">A máquina não aprende com você (MIT).</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">WEF #8 · 50%</div><p class="text-xs text-neutral-400">Curiosidade e lifelong learning.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Desaprender</div><p class="text-xs text-neutral-400">Largar o que nÃ£o serve mais.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">~39% mudam</div><p class="text-xs text-neutral-400">Das habilidades, atÃ© 2030 (WEF).</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Lacuna da IA</div><p class="text-xs text-neutral-400">A mÃ¡quina nÃ£o aprende com vocÃª (MIT).</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">WEF #8 Â· 50%</div><p class="text-xs text-neutral-400">Curiosidade e lifelong learning.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">â—</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
-<!-- ===================== TÓPICO 6 — CORAGEM ÉTICA ===================== -->
-<section class="mb-16" data-inema-module="2-2" data-inema-topic="modulo-2-2#topico-6" data-inema-track="2" id="topico-6">
+<!-- ===================== TÃ“PICO 6 â€” CORAGEM Ã‰TICA ===================== -->
+<section class="mb-16" data-ARCKHÉ-module="2-2" data-ARCKHÉ-topic="modulo-2-2#topico-6" data-ARCKHÉ-track="2" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">⚖️ Coragem ética</h2>
+<h2 class="text-2xl font-bold">âš–ï¸ Coragem Ã©tica</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button">
-<span aria-hidden="true">?</span><span>Tenho dúvida</span>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dÃºvida neste tÃ³pico" type="button">
+<span aria-hidden="true">?</span><span>Tenho dÃºvida</span>
 </button>
 </div>
-<div class="inema-prose">
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t6-p1">Coragem ética é <strong class="text-blue-400">ter princípios e agir por eles</strong> num mundo em que a tecnologia serve tanto para ajudar quanto para manipular — fazer o certo mesmo quando é difícil ou custoso.</p>
-<h3 class="text-xl font-bold mb-3 text-neutral-100">O que é</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t6-p2">A pergunta-chave mudou. Antes era só <em>"isso é possível?"</em>. Com a IA tornando quase tudo possível, a pergunta que importa virou: <strong class="text-blue-400">"é possível, mas é correto?"</strong>. Coragem ética é não terceirizar essa decisão para a máquina — assumir a responsabilidade pelo que você faz com o poder dela.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t6-p1">Coragem Ã©tica Ã© <strong class="text-blue-400">ter princÃ­pios e agir por eles</strong> num mundo em que a tecnologia serve tanto para ajudar quanto para manipular â€” fazer o certo mesmo quando Ã© difÃ­cil ou custoso.</p>
+<h3 class="text-xl font-bold mb-3 text-neutral-100">O que Ã©</h3>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t6-p2">A pergunta-chave mudou. Antes era sÃ³ <em>"isso Ã© possÃ­vel?"</em>. Com a IA tornando quase tudo possÃ­vel, a pergunta que importa virou: <strong class="text-blue-400">"Ã© possÃ­vel, mas Ã© correto?"</strong>. Coragem Ã©tica Ã© nÃ£o terceirizar essa decisÃ£o para a mÃ¡quina â€” assumir a responsabilidade pelo que vocÃª faz com o poder dela.</p>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">Por que aprender</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t6-p3">A IA não tem responsabilidade — você tem. Ela executa o que pedir, sem julgar consequências. Cabe ao humano decidir <strong>o que vale a pena fazer, por quê, para quem e com quais consequências</strong>. Sem coragem ética, todo o poder dos eixos 1 e 2 pode apontar para o lugar errado.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t6-p3">A IA nÃ£o tem responsabilidade â€” vocÃª tem. Ela executa o que pedir, sem julgar consequÃªncias. Cabe ao humano decidir <strong>o que vale a pena fazer, por quÃª, para quem e com quais consequÃªncias</strong>. Sem coragem Ã©tica, todo o poder dos eixos 1 e 2 pode apontar para o lugar errado.</p>
 </div>
-<!-- Fluxo de decisão ética -->
+<!-- Fluxo de decisÃ£o Ã©tica -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-<svg aria-label="Duas perguntas em sequência: é possível? quase sempre sim com IA; é correto? só aqui você decide e assume a responsabilidade" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
+<svg aria-label="Duas perguntas em sequÃªncia: Ã© possÃ­vel? quase sempre sim com IA; Ã© correto? sÃ³ aqui vocÃª decide e assume a responsabilidade" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs>
 <filter height="180%" id="m22f-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
 <lineargradient id="m22f-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60a5fa"></stop><stop offset="1" stop-color="#3b82f6"></stop></lineargradient>
 <marker id="m22f-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker>
 <marker id="m22f-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
 </defs>
-<!-- pergunta 1: é possível (IA responde fácil) -->
+<!-- pergunta 1: Ã© possÃ­vel (IA responde fÃ¡cil) -->
 <rect fill="#0e1b26" height="48" rx="13" stroke="#38bdf8" stroke-width="2" width="180" x="50" y="76"></rect>
-<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="140" y="98">é possível?</text>
+<text fill="#bfe6ff" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="140" y="98">Ã© possÃ­vel?</text>
 <text fill="#7fb8d8" font-family="Inter,sans-serif" font-size="10.5" text-anchor="middle" x="140" y="115">a IA quase sempre diz "sim"</text>
 <path d="M230,100 L360,100" fill="none" marker-end="url(#m22f-ahc)" opacity="0.6" stroke="#38bdf8" stroke-width="1.8"></path>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="11" font-weight="600" text-anchor="middle" x="295" y="90">sim</text>
-<!-- pergunta 2: é correto? (caixa-foco, só você) -->
+<!-- pergunta 2: Ã© correto? (caixa-foco, sÃ³ vocÃª) -->
 <g filter="url(#m22f-glow)"><rect fill="#0e1622" height="56" rx="14" stroke="url(#m22f-grad)" stroke-width="2.5" width="200" x="362" y="72"></rect></g>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="700" text-anchor="middle" x="462" y="96">é correto?</text>
-<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="462" y="114">só você decide</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="14" font-weight="700" text-anchor="middle" x="462" y="96">Ã© correto?</text>
+<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="462" y="114">sÃ³ vocÃª decide</text>
 <path d="M562,100 L692,100" fill="none" marker-end="url(#m22f-ah)" opacity="0.6" stroke="#60a5fa" stroke-width="1.8"></path>
-<!-- saída: responsabilidade humana -->
+<!-- saÃ­da: responsabilidade humana -->
 <rect fill="#0e1622" height="48" rx="13" stroke="#60a5fa" stroke-width="2" width="256" x="694" y="76"></rect>
-<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="822" y="98">você assume a responsabilidade</text>
-<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="10.5" text-anchor="middle" x="822" y="115">para quem · por quê · consequências</text>
+<text fill="#93c5fd" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="822" y="98">vocÃª assume a responsabilidade</text>
+<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="10.5" text-anchor="middle" x="822" y="115">para quem Â· por quÃª Â· consequÃªncias</text>
 </svg>
-<p class="text-xs text-neutral-400 mt-2 px-1">A IA resolve a primeira pergunta (<strong class="text-blue-400">"é possível?"</strong>) sem esforço. A segunda (<strong class="text-blue-400">"é correto?"</strong>, em destaque) é onde a coragem ética entra — e onde a responsabilidade fica com você, nunca com a máquina.</p>
+<p class="text-xs text-neutral-400 mt-2 px-1">A IA resolve a primeira pergunta (<strong class="text-blue-400">"Ã© possÃ­vel?"</strong>) sem esforÃ§o. A segunda (<strong class="text-blue-400">"Ã© correto?"</strong>, em destaque) Ã© onde a coragem Ã©tica entra â€” e onde a responsabilidade fica com vocÃª, nunca com a mÃ¡quina.</p>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">⚠️</span> O risco de terceirizar a ética</h3>
-<p class="text-neutral-300 text-sm">"A IA que decidiu" não existe como desculpa. Quando você delega a decisão à máquina, você não some da responsabilidade — só perde o controle dela. A coragem ética é manter a mão no leme mesmo quando seria mais cômodo soltar.</p>
+<h3 class="text-lg font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">âš ï¸</span> O risco de terceirizar a Ã©tica</h3>
+<p class="text-neutral-300 text-sm">"A IA que decidiu" nÃ£o existe como desculpa. Quando vocÃª delega a decisÃ£o Ã  mÃ¡quina, vocÃª nÃ£o some da responsabilidade â€” sÃ³ perde o controle dela. A coragem Ã©tica Ã© manter a mÃ£o no leme mesmo quando seria mais cÃ´modo soltar.</p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">📌</span> Por que isso importa</h3>
-<p class="text-neutral-300 text-sm">É o fecho dos dois eixos. "AI Snake Oil" (Princeton) mostra IA vendida como capaz de coisas que não pode fazer — ferramentas que prometem prever desempenho no emprego sem evidência. A coragem ética é o anticorpo: <strong>"é possível, mas é correto?"</strong> aplicado a cada uso da IA.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ðŸ“Œ</span> Por que isso importa</h3>
+<p class="text-neutral-300 text-sm">Ã‰ o fecho dos dois eixos. "AI Snake Oil" (Princeton) mostra IA vendida como capaz de coisas que nÃ£o pode fazer â€” ferramentas que prometem prever desempenho no emprego sem evidÃªncia. A coragem Ã©tica Ã© o anticorpo: <strong>"Ã© possÃ­vel, mas Ã© correto?"</strong> aplicado a cada uso da IA.</p>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">"É correto?"</div><p class="text-xs text-neutral-400">A pergunta que importa na era da IA.</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Responsabilidade</div><p class="text-xs text-neutral-400">Fica com você, não com a máquina.</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Não terceirizar</div><p class="text-xs text-neutral-400">"A IA decidiu" não é desculpa.</p></div>
-<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Anti-grift</div><p class="text-xs text-neutral-400">Ética aplicada a cada uso.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">"Ã‰ correto?"</div><p class="text-xs text-neutral-400">A pergunta que importa na era da IA.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Responsabilidade</div><p class="text-xs text-neutral-400">Fica com vocÃª, nÃ£o com a mÃ¡quina.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">NÃ£o terceirizar</div><p class="text-xs text-neutral-400">"A IA decidiu" nÃ£o Ã© desculpa.</p></div>
+<div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Anti-grift</div><p class="text-xs text-neutral-400">Ã‰tica aplicada a cada uso.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
-<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
-<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">â—‹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">â—</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
-<!-- ===== RESUMO DO MÓDULO ===== -->
+<!-- ===== RESUMO DO MÃ“DULO ===== -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🤝</span> Resumo do módulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ðŸ¤</span> Resumo do mÃ³dulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Empatia genuína</strong><span class="text-neutral-400"> — vínculo real vs. empatia simulada (WEF #7, 50%).</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Conexão humana</strong><span class="text-neutral-400"> — confiança e influência social (WEF #3, 61%).</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Vontade e propósito</strong><span class="text-neutral-400"> — a IA não deseja; você dá rumo (WEF #5, 52%).</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Lidar com incerteza</strong><span class="text-neutral-400"> — pequenas apostas vencem a paralisia (WEF #2, 67%).</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Aprender a aprender</strong><span class="text-neutral-400"> — desaprender e reaprender; a lacuna da IA é sua vantagem (WEF #8, 50% + MIT).</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Coragem ética</strong><span class="text-neutral-400"> — "é possível, mas é correto?"; a responsabilidade é sua.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Empatia genuÃ­na</strong><span class="text-neutral-400"> â€” vÃ­nculo real vs. empatia simulada (WEF #7, 50%).</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">ConexÃ£o humana</strong><span class="text-neutral-400"> â€” confianÃ§a e influÃªncia social (WEF #3, 61%).</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Vontade e propÃ³sito</strong><span class="text-neutral-400"> â€” a IA nÃ£o deseja; vocÃª dÃ¡ rumo (WEF #5, 52%).</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Lidar com incerteza</strong><span class="text-neutral-400"> â€” pequenas apostas vencem a paralisia (WEF #2, 67%).</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Aprender a aprender</strong><span class="text-neutral-400"> â€” desaprender e reaprender; a lacuna da IA Ã© sua vantagem (WEF #8, 50% + MIT).</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">âœ“</span><div><strong class="text-neutral-100">Coragem Ã©tica</strong><span class="text-neutral-400"> â€” "Ã© possÃ­vel, mas Ã© correto?"; a responsabilidade Ã© sua.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-blue-400 mb-2">Você concluiu a Trilha 2.</h3>
-<p class="text-neutral-300">As 12 habilidades humanas estão cobertas (6 de mente + 6 de relação e caráter). O próximo passo é o plano de 4 semanas, no início do curso: rodar os dois eixos em paralelo.</p>
+<h3 class="font-semibold text-blue-400 mb-2">VocÃª concluiu a Trilha 2.</h3>
+<p class="text-neutral-300">As 12 habilidades humanas estÃ£o cobertas (6 de mente + 6 de relaÃ§Ã£o e carÃ¡ter). O prÃ³ximo passo Ã© o plano de 4 semanas, no inÃ­cio do curso: rodar os dois eixos em paralelo.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="modulo-2-1.html">← Módulo 2.1</a>
-<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="index.html">Voltar para a Trilha →</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="modulo-2-1.html">â† MÃ³dulo 2.1</a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="index.html">Voltar para a Trilha â†’</a>
 </div>
 </div>
 </section>
@@ -579,10 +579,10 @@
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>O Caminho Certo da IA · Módulo 2.2 — Habilidades de relação e caráter · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a></p>
+<p>O Caminho Certo da IA Â· MÃ³dulo 2.2 â€” Habilidades de relaÃ§Ã£o e carÃ¡ter Â· <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a></p>
 </div>
 </footer>
-<!-- ===== JS-NÚCLEO v1 ===== -->
+<!-- ===== JS-NÃšCLEO v1 ===== -->
 <script>
     function toggleTopic(button) {
       const topicItem = button.closest('.topic-item');
@@ -607,14 +607,14 @@
         html.classList.toggle('dark');
         const isDark = html.classList.contains('dark');
         localStorage.setItem('theme', isDark ? 'dark' : 'light');
-        try { if (window.INEMA && INEMA.setPref) INEMA.setPref('theme', isDark ? 'inema-dark' : 'claro'); } catch (e) {}
+        try { if (window.ARCKHÉ && ARCKHÉ.setPref) ARCKHÉ.setPref('theme', isDark ? 'ARCKHÉ-dark' : 'claro'); } catch (e) {}
       });
     })();
   </script>
 <!-- ===== INIT (camada de aprendizagem). REL=../.. ===== -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.INEMA && typeof window.INEMA.init === 'function') { window.INEMA.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
 </body>
 </html>
