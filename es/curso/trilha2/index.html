@@ -4,36 +4,36 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="caminho-certo-da-ia" name="ARCKHÉ-course"/>
-<title>Ruta 2 Â· Ser insustituible | El Camino Correcto de la IA</title>
-<!-- ===== MANIFESTO DO CURSO (erro #28) â€” idÃªntico em TODA pÃ¡gina ===== -->
-<script data-ARCKHÉ-manifest="" type="application/json">
+<meta content="caminho-certo-da-ia" name="ARCKHê-course"/>
+<title>Ruta 2 êÂ· Ser insustituible | El Camino Correcto de la IA</title>
+<!-- ===== MANIFESTO DO CURSO (erro #28) ê¢â¬â idêÂªntico em TODA pêÂ¡gina ===== -->
+<script data-ARCKHê-manifest="" type="application/json">
 {
   "course": "caminho-certo-da-ia",
   "courseTitle": "O Caminho Certo da IA",
   "tracks": [
     { "n": "1", "slug": "trilha1", "title": "Alavancar com IA", "color": "emerald",
       "modules": [
-        { "id": "1-1", "slug": "modulo-1-1", "title": "Usar IA como ofÃ­cio", "topics": 7, "href": "curso/trilha1/modulo-1-1.html" }
+        { "id": "1-1", "slug": "modulo-1-1", "title": "Usar IA como ofêÂ­cio", "topics": 7, "href": "curso/trilha1/modulo-1-1.html" }
       ] },
-    { "n": "2", "slug": "trilha2", "title": "Ser insubstituÃ­vel", "color": "blue",
+    { "n": "2", "slug": "trilha2", "title": "Ser insubstituêÂ­vel", "color": "blue",
       "modules": [
         { "id": "2-1", "slug": "modulo-2-1", "title": "Habilidades de mente", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "slug": "modulo-2-2", "title": "Habilidades de relaÃ§Ã£o e carÃ¡ter", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" }
+        { "id": "2-2", "slug": "modulo-2-2", "title": "Habilidades de relaêÂ§êÂ£o e carêÂ¡ter", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" }
       ] }
   ]
 }
   </script>
-<!-- ===== ANTI-FOUC (erro #18) â€” PRIMEIRO, antes do Tailwind/learn.css. REL=../.. ===== -->
+<!-- ===== ANTI-FOUC (erro #18) ê¢â¬â PRIMEIRO, antes do Tailwind/learn.css. REL=../.. ===== -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('ARCKHê.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -42,18 +42,18 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
         }
       } catch (e) { p = clone(DEF); }
 
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
 
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
@@ -68,7 +68,7 @@
 
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -112,7 +112,7 @@
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
 
-    /* ===== Light mode (erro #5) â€” Parte 1 base ===== */
+    /* ===== Light mode (erro #5) ê¢â¬â Parte 1 base ===== */
     html:not(.dark) body { background-color: #f8fafc; }
     html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
     html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
@@ -125,7 +125,7 @@
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
 
-    /* Parte 2 â€” cores de acento (trilha 2 = BLUE â†’ blue-600 #2563eb / rgb 37,99,235) */
+    /* Parte 2 ê¢â¬â cores de acento (trilha 2 = BLUE ê¢â â blue-600 #2563eb / rgb 37,99,235) */
     html:not(.dark) .text-blue-400 { color: #2563eb; }
     html:not(.dark) .bg-blue-500\/20 { background-color: rgba(37, 99, 235, 0.12); }
     html:not(.dark) .bg-blue-500\/10 { background-color: rgba(37, 99, 235, 0.08); }
@@ -141,7 +141,7 @@
     html:not(.dark) .hover\:text-emerald-400:hover { color: #059669; }
     html:not(.dark) .hover\:bg-emerald-500\/10:hover { background-color: rgba(5, 150, 105, 0.08); }
 
-    /* Parte 3 â€” remove gradientes + cores especiais */
+    /* Parte 3 ê¢â¬â remove gradientes + cores especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
     html:not(.dark) .text-primary { color: #a16207; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
@@ -153,14 +153,14 @@
     html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
     html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
 
-    /* Parte 4 â€” nav */
+    /* Parte 4 ê¢â¬â nav */
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
 
-    /* Parte 5 â€” bordas suavizadas no DARK (erro #15) */
+    /* Parte 5 ê¢â¬â bordas suavizadas no DARK (erro #15) */
     .dark .border-dark-600 { border-color: #374151; }
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
-    /* SVG futurista â€” adaptar ao tema claro (SVG-FUTURISTA princÃ­pio 8) */
+    /* SVG futurista ê¢â¬â adaptar ao tema claro (SVG-FUTURISTA princêÂ­pio 8) */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 
     /* Pulso dos agentes do hero SVG (sob prefers-reduced-motion) */
@@ -172,19 +172,19 @@
     }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-blue-600 focus:text-white focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
-<!-- ===== NAV (erro #13) â€” igual em TODAS as pÃ¡ginas. Trilha 2 ativa em blue ===== -->
+<!-- ===== NAV (erro #13) ê¢â¬â igual em TODAS as pêÂ¡ginas. Trilha 2 ativa em blue ===== -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-primary hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ðŸ§­</span>
+<span class="text-2xl">ê°Å¸Â§Â­</span>
 <span class="font-bold text-lg hidden sm:inline">El Camino Correcto de la IA</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -195,9 +195,9 @@
 <span class="sm:hidden">T2</span>
 <span class="hidden sm:inline">Ser irremplazable</span>
 </a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button">
-<span aria-hidden="true">â—·</span><span>Mi recorrido</span>
-<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHê-journey-open="" type="button">
+<span aria-hidden="true">ê¢âÂ·</span><span>Mi recorrido</span>
+<span aria-hidden="true" class="ARCKHê-journey-badge hidden"></span>
 </button>
 <button aria-label="Cambiar entre tema claro y oscuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
@@ -212,18 +212,18 @@
 </div>
 </nav>
 <!-- ===== HEADER DA TRILHA ===== -->
-<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-track="2">
+<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-track="2">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">RUTA 2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ðŸ§  Ser irremplazable</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â§Â  Ser irremplazable</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">
-        La IA ejecuta cada vez mÃ¡s tareas. Lo que ella <strong class="text-blue-400">no sustituye</strong> son las 12 habilidades humanas, y el WEF (Future of Jobs 2025) confirma que son exactamente las mÃ¡s valoradas por las empresas. Esta ruta entrena esas habilidades, divididas en <strong class="text-blue-400">mente</strong> (mÃ³dulo 2.1) y <strong class="text-blue-400">relaciÃ³n y carÃ¡cter</strong> (mÃ³dulo 2.2).
+        La IA ejecuta cada vez mêÂ¡s tareas. Lo que ella <strong class="text-blue-400">no sustituye</strong> son las 12 habilidades humanas, y el WEF (Future of Jobs 2025) confirma que son exactamente las mêÂ¡s valoradas por las empresas. Esta ruta entrena esas habilidades, divididas en <strong class="text-blue-400">mente</strong> (mêÂ³dulo 2.1) y <strong class="text-blue-400">relaciêÂ³n y carêÂ¡cter</strong> (mêÂ³dulo 2.2).
       </p>
 <!-- Anel de progresso da trilha + stats -->
 <div class="grid grid-cols-2 sm:grid-cols-5 gap-4 mt-8 max-w-3xl items-stretch">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">2</div>
-<div class="text-xs text-neutral-400">MÃ³dulos</div>
+<div class="text-xs text-neutral-400">MêÂ³dulos</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">12</div>
@@ -231,21 +231,21 @@
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">~3h</div>
-<div class="text-xs text-neutral-400">DuraciÃ³n</div>
+<div class="text-xs text-neutral-400">DuraciêÂ³n</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-blue-400">Esencial</div>
 <div class="text-xs text-neutral-400">Nivel</div>
 </div>
 <!-- ANEL de progresso da trilha (derivado, erro #21) -->
-<div aria-label="Progreso de la ruta 2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-ring bg-dark-800/50 rounded-lg p-3 border border-dark-600 flex items-center gap-3" data-ARCKHÉ-meter="trilha:2" role="progressbar">
+<div aria-label="Progreso de la ruta 2" aria-valuemax="100" aria-valuemin="0" class="ARCKHê-ring bg-dark-800/50 rounded-lg p-3 border border-dark-600 flex items-center gap-3" data-ARCKHê-meter="trilha:2" role="progressbar">
 <svg aria-hidden="true" class="w-10 h-10 flex-shrink-0" viewbox="0 0 36 36">
 <circle cx="18" cy="18" fill="none" r="16" stroke="#374151" stroke-width="3"></circle>
-<circle cx="18" cy="18" data-ARCKHÉ-ring="" fill="none" r="16" stroke="#60a5fa" stroke-linecap="round" stroke-width="3" transform="rotate(-90 18 18)"></circle>
+<circle cx="18" cy="18" data-ARCKHê-ring="" fill="none" r="16" stroke="#60a5fa" stroke-linecap="round" stroke-width="3" transform="rotate(-90 18 18)"></circle>
 </svg>
 <div>
-<div class="ARCKHÉ-ring__value text-sm font-bold text-blue-400" data-ARCKHÉ-meter-pct="">0%</div>
-<div class="text-xs text-neutral-400" data-ARCKHÉ-meter-frac="">0 de 12</div>
+<div class="ARCKHê-ring__value text-sm font-bold text-blue-400" data-ARCKHê-meter-pct="">0%</div>
+<div class="text-xs text-neutral-400" data-ARCKHê-meter-frac="">0 de 12</div>
 </div>
 </div>
 </div>
@@ -254,7 +254,7 @@
 <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" id="conteudo">
 <!-- ===== HERO SVG (erro #17) ===== -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-12 overflow-hidden">
-<svg aria-label="La IA ejecuta muchas tareas en el centro, pero doce habilidades humanas â€” pensamiento crÃ­tico, empatÃ­a, Ã©tica y otras â€” permanecen alrededor como aquello que la mÃ¡quina no sustituye" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
+<svg aria-label="La IA ejecuta muchas tareas en el centro, pero doce habilidades humanas ê¢â¬â pensamiento crêÂ­tico, empatêÂ­a, êÂ©tica y otras ê¢â¬â permanecen alrededor como aquello que la mêÂ¡quina no sustituye" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
 <lineargradient id="t2idx-grad" x1="0" x2="1" y1="0" y2="1">
 <stop offset="0" stop-color="#60a5fa"></stop><stop offset="1" stop-color="#3b82f6"></stop>
@@ -268,12 +268,12 @@
 <marker id="t2idx-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker>
 </defs>
 <rect fill="url(#t2idx-grid)" height="250" width="1000" x="0" y="0"></rect>
-<!-- nÃºcleo: a IA que executa -->
+<!-- nêÂºcleo: a IA que executa -->
 <g filter="url(#t2idx-glow)">
 <rect fill="#0e1622" height="60" rx="14" stroke="url(#t2idx-grad)" stroke-width="2.5" width="176" x="412" y="95"></rect>
 </g>
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="500" y="120">La IA ejecuta</text>
-<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="500" y="140">cada vez mÃ¡s tareas</text>
+<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="500" y="140">cada vez mêÂ¡s tareas</text>
 <!-- conectores para as habilidades humanas ao redor -->
 <g fill="none" opacity="0.5" stroke="#38bdf8" stroke-width="1.8">
 <path d="M412,110 C320,90 240,70 150,60" marker-end="url(#t2idx-ah)"></path>
@@ -285,15 +285,15 @@
 </g>
 <!-- caixas: habilidades humanas (ciano) -->
 <g font-family="Inter,sans-serif" font-size="12.5" font-weight="600">
-<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="14" y="44"></rect><text fill="#bfe6ff" text-anchor="middle" x="82" y="64">pensamiento crÃ­tico</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="14" y="44"></rect><text fill="#bfe6ff" text-anchor="middle" x="82" y="64">pensamiento crêÂ­tico</text></g>
 <g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="14" y="109"></rect><text fill="#bfe6ff" text-anchor="middle" x="82" y="129">creatividad</text></g>
-<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="14" y="174"></rect><text fill="#bfe6ff" text-anchor="middle" x="82" y="194">alfabetizaciÃ³n en datos</text></g>
-<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="850" y="44"></rect><text fill="#bfe6ff" text-anchor="middle" x="918" y="64">empatÃ­a</text></g>
-<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="850" y="109"></rect><text fill="#bfe6ff" text-anchor="middle" x="918" y="129">conexiÃ³n humana</text></g>
-<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="850" y="174"></rect><text fill="#bfe6ff" text-anchor="middle" x="918" y="194">valentÃ­a Ã©tica</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="14" y="174"></rect><text fill="#bfe6ff" text-anchor="middle" x="82" y="194">alfabetizaciêÂ³n en datos</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="850" y="44"></rect><text fill="#bfe6ff" text-anchor="middle" x="918" y="64">empatêÂ­a</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="850" y="109"></rect><text fill="#bfe6ff" text-anchor="middle" x="918" y="129">conexiêÂ³n humana</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="850" y="174"></rect><text fill="#bfe6ff" text-anchor="middle" x="918" y="194">valentêÂ­a êÂ©tica</text></g>
 </g>
 </svg>
-<p class="text-xs text-neutral-400 mt-2 px-1">En el centro, la IA se encarga de la ejecuciÃ³n. Alrededor (en cian), las habilidades humanas que no puede reemplazar: lo que desarrolla esta ruta. Cuanto mÃ¡s ejecuta la mÃ¡quina, mÃ¡s valiosas se vuelven.</p>
+<p class="text-xs text-neutral-400 mt-2 px-1">En el centro, la IA se encarga de la ejecuciêÂ³n. Alrededor (en cian), las habilidades humanas que no puede reemplazar: lo que desarrolla esta ruta. Cuanto mêÂ¡s ejecuta la mêÂ¡quina, mêÂ¡s valiosas se vuelven.</p>
 </div>
 <!-- ===== MAPA DA TRILHA (erro #12) ===== -->
 <section class="mb-12">
@@ -304,119 +304,119 @@
 <span class="text-blue-400 font-bold text-sm">2.1</span>
 <span class="text-xs text-neutral-500">~90 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ§  Habilidades mentales</h3>
-<p class="text-xs text-neutral-400">Pensar mejor que la mÃ¡quina</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸Â§Â  Habilidades mentales</h3>
+<p class="text-xs text-neutral-400">Pensar mejor que la mêÂ¡quina</p>
 </a>
 <a class="group bg-dark-800 rounded-xl border border-dark-600 hover:border-blue-500/30 p-5 transition-all" href="#modulo-2-2">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold text-sm">2.2</span>
 <span class="text-xs text-neutral-500">~90 min</span>
 </div>
-<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ðŸ¤ Habilidades de relaciÃ³n y carÃ¡cter</h3>
-<p class="text-xs text-neutral-400">Lo que la mÃ¡quina no siente</p>
+<h3 class="font-semibold mb-1 group-hover:text-blue-400 transition-colors">ê°Å¸Â¤Â Habilidades de relaciêÂ³n y carêÂ¡cter</h3>
+<p class="text-xs text-neutral-400">Lo que la mêÂ¡quina no siente</p>
 </a>
 </div>
 </section>
-<!-- ===== CONTEÃšDO DETALHADO (erro #16) ===== -->
+<!-- ===== CONTEêÅ¡DO DETALHADO (erro #16) ===== -->
 <h2 class="text-2xl font-bold mb-6">Contenido detallado</h2>
-<!-- ===== CARD MÃ“DULO 2.1 ===== -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="2-1" data-ARCKHÉ-track="2" id="modulo-2-1">
+<!-- ===== CARD MêâDULO 2.1 ===== -->
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHê-module="2-1" data-ARCKHê-track="2" id="modulo-2-1">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold">2.1</span>
-<span class="text-xs text-neutral-500">~90 min Â· 6 temas</span>
+<span class="text-xs text-neutral-500">~90 min êÂ· 6 temas</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸ§  Habilidades mentales</h3>
-<p class="text-neutral-400 text-sm">Pensamiento crÃ­tico, creatividad, nexialismo, repertorio, alfabetizaciÃ³n en datos y priorizaciÃ³n. Las habilidades cognitivas que deciden quÃ© ejecuta la IA y que distinguen a quienes usan IA con criterio de quienes se vuelven dependientes de ella.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸Â§Â  Habilidades mentales</h3>
+<p class="text-neutral-400 text-sm">Pensamiento crêÂ­tico, creatividad, nexialismo, repertorio, alfabetizaciêÂ³n en datos y priorizaciêÂ³n. Las habilidades cognitivas que deciden quêÂ© ejecuta la IA y que distinguen a quienes usan IA con criterio de quienes se vuelven dependientes de ella.</p>
 </div>
 <div class="divide-y divide-dark-600">
-<!-- TÃ³pico 1 -->
+<!-- TêÂ³pico 1 -->
 <div class="topic-item">
 <button class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">ðŸ”</span>
-<div><span class="font-medium">Pensamiento crÃ­tico</span><span class="text-neutral-500 text-sm ml-2">- no aceptar todo automÃ¡ticamente</span></div>
+<span class="text-lg">ê°Å¸âÂ</span>
+<div><span class="font-medium">Pensamiento crêÂ­tico</span><span class="text-neutral-500 text-sm ml-2">- no aceptar todo automêÂ¡ticamente</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Cuestionar informaciÃ³n, separar hechos de opiniones y decidir con base en evidencias, no en lo que suena convincente.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La IA inventa datos con confianza (alucinaciÃ³n). Sin pensamiento crÃ­tico, te vuelves rehÃ©n de la respuesta de la mÃ¡quina.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Evidencia sobre elocuencia Â· alucinaciÃ³n Â· la habilidad n.Âº 1 del WEF (pensamiento analÃ­tico, 69%).</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Cuestionar informaciêÂ³n, separar hechos de opiniones y decidir con base en evidencias, no en lo que suena convincente.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La IA inventa datos con confianza (alucinaciêÂ³n). Sin pensamiento crêÂ­tico, te vuelves rehêÂ©n de la respuesta de la mêÂ¡quina.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Evidencia sobre elocuencia êÂ· alucinaciêÂ³n êÂ· la habilidad n.êÂº 1 del WEF (pensamiento analêÂ­tico, 69%).</p></div>
 </div>
 </div>
 </div>
-<!-- TÃ³pico 2 -->
+<!-- TêÂ³pico 2 -->
 <div class="topic-item">
 <button class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ’¡</span>
+<span class="text-lg">ê°Å¸âÂ¡</span>
 <div><span class="font-medium">Creatividad</span><span class="text-neutral-500 text-sm ml-2">- generar ideas y soluciones nuevas</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Combinar referencias, imaginar posibilidades y encontrar soluciones diferentes a partir de la experiencia, la emociÃ³n y el propÃ³sito.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La IA recombina lo que ya existe; la chispa del problema nuevo y el gusto que decide quÃ© sirve siguen siendo humanos.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">RecombinaciÃ³n vs. originaciÃ³n Â· divergir y converger Â· WEF #4 (pensamiento creativo, 57%).</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Combinar referencias, imaginar posibilidades y encontrar soluciones diferentes a partir de la experiencia, la emociêÂ³n y el propêÂ³sito.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La IA recombina lo que ya existe; la chispa del problema nuevo y el gusto que decide quêÂ© sirve siguen siendo humanos.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">RecombinaciêÂ³n vs. originaciêÂ³n êÂ· divergir y converger êÂ· WEF #4 (pensamiento creativo, 57%).</p></div>
 </div>
 </div>
 </div>
-<!-- TÃ³pico 3 -->
+<!-- TêÂ³pico 3 -->
 <div class="topic-item">
 <button class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ•¸ï¸</span>
-<div><span class="font-medium">Nexialismo</span><span class="text-neutral-500 text-sm ml-2">- conectar Ã¡reas diferentes</span></div>
+<span class="text-lg">ê°Å¸â¢Â¸ê¯Â¸Â</span>
+<div><span class="font-medium">Nexialismo</span><span class="text-neutral-500 text-sm ml-2">- conectar êÂ¡reas diferentes</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Ver las relaciones entre tecnologÃ­a, comportamiento, economÃ­a y cultura â€” conectar puntos que parecen separados.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La IA ofrece respuestas especÃ­ficas; quien une los puntos con conocimiento tÃ¡cito es el humano de visiÃ³n amplia.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Conocimiento tÃ¡cito Â· interdisciplinariedad Â· juicio experto (Princeton/Mitchell).</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Ver las relaciones entre tecnologêÂ­a, comportamiento, economêÂ­a y cultura ê¢â¬â conectar puntos que parecen separados.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La IA ofrece respuestas especêÂ­ficas; quien une los puntos con conocimiento têÂ¡cito es el humano de visiêÂ³n amplia.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Conocimiento têÂ¡cito êÂ· interdisciplinariedad êÂ· juicio experto (Princeton/Mitchell).</p></div>
 </div>
 </div>
 </div>
-<!-- TÃ³pico 4 -->
+<!-- TêÂ³pico 4 -->
 <div class="topic-item">
 <button class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸ“š</span>
+<span class="text-lg">ê°Å¸âÅ¡</span>
 <div><span class="font-medium">Repertorio</span><span class="text-neutral-500 text-sm ml-2">- experiencias y referencias acumuladas</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">El conjunto de experiencias, lecturas y ejemplos que sustenta las buenas preguntas y el buen criterio.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Quien tiene poco conocimiento depende demasiado de los demÃ¡s â€”incluso de la IAâ€” y no sabe evaluar su respuesta.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">El repertorio alimenta el prompt Â· selecciÃ³n de fuentes Â· leer fuera de tu propia Ã¡rea.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">El conjunto de experiencias, lecturas y ejemplos que sustenta las buenas preguntas y el buen criterio.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Quien tiene poco conocimiento depende demasiado de los demêÂ¡s ê¢â¬âincluso de la IAê¢â¬â y no sabe evaluar su respuesta.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">El repertorio alimenta el prompt êÂ· selecciêÂ³n de fuentes êÂ· leer fuera de tu propia êÂ¡rea.</p></div>
 </div>
 </div>
 </div>
-<!-- TÃ³pico 5 -->
+<!-- TêÂ³pico 5 -->
 <div class="topic-item">
 <button class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ“Š</span>
-<div><span class="font-medium">AlfabetizaciÃ³n de datos</span><span class="text-neutral-500 text-sm ml-2">- no dejarse engaÃ±ar por los nÃºmeros</span></div>
+<span class="text-lg">ê°Å¸âÅ </span>
+<div><span class="font-medium">AlfabetizaciêÂ³n de datos</span><span class="text-neutral-500 text-sm ml-2">- no dejarse engaêÂ±ar por los nêÂºmeros</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Leer, interpretar y cuestionar datos para decidir mejor, sin dejarte engaÃ±ar por un grÃ¡fico atractivo o una mÃ©trica de vanidad.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">El error de evaluaciÃ³n n.Âº 1 es confiar en la mÃ©trica del vendedor en vez de cuestionar la Â«ground truthÂ» (la respuesta correcta real).</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Ground truth Â· mÃ©trica de vanidad Â· WEF #6 (alfabetizaciÃ³n tecnolÃ³gica, 51%).</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Leer, interpretar y cuestionar datos para decidir mejor, sin dejarte engaêÂ±ar por un grêÂ¡fico atractivo o una mêÂ©trica de vanidad.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">El error de evaluaciêÂ³n n.êÂº 1 es confiar en la mêÂ©trica del vendedor en vez de cuestionar la êÂ«ground truthêÂ» (la respuesta correcta real).</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Ground truth êÂ· mêÂ©trica de vanidad êÂ· WEF #6 (alfabetizaciêÂ³n tecnolêÂ³gica, 51%).</p></div>
 </div>
 </div>
 </div>
-<!-- TÃ³pico 6 -->
+<!-- TêÂ³pico 6 -->
 <div class="topic-item">
 <button class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">ðŸŽ¯</span>
-<div><span class="font-medium">Definir quÃ© hacer</span><span class="text-neutral-500 text-sm ml-2">- decidir prioridades</span></div>
+<span class="text-lg">ê°Å¸Å½Â¯</span>
+<div><span class="font-medium">Definir quêÂ© hacer</span><span class="text-neutral-500 text-sm ml-2">- decidir prioridades</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Decidir quÃ© problema importa y quÃ© se debe hacer â€” no solo ejecutar mÃ¡s rÃ¡pido.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Ejecutar se volviÃ³ barato; decidir bien, mÃ¡s valioso. La ilusiÃ³n METR muestra que la velocidad percibida engaÃ±a.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Ejecutar â‰  decidir Â· la ilusiÃ³n METR Â· costo de oportunidad.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Decidir quêÂ© problema importa y quêÂ© se debe hacer ê¢â¬â no solo ejecutar mêÂ¡s rêÂ¡pido.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Ejecutar se volviêÂ³ barato; decidir bien, mêÂ¡s valioso. La ilusiêÂ³n METR muestra que la velocidad percibida engaêÂ±a.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Ejecutar ê¢â°Â  decidir êÂ· la ilusiêÂ³n METR êÂ· costo de oportunidad.</p></div>
 </div>
 </div>
 </div>
@@ -426,104 +426,104 @@
 <a class="px-4 py-2 text-sm bg-blue-600 hover:bg-blue-500 text-white rounded-lg transition-colors" href="modulo-2-1.html">Ver completo</a>
 </div>
 </div>
-<!-- ===== CARD MÃ“DULO 2.2 ===== -->
-<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHÉ-module="2-2" data-ARCKHÉ-track="2" id="modulo-2-2">
+<!-- ===== CARD MêâDULO 2.2 ===== -->
+<div class="bg-dark-800 rounded-xl border border-dark-600 mb-6" data-ARCKHê-module="2-2" data-ARCKHê-track="2" id="modulo-2-2">
 <div class="p-6 border-b border-dark-600">
 <div class="flex items-center justify-between mb-2">
 <span class="text-blue-400 font-bold">2.2</span>
-<span class="text-xs text-neutral-500">~90 min Â· 6 temas</span>
+<span class="text-xs text-neutral-500">~90 min êÂ· 6 temas</span>
 </div>
-<h3 class="text-2xl font-bold mb-2">ðŸ¤ Habilidades de relaciÃ³n y carÃ¡cter</h3>
-<p class="text-neutral-400 text-sm">EmpatÃ­a, conexiÃ³n humana, voluntad y propÃ³sito, lidiar con la incertidumbre, aprender a aprender y valentÃ­a Ã©tica. Lo que la mÃ¡quina no siente y lo que mÃ¡s valor gana a medida que el mundo se vuelve mÃ¡s digital.</p>
+<h3 class="text-2xl font-bold mb-2">ê°Å¸Â¤Â Habilidades de relaciêÂ³n y carêÂ¡cter</h3>
+<p class="text-neutral-400 text-sm">EmpatêÂ­a, conexiêÂ³n humana, voluntad y propêÂ³sito, lidiar con la incertidumbre, aprender a aprender y valentêÂ­a êÂ©tica. Lo que la mêÂ¡quina no siente y lo que mêÂ¡s valor gana a medida que el mundo se vuelve mêÂ¡s digital.</p>
 </div>
 <div class="divide-y divide-dark-600">
-<!-- TÃ³pico 1 -->
+<!-- TêÂ³pico 1 -->
 <div class="topic-item">
 <button class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
-<span class="text-lg">â¤ï¸</span>
-<div><span class="font-medium">EmpatÃ­a genuina</span><span class="text-neutral-500 text-sm ml-2">- entender de verdad a la otra persona</span></div>
+<span class="text-lg">ê¢ÂÂ¤ê¯Â¸Â</span>
+<div><span class="font-medium">EmpatêÂ­a genuina</span><span class="text-neutral-500 text-sm ml-2">- entender de verdad a la otra persona</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Ponerte en el lugar de la otra persona en profundidad â€”sus dolores, miedos y contextoâ€” y actuar a partir de eso.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La IA simula empatÃ­a con palabras, pero no siente ni crea un vÃ­nculo real. El vÃ­nculo verdadero es una ventaja humana.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">EmpatÃ­a simulada vs. sentida Â· escucha activa Â· WEF #7 (empatÃ­a y escucha activa, 50%).</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Ponerte en el lugar de la otra persona en profundidad ê¢â¬âsus dolores, miedos y contextoê¢â¬â y actuar a partir de eso.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La IA simula empatêÂ­a con palabras, pero no siente ni crea un vêÂ­nculo real. El vêÂ­nculo verdadero es una ventaja humana.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">EmpatêÂ­a simulada vs. sentida êÂ· escucha activa êÂ· WEF #7 (empatêÂ­a y escucha activa, 50%).</p></div>
 </div>
 </div>
 </div>
-<!-- TÃ³pico 2 -->
+<!-- TêÂ³pico 2 -->
 <div class="topic-item">
 <button class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
-<span class="text-lg">ðŸ¤</span>
-<div><span class="font-medium">ConexiÃ³n humana</span><span class="text-neutral-500 text-sm ml-2">- confianza, presencia, influencia</span></div>
+<span class="text-lg">ê°Å¸Â¤Â</span>
+<div><span class="font-medium">ConexiêÂ³n humana</span><span class="text-neutral-500 text-sm ml-2">- confianza, presencia, influencia</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Crear confianza, colaboraciÃ³n y relaciones reales: liderar e influir en las personas.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Cuanto mÃ¡s digital es el mundo, mÃ¡s valiosa es la conexiÃ³n verdadera. Las personas confÃ­an y compran a otras personas.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Confianza Â· presencia Â· WEF #3 (liderazgo e influencia social, 61%).</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Crear confianza, colaboraciêÂ³n y relaciones reales: liderar e influir en las personas.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Cuanto mêÂ¡s digital es el mundo, mêÂ¡s valiosa es la conexiêÂ³n verdadera. Las personas confêÂ­an y compran a otras personas.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Confianza êÂ· presencia êÂ· WEF #3 (liderazgo e influencia social, 61%).</p></div>
 </div>
 </div>
 </div>
-<!-- TÃ³pico 3 -->
+<!-- TêÂ³pico 3 -->
 <div class="topic-item">
 <button class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
-<span class="text-lg">ðŸ”¥</span>
-<div><span class="font-medium">Voluntad y propÃ³sito</span><span class="text-neutral-500 text-sm ml-2">- direcciÃ³n y energÃ­a interna</span></div>
+<span class="text-lg">ê°Å¸âÂ¥</span>
+<div><span class="font-medium">Voluntad y propêÂ³sito</span><span class="text-neutral-500 text-sm ml-2">- direcciêÂ³n y energêÂ­a interna</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">La voluntad es la energÃ­a para actuar; el propÃ³sito es la claridad del porquÃ©. Juntos, dan direcciÃ³n.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La IA no tiene deseos propios: no quiere construir una vida, cumplir un sueÃ±o ni defender una causa. TÃº sÃ­.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">MotivaciÃ³n intrÃ­nseca Â· autoconciencia Â· WEF #5 (motivaciÃ³n y autoconciencia, 52%).</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">La voluntad es la energêÂ­a para actuar; el propêÂ³sito es la claridad del porquêÂ©. Juntos, dan direcciêÂ³n.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La IA no tiene deseos propios: no quiere construir una vida, cumplir un sueêÂ±o ni defender una causa. TêÂº sêÂ­.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">MotivaciêÂ³n intrêÂ­nseca êÂ· autoconciencia êÂ· WEF #5 (motivaciêÂ³n y autoconciencia, 52%).</p></div>
 </div>
 </div>
 </div>
-<!-- TÃ³pico 4 -->
+<!-- TêÂ³pico 4 -->
 <div class="topic-item">
 <button class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">4</span>
-<span class="text-lg">ðŸŒŠ</span>
+<span class="text-lg">ê°Å¸ÅÅ </span>
 <div><span class="font-medium">Lidiar con la incertidumbre</span><span class="text-neutral-500 text-sm ml-2">- actuar sin tener todas las respuestas</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Actuar, adaptarse y seguir adelante incluso sin tener plena certeza: resiliencia ante el cambio.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">El mundo cambia rÃ¡pido y la IA lo acelera aÃºn mÃ¡s. Quien necesita seguridad absoluta para actuar se queda paralizado.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Resiliencia Â· pequeÃ±as apuestas Â· WEF #2 (resiliencia, flexibilidad y agilidad, 67%).</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Actuar, adaptarse y seguir adelante incluso sin tener plena certeza: resiliencia ante el cambio.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">El mundo cambia rêÂ¡pido y la IA lo acelera aêÂºn mêÂ¡s. Quien necesita seguridad absoluta para actuar se queda paralizado.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Resiliencia êÂ· pequeêÂ±as apuestas êÂ· WEF #2 (resiliencia, flexibilidad y agilidad, 67%).</p></div>
 </div>
 </div>
 </div>
-<!-- TÃ³pico 5 -->
+<!-- TêÂ³pico 5 -->
 <div class="topic-item">
 <button class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">5</span>
-<span class="text-lg">ðŸ§ </span>
+<span class="text-lg">ê°Å¸Â§Â </span>
 <div><span class="font-medium">Aprender a aprender</span><span class="text-neutral-500 text-sm ml-2">- estudiar, desaprender, volver a aprender</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Aprender continuamente, dejar atrÃ¡s lo que quedÃ³ obsoleto y volver a aprender lo que cambiÃ³.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">Con la IA, el conocimiento tÃ©cnico envejece rÃ¡pido. ~39% de las habilidades cambiarÃ¡n para 2030 (WEF).</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Desaprender Â· la brecha de aprendizaje de la IA (MIT) Â· WEF #8 (curiosidad y aprendizaje permanente, 50%).</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Aprender continuamente, dejar atrêÂ¡s lo que quedêÂ³ obsoleto y volver a aprender lo que cambiêÂ³.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">Con la IA, el conocimiento têÂ©cnico envejece rêÂ¡pido. ~39% de las habilidades cambiarêÂ¡n para 2030 (WEF).</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">Desaprender êÂ· la brecha de aprendizaje de la IA (MIT) êÂ· WEF #8 (curiosidad y aprendizaje permanente, 50%).</p></div>
 </div>
 </div>
 </div>
-<!-- TÃ³pico 6 -->
+<!-- TêÂ³pico 6 -->
 <div class="topic-item">
 <button class="w-full px-6 py-4 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left" onclick="toggleTopic(this)">
 <span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-sm font-bold flex items-center justify-center flex-shrink-0">6</span>
-<span class="text-lg">âš–ï¸</span>
-<div><span class="font-medium">ValentÃ­a Ã©tica</span><span class="text-neutral-500 text-sm ml-2">- hacer lo correcto incluso cuando es difÃ­cil</span></div>
+<span class="text-lg">ê¢Å¡âê¯Â¸Â</span>
+<div><span class="font-medium">ValentêÂ­a êÂ©tica</span><span class="text-neutral-500 text-sm ml-2">- hacer lo correcto incluso cuando es difêÂ­cil</span></div>
 </button>
 <div class="topic-explanation px-6 pb-4">
 <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-<div><span class="text-blue-400 font-semibold">QuÃ© es:</span><p class="text-neutral-300 text-sm">Tener principios y actuar de acuerdo con ellos en un mundo donde la tecnologÃ­a sirve tanto para ayudar como para manipular.</p></div>
-<div><span class="text-blue-400 font-semibold">Por quÃ© aprender:</span><p class="text-neutral-300 text-sm">La pregunta clave dejÃ³ de ser solo Â«Â¿es posible?Â» y pasÃ³ a ser Â«Â¿es posible, pero es correcto?Â». No delegues esto en la mÃ¡quina.</p></div>
-<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">"Â¿Es posible, pero es correcto?" Â· responsabilidad Â· no delegar la decisiÃ³n a la IA.</p></div>
+<div><span class="text-blue-400 font-semibold">QuêÂ© es:</span><p class="text-neutral-300 text-sm">Tener principios y actuar de acuerdo con ellos en un mundo donde la tecnologêÂ­a sirve tanto para ayudar como para manipular.</p></div>
+<div><span class="text-blue-400 font-semibold">Por quêÂ© aprender:</span><p class="text-neutral-300 text-sm">La pregunta clave dejêÂ³ de ser solo êÂ«êÂ¿es posible?êÂ» y pasêÂ³ a ser êÂ«êÂ¿es posible, pero es correcto?êÂ». No delegues esto en la mêÂ¡quina.</p></div>
+<div><span class="text-blue-400 font-semibold">Conceptos clave:</span><p class="text-neutral-300 text-sm">"êÂ¿Es posible, pero es correcto?" êÂ· responsabilidad êÂ· no delegar la decisiêÂ³n a la IA.</p></div>
 </div>
 </div>
 </div>
@@ -533,37 +533,37 @@
 <a class="px-4 py-2 text-sm bg-blue-600 hover:bg-blue-500 text-white rounded-lg transition-colors" href="modulo-2-2.html">Ver completo</a>
 </div>
 </div>
-<!-- ===== NAVEGAÃ‡ÃƒO ENTRE TRILHAS ===== -->
+<!-- ===== NAVEGAêâ¡êÆO ENTRE TRILHAS ===== -->
 <div class="flex flex-col sm:flex-row gap-4 mt-10">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha1/index.html">â† Ruta 1 Â· Aprovechar la IA</a>
-<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="../../index.html">Volver al inicio â†‘</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="../trilha1/index.html">ê¢â Â Ruta 1 êÂ· Aprovechar la IA</a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="../../index.html">Volver al inicio ê¢â â</a>
 </div>
 </main>
-<!-- ===== MODAIS (erro #7 â€” iframe) ===== -->
+<!-- ===== MODAIS (erro #7 ê¢â¬â iframe) ===== -->
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-2-1" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
 <div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.1</span><span class="font-semibold">Habilidades mentales</span></div>
-<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-1.html" title="MÃ³dulo 2.1"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-1.html" title="MêÂ³dulo 2.1"></iframe>
 </div>
 </div>
 <div class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/80" id="modal-2-2" onclick="if(event.target === this) closeModal()">
 <div class="bg-dark-800 rounded-xl w-full max-w-6xl h-[95vh] flex flex-col border border-dark-600">
 <div class="p-4 border-b border-dark-600 flex justify-between items-center flex-shrink-0">
-<div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.2</span><span class="font-semibold">Habilidades de relaciÃ³n y carÃ¡cter</span></div>
-<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">Ã—</button>
+<div class="flex items-center space-x-3"><span class="text-blue-400 font-bold">2.2</span><span class="font-semibold">Habilidades de relaciêÂ³n y carêÂ¡cter</span></div>
+<button aria-label="Cerrar" class="text-neutral-400 hover:text-white text-2xl leading-none" onclick="closeModal()">êâ</button>
 </div>
-<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-2.html" title="MÃ³dulo 2.2"></iframe>
+<iframe class="flex-1 w-full rounded-b-xl" src="modulo-2-2.html" title="MêÂ³dulo 2.2"></iframe>
 </div>
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>El Camino Correcto de la IA Â· Ruta 2 â€” Ser irreemplazable Â· <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a></p>
+<p>El Camino Correcto de la IA êÂ· Ruta 2 ê¢â¬â Ser irreemplazable êÂ· <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a></p>
 </div>
 </footer>
-<!-- ===== JS-NÃšCLEO v1 ===== -->
+<!-- ===== JS-NêÅ¡CLEO v1 ===== -->
 <script>
     function toggleTopic(button) {
       const topicItem = button.closest('.topic-item');
@@ -598,7 +598,7 @@
         const isDark = html.classList.contains('dark');
         localStorage.setItem('theme', isDark ? 'dark' : 'light');
         try {
-          if (window.ARCKHÉ && ARCKHÉ.setPref) ARCKHÉ.setPref('theme', isDark ? 'ARCKHÉ-dark' : 'claro');
+          if (window.ARCKHê && ARCKHê.setPref) ARCKHê.setPref('theme', isDark ? 'ARCKHê-dark' : 'claro');
         } catch (e) {}
       });
     })();
@@ -606,7 +606,7 @@
 <!-- ===== INIT (camada de aprendizagem). REL=../.. ===== -->
 <script src="../../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
+    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
   </script>
 </body>
 </html>
