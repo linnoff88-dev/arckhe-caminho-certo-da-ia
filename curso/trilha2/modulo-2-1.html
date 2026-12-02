@@ -4,10 +4,10 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="caminho-certo-da-ia" name="ARCKHê-course"/>
+<meta content="caminho-certo-da-ia" name="ARCKHÉ-course"/>
 <title>MêÂ³dulo 2.1 êÂ· Habilidades de mente | O Caminho Certo da IA</title>
 <!-- ===== MANIFESTO DO CURSO (erro #28) ===== -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "caminho-certo-da-ia",
   "courseTitle": "O Caminho Certo da IA",
@@ -29,22 +29,22 @@
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHê-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var THEMES = { 'ARCKHÉ-dark': { dark: true, attr: null, cs: 'dark' }, 'claro': { dark: false, attr: null, cs: 'light' }, 'sepia': { dark: false, attr: 'sepia', cs: 'light' }, 'foco': { dark: null, attr: 'foco', cs: null }, 'contraste': { dark: true, attr: 'contraste', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter'); html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString()); s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch'); s.setProperty('--lh-body', (+p.leading || 1.7).toString());
       var fam = p.font === 'system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font === 'leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -67,7 +67,7 @@
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
     section[id^="topico-"] { scroll-margin-top: 5rem; }
-    [data-ARCKHê-topic] { scroll-margin-top: 5rem; }
+    [data-ARCKHÉ-topic] { scroll-margin-top: 5rem; }
 
     /* Light mode ê¢â¬â base */
     html:not(.dark) body { background-color: #f8fafc; }
@@ -126,7 +126,7 @@
   </style>
 <link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-caminho-certo-da-ia/curso/trilha2/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-caminho-certo-da-ia/en/curso/trilha2/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-caminho-certo-da-ia/es/curso/trilha2/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-blue-600 focus:text-white focus:rounded-lg" href="#conteudo">Pular para o conteêÂºdo</a>
 <!-- ===== NAV ===== -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -138,7 +138,7 @@
 <span class="font-bold text-lg hidden sm:inline">O Caminho Certo da IA</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -147,9 +147,9 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="index.html">
 <span class="sm:hidden">T2</span><span class="hidden sm:inline">Ser insubstituêÂ­vel</span>
 </a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHê-journey-open="" type="button">
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button">
 <span aria-hidden="true">ê¢âÂ·</span><span>Minha jornada</span>
-<span aria-hidden="true" class="ARCKHê-journey-badge hidden"></span>
+<span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span>
 </button>
 <button aria-label="Alternar tema claro/escuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -168,7 +168,7 @@
 </div>
 </nav>
 <!-- ===== HEADER DO MêâDULO ===== -->
-<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="2-1" data-ARCKHê-track="2">
+<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="2-1" data-ARCKHÉ-track="2">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MêâDULO 2.1</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Â§Â  Habilidades de mente</h1>
@@ -180,26 +180,26 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Mente</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <!-- Barra de progresso do mêÂ³dulo (derivada) -->
-<div aria-label="Progresso do mêÂ³dulo 2.1" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-ARCKHê-meter="modulo:2-1" role="progressbar">
+<div aria-label="Progresso do mêÂ³dulo 2.1" aria-valuemax="100" aria-valuemin="0" class="mt-6 max-w-2xl" data-ARCKHÉ-meter="modulo:2-1" role="progressbar">
 <div class="flex items-center justify-between text-sm mb-1">
-<span class="ARCKHê-meter-label text-neutral-400" data-ARCKHê-meter-frac="">0 de 6</span>
-<span class="text-blue-400 font-semibold" data-ARCKHê-meter-pct="">0%</span>
+<span class="ARCKHÉ-meter-label text-neutral-400" data-ARCKHÉ-meter-frac="">0 de 6</span>
+<span class="text-blue-400 font-semibold" data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="ARCKHê-bar h-2 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHê-bar__fill h-full rounded-full bg-blue-500" data-ARCKHê-meter-fill="" style="width:0%"></div></div>
+<div class="ARCKHÉ-bar h-2 rounded-full bg-dark-700 overflow-hidden"><div class="ARCKHÉ-bar__fill h-full rounded-full bg-blue-500" data-ARCKHÉ-meter-fill="" style="width:0%"></div></div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[220px_1fr] lg:gap-10">
 <!-- ===== TOC sticky ===== -->
-<nav aria-label="êÂndice da pêÂ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHê-toc="">
-<p class="text-sm text-neutral-400 mb-2">SeêÂ§êÂ£o <span class="ARCKHê-toc-pos" data-ARCKHê-section-counter="">1</span> de 6</p>
+<nav aria-label="êÂndice da pêÂ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-2">SeêÂ§êÂ£o <span class="ARCKHÉ-toc-pos" data-ARCKHÉ-section-counter="">1</span> de 6</p>
 <ul class="space-y-1 text-sm">
-<li><a class="ARCKHê-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-1">1. Pensamento crêÂ­tico</a></li>
-<li><a class="ARCKHê-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-2">2. Criatividade</a></li>
-<li><a class="ARCKHê-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-3">3. Nexialismo</a></li>
-<li><a class="ARCKHê-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-4">4. RepertêÂ³rio</a></li>
-<li><a class="ARCKHê-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-5">5. Data literacy</a></li>
-<li><a class="ARCKHê-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-6">6. Definir o que fazer</a></li>
+<li><a class="ARCKHÉ-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-1">1. Pensamento crêÂ­tico</a></li>
+<li><a class="ARCKHÉ-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-2">2. Criatividade</a></li>
+<li><a class="ARCKHÉ-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-3">3. Nexialismo</a></li>
+<li><a class="ARCKHÉ-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-4">4. RepertêÂ³rio</a></li>
+<li><a class="ARCKHÉ-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-5">5. Data literacy</a></li>
+<li><a class="ARCKHÉ-toc-link block px-2 py-1 rounded hover:bg-dark-700 text-neutral-400 hover:text-blue-400" href="#topico-6">6. Definir o que fazer</a></li>
 </ul>
 </nav>
 <main class="min-w-0" id="conteudo">
@@ -242,25 +242,25 @@
 </div>
 <h2 class="text-2xl font-bold mb-8">ConteêÂºdo detalhado</h2>
 <!-- ===================== TêâPICO 1 ê¢â¬â PENSAMENTO CRêÂTICO ===================== -->
-<section class="mb-16" data-ARCKHê-module="2-1" data-ARCKHê-topic="modulo-2-1#topico-1" data-ARCKHê-track="2" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-module="2-1" data-ARCKHÉ-topic="modulo-2-1#topico-1" data-ARCKHÉ-track="2" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ Pensamento crêÂ­tico</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button">
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button">
 <span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t1-p1">Pensamento crêÂ­tico êÂ© a capacidade de <strong class="text-blue-400">questionar uma informaêÂ§êÂ£o antes de aceitêÂ¡-la</strong>: separar o que êÂ© fato do que êÂ© opiniêÂ£o, exigir evidêÂªncia e decidir com base nela ê¢â¬â nêÂ£o no que soa convincente.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t1-p1">Pensamento crêÂ­tico êÂ© a capacidade de <strong class="text-blue-400">questionar uma informaêÂ§êÂ£o antes de aceitêÂ¡-la</strong>: separar o que êÂ© fato do que êÂ© opiniêÂ£o, exigir evidêÂªncia e decidir com base nela ê¢â¬â nêÂ£o no que soa convincente.</p>
 <div class="bg-dark-700/60 border border-dark-600 rounded-lg p-4 mb-6 text-sm">
 <p class="text-neutral-300"><strong class="text-blue-400">Novo aqui?</strong> Quando a IA "<strong>alucina</strong>", ela inventa um fato (um nêÂºmero, uma citaêÂ§êÂ£o, um link) que <em>parece</em> verdadeiro mas nêÂ£o existe ê¢â¬â e diz isso com a mesma confianêÂ§a de uma resposta correta. Pensamento crêÂ­tico êÂ© o que pega isso.</p>
 </div>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">O que êÂ©</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t1-p2">êâ° um hêÂ¡bito de checagem: <em>de onde veio isso? quem ganha se eu acreditar? o que falta aqui?</em> Aplicado êÂ  IA, êÂ© nêÂ£o tratar a resposta como verdade sêÂ³ porque estêÂ¡ bem escrita. O modelo gera texto que soa autoritativo mesmo quando estêÂ¡ errado ê¢â¬â a fluêÂªncia nêÂ£o êÂ© prova de correêÂ§êÂ£o.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t1-p2">êâ° um hêÂ¡bito de checagem: <em>de onde veio isso? quem ganha se eu acreditar? o que falta aqui?</em> Aplicado êÂ  IA, êÂ© nêÂ£o tratar a resposta como verdade sêÂ³ porque estêÂ¡ bem escrita. O modelo gera texto que soa autoritativo mesmo quando estêÂ¡ errado ê¢â¬â a fluêÂªncia nêÂ£o êÂ© prova de correêÂ§êÂ£o.</p>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">Por que aprender</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t1-p3">Quem nêÂ£o pensa criticamente vira <strong class="text-red-400">refêÂ©m da resposta da mêÂ¡quina</strong>. Num campo que muda toda semana, a habilidade que mais protege vocêÂª êÂ© a de duvidar bem ê¢â¬â saber qual nêÂºmero confiar, qual fonte cobrar, qual conclusêÂ£o recusar.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t1-p3">Quem nêÂ£o pensa criticamente vira <strong class="text-red-400">refêÂ©m da resposta da mêÂ¡quina</strong>. Num campo que muda toda semana, a habilidade que mais protege vocêÂª êÂ© a de duvidar bem ê¢â¬â saber qual nêÂºmero confiar, qual fonte cobrar, qual conclusêÂ£o recusar.</p>
 </div>
 <!-- TIP BOX lastro WEF -->
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
@@ -310,32 +310,32 @@ AfirmaêÂ§êÂ£o: "&lt;cole aqui a afirmaêÂ§êÂ£o que vocêÂ�
 </div>
 <!-- Marcar lido -->
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TêâPICO 2 ê¢â¬â CRIATIVIDADE ===================== -->
-<section class="mb-16" data-ARCKHê-module="2-1" data-ARCKHê-topic="modulo-2-1#topico-2" data-ARCKHê-track="2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-module="2-1" data-ARCKHÉ-topic="modulo-2-1#topico-2" data-ARCKHÉ-track="2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÂ¡ Criatividade</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button">
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button">
 <span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t2-p1">Criatividade êÂ© <strong class="text-blue-400">combinar referêÂªncias e imaginar possibilidades que ainda nêÂ£o existem</strong> ê¢â¬â achar a saêÂ­da diferente, nêÂ£o a mêÂ©dia das saêÂ­das conhecidas.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t2-p1">Criatividade êÂ© <strong class="text-blue-400">combinar referêÂªncias e imaginar possibilidades que ainda nêÂ£o existem</strong> ê¢â¬â achar a saêÂ­da diferente, nêÂ£o a mêÂ©dia das saêÂ­das conhecidas.</p>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">O que êÂ©</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t2-p2">A criatividade humana nasce de vivêÂªncia, emoêÂ§êÂ£o e propêÂ³sito. Ela tem dois movimentos: <strong>divergir</strong> (gerar muitas ideias, inclusive ruins) e <strong>convergir</strong> (escolher e refinar a que presta). A IA êÂ© excelente no primeiro movimento e fraca no segundo ê¢â¬â ela nêÂ£o tem gosto prêÂ³prio para saber qual ideia importa.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t2-p2">A criatividade humana nasce de vivêÂªncia, emoêÂ§êÂ£o e propêÂ³sito. Ela tem dois movimentos: <strong>divergir</strong> (gerar muitas ideias, inclusive ruins) e <strong>convergir</strong> (escolher e refinar a que presta). A IA êÂ© excelente no primeiro movimento e fraca no segundo ê¢â¬â ela nêÂ£o tem gosto prêÂ³prio para saber qual ideia importa.</p>
 <div class="bg-dark-700/60 border border-dark-600 rounded-lg p-4 mb-6 text-sm">
 <p class="text-neutral-300"><strong class="text-blue-400">O que êÂ© "recombinar"?</strong> A IA aprende padrêÂµes do que jêÂ¡ foi escrito e recombina esses padrêÂµes. êâ° êÂ³timo para variaêÂ§êÂµes e rascunhos. Mas o salto ê¢â¬â o problema novo que ninguêÂ©m tinha enxergado ê¢â¬â vem de quem viveu o problema, nêÂ£o de quem sêÂ³ leu sobre ele.</p>
 </div>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">Por que aprender</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t2-p3">Quando a IA gera mil rascunhos em segundos, o gargalo deixa de ser <em>produzir</em> e passa a ser <strong class="text-blue-400">escolher e originar</strong>. Sua criatividade êÂ© o que dirige a mêÂ¡quina para um lugar que vale a pena ê¢â¬â e o que reconhece a faêÂ­sca no meio do volume.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t2-p3">Quando a IA gera mil rascunhos em segundos, o gargalo deixa de ser <em>produzir</em> e passa a ser <strong class="text-blue-400">escolher e originar</strong>. Sua criatividade êÂ© o que dirige a mêÂ¡quina para um lugar que vale a pena ê¢â¬â e o que reconhece a faêÂ­sca no meio do volume.</p>
 </div>
 <!-- SVG: divergir e convergir -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
@@ -393,34 +393,34 @@ Problema: "&lt;descreva o seu problema real aqui&gt;"</code></pre>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">WEF #4 êÂ· 57%</div><p class="text-xs text-neutral-400">Pensamento criativo.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TêâPICO 3 ê¢â¬â NEXIALISMO ===================== -->
-<section class="mb-16" data-ARCKHê-module="2-1" data-ARCKHê-topic="modulo-2-1#topico-3" data-ARCKHê-track="2" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-module="2-1" data-ARCKHÉ-topic="modulo-2-1#topico-3" data-ARCKHÉ-track="2" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸â¢Â¸ê¯Â¸Â Nexialismo</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button">
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button">
 <span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<div class="ARCKHê-prose">
+<div class="ARCKHÉ-prose">
 <div class="bg-dark-700/60 border border-dark-600 rounded-lg p-4 mb-6 text-sm">
 <p class="text-neutral-300"><strong class="text-blue-400">Nexialismo?</strong> êâ° a arte de <strong>conectar êÂ¡reas que parecem separadas</strong> ê¢â¬â tecnologia + comportamento + economia + cultura. O nexialista nêÂ£o êÂ© o maior especialista em nenhuma delas; êÂ© quem enxerga a relaêÂ§êÂ£o entre elas.</p>
 </div>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">O que êÂ©</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t3-p1">A IA êÂ© excelente em respostas <em>verticais</em>: profundas dentro de uma êÂ¡rea bem definida. O ser humano com visêÂ£o ampla faz o movimento <em>horizontal</em>: liga um achado de psicologia a uma decisêÂ£o de produto, um dado de economia a uma escolha de carreira. Isso depende de <strong class="text-blue-400">conhecimento têÂ¡cito</strong> ê¢â¬â o que vocêÂª sabe mas nêÂ£o consegue escrever num prompt.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t3-p1">A IA êÂ© excelente em respostas <em>verticais</em>: profundas dentro de uma êÂ¡rea bem definida. O ser humano com visêÂ£o ampla faz o movimento <em>horizontal</em>: liga um achado de psicologia a uma decisêÂ£o de produto, um dado de economia a uma escolha de carreira. Isso depende de <strong class="text-blue-400">conhecimento têÂ¡cito</strong> ê¢â¬â o que vocêÂª sabe mas nêÂ£o consegue escrever num prompt.</p>
 <div class="bg-dark-700/60 border border-dark-600 rounded-lg p-4 mb-6 text-sm">
 <p class="text-neutral-300"><strong class="text-blue-400">Conhecimento têÂ¡cito</strong> êÂ© o saber que mora na experiêÂªncia e nêÂ£o cabe num manual: o "feeling" de que algo vai dar errado, o jeito de ler uma sala. êâ° justamente o que a IA nêÂ£o tem ê¢â¬â e o que pesquisadores de Princeton apontam como o limite das previsêÂµes de obsolescêÂªncia.</p>
 </div>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">Por que aprender</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t3-p2">Quem sêÂ³ sabe perguntar dentro da prêÂ³pria caixa recebe respostas da prêÂ³pria caixa. Quem conecta êÂ¡reas faz <strong class="text-blue-400">perguntas que a IA nunca proporia sozinha</strong> ê¢â¬â e êÂ© aêÂ­ que mora a vantagem que nêÂ£o se automatiza.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t3-p2">Quem sêÂ³ sabe perguntar dentro da prêÂ³pria caixa recebe respostas da prêÂ³pria caixa. Quem conecta êÂ¡reas faz <strong class="text-blue-400">perguntas que a IA nunca proporia sozinha</strong> ê¢â¬â e êÂ© aêÂ­ que mora a vantagem que nêÂ£o se automatiza.</p>
 </div>
 <!-- SVG aninhamento/conexêÂ£o -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
@@ -459,29 +459,29 @@ Problema: "&lt;descreva o seu problema real aqui&gt;"</code></pre>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Perguntas novas</div><p class="text-xs text-neutral-400">O que a IA nêÂ£o proporia sozinha.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TêâPICO 4 ê¢â¬â REPERTêâRIO ===================== -->
-<section class="mb-16" data-ARCKHê-module="2-1" data-ARCKHê-topic="modulo-2-1#topico-4" data-ARCKHê-track="2" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-module="2-1" data-ARCKHÉ-topic="modulo-2-1#topico-4" data-ARCKHÉ-track="2" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÅ¡ RepertêÂ³rio</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button">
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button">
 <span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t4-p1">RepertêÂ³rio êÂ© <strong class="text-blue-400">o acervo de vivêÂªncias, leituras e exemplos</strong> que vocêÂª carrega ê¢â¬â e que sustenta tanto boas perguntas quanto bom julgamento das respostas.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t4-p1">RepertêÂ³rio êÂ© <strong class="text-blue-400">o acervo de vivêÂªncias, leituras e exemplos</strong> que vocêÂª carrega ê¢â¬â e que sustenta tanto boas perguntas quanto bom julgamento das respostas.</p>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">O que êÂ©</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t4-p2">êâ° a sua biblioteca interna: casos que vocêÂª viu, padrêÂµes que reconhece, analogias que tem êÂ  mêÂ£o. RepertêÂ³rio êÂ© o que faz vocêÂª notar que "isso aqui parece aquele caso de 2019" ê¢â¬â uma conexêÂ£o que a IA sêÂ³ faz se vocêÂª a alimentar com o contexto certo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t4-p2">êâ° a sua biblioteca interna: casos que vocêÂª viu, padrêÂµes que reconhece, analogias que tem êÂ  mêÂ£o. RepertêÂ³rio êÂ© o que faz vocêÂª notar que "isso aqui parece aquele caso de 2019" ê¢â¬â uma conexêÂ£o que a IA sêÂ³ faz se vocêÂª a alimentar com o contexto certo.</p>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">Por que aprender</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t4-p3">HêÂ¡ um laêÂ§o direto com o eixo 1 (Alavancar com IA): <strong class="text-blue-400">repertêÂ³rio alimenta o prompt</strong>. Quem tem pouco repertêÂ³rio faz perguntas genêÂ©ricas e recebe respostas genêÂ©ricas ê¢â¬â e, pior, nêÂ£o consegue avaliar se a resposta presta. Quem tem repertêÂ³rio guia a IA e corrige o rumo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t4-p3">HêÂ¡ um laêÂ§o direto com o eixo 1 (Alavancar com IA): <strong class="text-blue-400">repertêÂ³rio alimenta o prompt</strong>. Quem tem pouco repertêÂ³rio faz perguntas genêÂ©ricas e recebe respostas genêÂ©ricas ê¢â¬â e, pior, nêÂ£o consegue avaliar se a resposta presta. Quem tem repertêÂ³rio guia a IA e corrige o rumo.</p>
 </div>
 <!-- Timeline de como construir repertêÂ³rio -->
 <div class="space-y-6 mb-6">
@@ -518,31 +518,31 @@ Problema: "&lt;descreva o seu problema real aqui&gt;"</code></pre>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Avalia a resposta</div><p class="text-xs text-neutral-400">Saber se a IA acertou.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TêâPICO 5 ê¢â¬â DATA LITERACY ===================== -->
-<section class="mb-16" data-ARCKHê-module="2-1" data-ARCKHê-topic="modulo-2-1#topico-5" data-ARCKHê-track="2" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-module="2-1" data-ARCKHÉ-topic="modulo-2-1#topico-5" data-ARCKHÉ-track="2" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸âÅ  Data literacy</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button">
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button">
 <span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<div class="ARCKHê-prose">
+<div class="ARCKHÉ-prose">
 <div class="bg-dark-700/60 border border-dark-600 rounded-lg p-4 mb-6 text-sm">
 <p class="text-neutral-300"><strong class="text-blue-400">Data literacy</strong> = alfabetizaêÂ§êÂ£o em dados. <strong>NêÂ£o</strong> êÂ© ser cientista de dados. êâ° saber ler um nêÂºmero, perguntar de onde veio e nêÂ£o cair em grêÂ¡fico bonito. <strong class="text-blue-400">"Ground truth"</strong> êÂ© o gabarito real ê¢â¬â a verdade contra a qual se compara um resultado.</p>
 </div>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">O que êÂ©</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t5-p1">êâ° ler, interpretar e questionar dados para decidir melhor. Inclui reconhecer a <strong>mêÂ©trica de vaidade</strong> (nêÂºmero que impressiona mas nêÂ£o diz nada êÂºtil), o recorte enviesado e a confusêÂ£o entre correlaêÂ§êÂ£o e causa. Com IA, vira ainda mais crêÂ­tico: a mêÂ¡quina apresenta nêÂºmeros com a mesma confianêÂ§a, certos ou errados.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t5-p1">êâ° ler, interpretar e questionar dados para decidir melhor. Inclui reconhecer a <strong>mêÂ©trica de vaidade</strong> (nêÂºmero que impressiona mas nêÂ£o diz nada êÂºtil), o recorte enviesado e a confusêÂ£o entre correlaêÂ§êÂ£o e causa. Com IA, vira ainda mais crêÂ­tico: a mêÂ¡quina apresenta nêÂºmeros com a mesma confianêÂ§a, certos ou errados.</p>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">Por que aprender</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t5-p2">A falha de avaliaêÂ§êÂ£o nêÂº 1, segundo o MIT, êÂ© <strong class="text-red-400">confiar na mêÂ©trica do material de venda do fornecedor</strong> em vez de interrogar a ground truth. A pergunta que protege vocêÂª ao avaliar qualquer IA êÂ© simples: <em>"o gabarito êÂ© mesmo verdadeiro?"</em></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t5-p2">A falha de avaliaêÂ§êÂ£o nêÂº 1, segundo o MIT, êÂ© <strong class="text-red-400">confiar na mêÂ©trica do material de venda do fornecedor</strong> em vez de interrogar a ground truth. A pergunta que protege vocêÂª ao avaliar qualquer IA êÂ© simples: <em>"o gabarito êÂ© mesmo verdadeiro?"</em></p>
 </div>
 <!-- Mock "ilustrativo" de painel de mêÂ©tricas (HTML, nêÂ£o SVG) -->
 <div class="bg-dark-800 border border-dark-600 rounded-xl overflow-hidden mb-6">
@@ -582,32 +582,32 @@ EstatêÂ­stica: "&lt;cole o nêÂºmero/afirmaêÂ§êÂ£o aqui&gt;"<
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">WEF #6 êÂ· 51%</div><p class="text-xs text-neutral-400">AlfabetizaêÂ§êÂ£o tecnolêÂ³gica.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TêâPICO 6 ê¢â¬â DEFINIR O QUE FAZER ===================== -->
-<section class="mb-16" data-ARCKHê-module="2-1" data-ARCKHê-topic="modulo-2-1#topico-6" data-ARCKHê-track="2" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-module="2-1" data-ARCKHÉ-topic="modulo-2-1#topico-6" data-ARCKHÉ-track="2" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Definir o que fazer</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button">
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button">
 <span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
 </button>
 </div>
-<div class="ARCKHê-prose">
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t6-p1">A IA ajuda a <em>executar</em>, mas alguêÂ©m precisa decidir <strong class="text-blue-400">o que deve ser feito e qual problema importa</strong>. Executar ficou fêÂ¡cil; decidir certo ficou mais valioso.</p>
+<div class="ARCKHÉ-prose">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t6-p1">A IA ajuda a <em>executar</em>, mas alguêÂ©m precisa decidir <strong class="text-blue-400">o que deve ser feito e qual problema importa</strong>. Executar ficou fêÂ¡cil; decidir certo ficou mais valioso.</p>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">O que êÂ©</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t6-p2">êâ° a habilidade de priorizaêÂ§êÂ£o: escolher, entre tudo que <em>poderia</em> ser feito, o que vale a pena. Inclui pensar em custo de oportunidade (o que vocêÂª deixa de fazer ao escolher isto) e separar o que êÂ© urgente do que êÂ© importante. A mêÂ¡quina otimiza a tarefa que vocêÂª dêÂ¡; ela nêÂ£o escolhe a tarefa certa por vocêÂª.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t6-p2">êâ° a habilidade de priorizaêÂ§êÂ£o: escolher, entre tudo que <em>poderia</em> ser feito, o que vale a pena. Inclui pensar em custo de oportunidade (o que vocêÂª deixa de fazer ao escolher isto) e separar o que êÂ© urgente do que êÂ© importante. A mêÂ¡quina otimiza a tarefa que vocêÂª dêÂ¡; ela nêÂ£o escolhe a tarefa certa por vocêÂª.</p>
 <div class="bg-dark-700/60 border border-dark-600 rounded-lg p-4 mb-6 text-sm">
 <p class="text-neutral-300"><strong class="text-blue-400">A ilusêÂ£o METR.</strong> Num experimento controlado (RCT), 16 desenvolvedores experientes usando IA nos prêÂ³prios projetos ficaram <strong class="text-red-400">19% mais lentos</strong> ê¢â¬â e, mesmo depois de medido, ainda <em>achavam</em> que tinham acelerado 20%. Velocidade percebida engana. O que protege êÂ© decidir o que importa e <strong>medir o resultado real</strong>, nêÂ£o a sensaêÂ§êÂ£o.</p>
 </div>
 <h3 class="text-xl font-bold mb-3 text-neutral-100">Por que aprender</h3>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-1-t6-p3">Se executar virou commodity, o valor migra para quem <strong class="text-blue-400">define o problema e mede o resultado</strong>. Acelerar a coisa errada êÂ© sêÂ³ chegar mais rêÂ¡pido a um lugar que nêÂ£o importava.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-1-t6-p3">Se executar virou commodity, o valor migra para quem <strong class="text-blue-400">define o problema e mede o resultado</strong>. Acelerar a coisa errada êÂ© sêÂ³ chegar mais rêÂ¡pido a um lugar que nêÂ£o importava.</p>
 </div>
 <!-- SVG fluxo de decisêÂ£o: executar mais rêÂ¡pido x decidir o quêÂª -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
@@ -641,14 +641,14 @@ EstatêÂ­stica: "&lt;cole o nêÂºmero/afirmaêÂ§êÂ£o aqui&gt;"<
 <p class="text-neutral-300 text-sm"><strong>A ilusêÂ£o de produtividade êÂ© o achado mais importante da pesquisa.</strong> O RCT da METR (2025, reafirmado em 2026) mostra que ganho de IA depende de <em>habilidade + maturidade da tarefa</em>, nêÂ£o da ferramenta. Saber <strong>o quêÂª</strong> fazer e medir o resultado real vale mais que velocidade percebida.</p>
 </div>
 <!-- Checagem leve opcional -->
-<div class="ARCKHê-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6 mb-6" data-ARCKHê-check="modulo-2-1#q1">
+<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6 mb-6" data-ARCKHÉ-check="modulo-2-1#q1">
 <p class="font-medium mb-4">Auto-checagem (opcional): segundo a ilusêÂ£o METR, o que mais protege seu resultado com IA?</p>
-<div class="ARCKHê-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">A) Confiar na sensaêÂ§êÂ£o de que acelerou</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">B) Definir o que importa e medir o resultado real</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">C) Usar a IA no mêÂ¡ximo de tarefas possêÂ­vel</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">A) Confiar na sensaêÂ§êÂ£o de que acelerou</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">B) Definir o que importa e medir o resultado real</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">C) Usar a IA no mêÂ¡ximo de tarefas possêÂ­vel</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Executar ê¢â°Â  decidir</div><p class="text-xs text-neutral-400">A IA executa; vocêÂª escolhe o quêÂª.</p></div>
@@ -657,9 +657,9 @@ EstatêÂ­stica: "&lt;cole o nêÂºmero/afirmaêÂ§êÂ£o aqui&gt;"<
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-lg p-4"><div class="text-blue-400 font-semibold text-sm mb-1">Medir o real</div><p class="text-xs text-neutral-400">Resultado, nêÂ£o sensaêÂ§êÂ£o.</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
@@ -689,7 +689,7 @@ EstatêÂ­stica: "&lt;cole o nêÂºmero/afirmaêÂ§êÂ£o aqui&gt;"<
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>O Caminho Certo da IA êÂ· MêÂ³dulo 2.1 ê¢â¬â Habilidades de mente êÂ· <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a></p>
+<p>O Caminho Certo da IA êÂ· MêÂ³dulo 2.1 ê¢â¬â Habilidades de mente êÂ· <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a></p>
 </div>
 </footer>
 <!-- ===== JS-NêÅ¡CLEO v1 ===== -->
@@ -717,17 +717,17 @@ EstatêÂ­stica: "&lt;cole o nêÂºmero/afirmaêÂ§êÂ£o aqui&gt;"<
         html.classList.toggle('dark');
         const isDark = html.classList.contains('dark');
         localStorage.setItem('theme', isDark ? 'dark' : 'light');
-        try { if (window.ARCKHê && ARCKHê.setPref) ARCKHê.setPref('theme', isDark ? 'ARCKHê-dark' : 'claro'); } catch (e) {}
+        try { if (window.ARCKHÉ && ARCKHÉ.setPref) ARCKHÉ.setPref('theme', isDark ? 'ARCKHÉ-dark' : 'claro'); } catch (e) {}
       });
     })();
   </script>
 <!-- ===== INIT (camada de aprendizagem). REL=../.. ===== -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHê && ARCKHê.registerCheck) {
-        ARCKHê.registerCheck('modulo-2-1#q1', {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-2-1#q1', {
           answer: 1,
           explain: {
             0: 'A sensaêÂ§êÂ£o engana ê¢â¬â foi exatamente o que a ilusêÂ£o METR mostrou (acharam +20%, mas ficaram ê¢Ëâ19%).',
