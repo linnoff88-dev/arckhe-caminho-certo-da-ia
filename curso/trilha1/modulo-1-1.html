@@ -4,36 +4,36 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="caminho-certo-da-ia" name="ARCKHÉ-course"/>
-<title>MêÂ³dulo 1.1 êÂ· Usar IA como ofêÂ­cio | O Caminho Certo da IA</title>
-<!-- ===================== BLOCO VERBATIM 1 ê¢â¬â Manifesto ===================== -->
-<script data-ARCKHÉ-manifest="" type="application/json">
+<meta content="caminho-certo-da-ia" name="inema-course"/>
+<title>Módulo 1.1 · Usar IA como ofício | O Caminho Certo da IA</title>
+<!-- ===================== BLOCO VERBATIM 1 — Manifesto ===================== -->
+<script data-inema-manifest="" type="application/json">
 {
   "course": "caminho-certo-da-ia",
   "courseTitle": "O Caminho Certo da IA",
   "tracks": [
     { "n": "1", "slug": "trilha1", "title": "Alavancar com IA", "color": "emerald",
       "modules": [
-        { "id": "1-1", "slug": "modulo-1-1", "title": "Usar IA como ofêÂ­cio", "topics": 7, "href": "curso/trilha1/modulo-1-1.html" }
+        { "id": "1-1", "slug": "modulo-1-1", "title": "Usar IA como ofício", "topics": 7, "href": "curso/trilha1/modulo-1-1.html" }
       ] },
-    { "n": "2", "slug": "trilha2", "title": "Ser insubstituêÂ­vel", "color": "blue",
+    { "n": "2", "slug": "trilha2", "title": "Ser insubstituível", "color": "blue",
       "modules": [
         { "id": "2-1", "slug": "modulo-2-1", "title": "Habilidades de mente", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-        { "id": "2-2", "slug": "modulo-2-2", "title": "Habilidades de relaêÂ§êÂ£o e carêÂ¡ter", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" }
+        { "id": "2-2", "slug": "modulo-2-2", "title": "Habilidades de relação e caráter", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" }
       ] }
   ]
 }
   </script>
-<!-- ===================== BLOCO VERBATIM 2 ê¢â¬â Anti-FOUC (PRIMEIRO, antes do Tailwind) ===================== -->
+<!-- ===================== BLOCO VERBATIM 2 — Anti-FOUC (PRIMEIRO, antes do Tailwind) ===================== -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('inema.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') {
@@ -42,18 +42,18 @@
         } else {
           var legacy = localStorage.getItem('theme');
           if (legacy === 'light') p.theme = 'claro';
-          else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+          else if (legacy === 'dark') p.theme = 'inema-dark';
         }
       } catch (e) { p = clone(DEF); }
 
       var THEMES = {
-        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
 
       if (t.dark === true) html.classList.add('dark');
       else if (t.dark === false) html.classList.remove('dark');
@@ -68,7 +68,7 @@
 
       var s = html.style;
       var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+      s.setProperty('--inema-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -169,7 +169,7 @@
     .codebox { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 
     /* alvos de ancora nao ficam sob o nav sticky (erro #25) */
-    [id^="topico-"], [id^="modulo-"], .ARCKHÉ-anchor { scroll-margin-top: 5rem; }
+    [id^="topico-"], [id^="modulo-"], .inema-anchor { scroll-margin-top: 5rem; }
 
     /* SVG hero pulse */
     @keyframes wf-pulse { 0%,100% { opacity:.55 } 50% { opacity:1 } }
@@ -178,21 +178,20 @@
       .wf-a:nth-of-type(2){animation-delay:.3s} .wf-a:nth-of-type(3){animation-delay:.6s}
     }
   </style>
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-caminho-certo-da-ia/curso/trilha1/"/><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-caminho-certo-da-ia/en/curso/trilha1/"/><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-caminho-certo-da-ia/es/curso/trilha1/"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
-<a class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-3 focus:py-2 focus:bg-emerald-600 focus:text-white focus:rounded-lg" href="#conteudo">Pular para o conteêÂºdo</a>
+<link href="https://inematds.github.io/caminho-certo-da-ia/curso/trilha1/modulo-1-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/caminho-certo-da-ia/en/curso/trilha1/modulo-1-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/caminho-certo-da-ia/es/curso/trilha1/modulo-1-1.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<a class="skip sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-3 focus:py-2 focus:bg-emerald-600 focus:text-white focus:rounded-lg" href="#conteudo">Pular para o conteúdo</a>
 <!-- ===================== NAV (igual a todas as paginas) ===================== -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-primary hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ê°Å¸Â§Â­</span>
+<span class="text-2xl">🧭</span>
 <span class="font-bold text-lg hidden sm:inline">O Caminho Certo da IA</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-caminho-certo-da-ia" rel="noopener" target="_blank">ARCKHÉ AI.CLUB</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html">
@@ -201,12 +200,12 @@
 </a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors" href="../trilha2/index.html">
 <span class="sm:hidden">T2</span>
-<span class="hidden sm:inline">Ser insubstituêÂ­vel</span>
+<span class="hidden sm:inline">Ser insubstituível</span>
 </a>
-<button class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors text-sm" data-ARCKHÉ-journey-open="" type="button">
-<span aria-hidden="true">ê¢âÂ·</span>
+<button class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors text-sm" data-inema-journey-open="" type="button">
+<span aria-hidden="true">◷</span>
 <span>Minha jornada</span>
-<span class="ARCKHÉ-journey-badge" data-count="0" data-ARCKHÉ-journey-badge=""></span>
+<span class="inema-journey-badge" data-count="0" data-inema-journey-badge=""></span>
 </button>
 <button aria-label="Alternar tema claro/escuro" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20">
@@ -221,281 +220,281 @@
 </div>
 </nav>
 <!-- BREADCRUMB -->
-<nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-emerald-400" href="../../index.html">InêÂ­cio</a>
+<a class="hover:text-emerald-400" href="../../index.html">Início</a>
 <span>/</span>
 <a class="hover:text-emerald-400" href="index.html">Trilha 1</a>
 <span>/</span>
-<span class="text-emerald-400">MêÂ³dulo 1.1</span>
+<span class="text-emerald-400">Módulo 1.1</span>
 </div>
 </nav>
 <!-- HEADER DO MODULO -->
 <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-emerald-500/20 text-emerald-400 text-xs font-semibold rounded-full mb-4">
-        MêâDULO 1.1
+        MÓDULO 1.1
       </span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âºÂ ê¯Â¸Â Usar IA como ofêÂ­cio</h1>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">🛠️ Usar IA como ofício</h1>
 <p class="text-lg text-neutral-400 max-w-3xl">
-        IA nêÂ£o êÂ© mêÂ¡gica nem brinquedo ê¢â¬â êÂ© uma ferramenta de trabalho que se aprende a usar como
-        qualquer ofêÂ­cio. Aqui estêÂ£o os 7 hêÂ¡bitos que separam quem "brinca com ChatGPT" de quem
-        entrega resultado real com IA, em qualquer êÂ¡rea.
+        IA não é mágica nem brinquedo — é uma ferramenta de trabalho que se aprende a usar como
+        qualquer ofício. Aqui estão os 7 hábitos que separam quem "brinca com ChatGPT" de quem
+        entrega resultado real com IA, em qualquer área.
       </p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-emerald-400">7</div>
-<div class="text-xs text-neutral-400">TêÂ³picos</div>
+<div class="text-xs text-neutral-400">Tópicos</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
 <div class="text-xl font-bold text-emerald-400">~55</div>
 <div class="text-xs text-neutral-400">Minutos</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-emerald-400">BêÂ¡sico</div>
-<div class="text-xs text-neutral-400">NêÂ­vel</div>
+<div class="text-xl font-bold text-emerald-400">Básico</div>
+<div class="text-xs text-neutral-400">Nível</div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-<div class="text-xl font-bold text-emerald-400">PrêÂ¡tica</div>
+<div class="text-xl font-bold text-emerald-400">Prática</div>
 <div class="text-xs text-neutral-400">Tipo</div>
 </div>
 </div>
 <!-- Anel de progresso do modulo (camada v2) -->
 <div class="flex items-center gap-4 mt-8">
-<div aria-label="Progresso do mêÂ³dulo 1.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-ring" data-ARCKHÉ-meter="modulo:1-1" role="progressbar">
-<span class="ARCKHÉ-ring__value" data-ARCKHÉ-meter-pct="">0%</span>
-<svg aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none" viewbox="0 0 36 36"><circle cx="18" cy="18" data-ARCKHÉ-ring="" fill="none" r="16" stroke="none"></circle></svg>
+<div aria-label="Progresso do módulo 1.1" aria-valuemax="100" aria-valuemin="0" class="inema-ring" data-inema-meter="modulo:1-1" role="progressbar">
+<span class="inema-ring__value" data-inema-meter-pct="">0%</span>
+<svg aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none" viewbox="0 0 36 36"><circle cx="18" cy="18" data-inema-ring="" fill="none" r="16" stroke="none"></circle></svg>
 </div>
 <div>
-<p class="text-sm font-semibold text-neutral-100">Seu progresso neste mêÂ³dulo</p>
-<p class="text-sm text-neutral-400"><span data-ARCKHÉ-meter-frac="">0 de 7</span> têÂ³picos êÂ· marque "lido" ao concluir cada um.</p>
+<p class="text-sm font-semibold text-neutral-100">Seu progresso neste módulo</p>
+<p class="text-sm text-neutral-400"><span data-inema-meter-frac="">0 de 7</span> tópicos · marque "lido" ao concluir cada um.</p>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[220px_1fr] lg:gap-10">
 <!-- TOC sticky + scrollspy (camada v2) -->
-<nav aria-label="êÂndice da pêÂ¡gina" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
-<p class="text-sm text-neutral-400 mb-3">SeêÂ§êÂ£o <span data-ARCKHÉ-section-counter="">1 de 7</span></p>
+<nav aria-label="Índice da página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
+<p class="text-sm text-neutral-400 mb-3">Seção <span data-inema-section-counter="">1 de 7</span></p>
 <ol class="space-y-1 text-sm">
-<li><a class="block py-1 text-neutral-400 hover:text-emerald-400 transition-colors" href="#topico-1">1. IA nêÂ£o êÂ© sêÂ³ para têÂ©cnico</a></li>
+<li><a class="block py-1 text-neutral-400 hover:text-emerald-400 transition-colors" href="#topico-1">1. IA não é só para técnico</a></li>
 <li><a class="block py-1 text-neutral-400 hover:text-emerald-400 transition-colors" href="#topico-2">2. Vire a "pessoa de IA"</a></li>
 <li><a class="block py-1 text-neutral-400 hover:text-emerald-400 transition-colors" href="#topico-3">3. Julgamento humano</a></li>
 <li><a class="block py-1 text-neutral-400 hover:text-emerald-400 transition-colors" href="#topico-4">4. Engenharia de contexto</a></li>
-<li><a class="block py-1 text-neutral-400 hover:text-emerald-400 transition-colors" href="#topico-5">5. Trabalhar por iteraêÂ§êÂ£o</a></li>
-<li><a class="block py-1 text-neutral-400 hover:text-emerald-400 transition-colors" href="#topico-6">6. Automatizar com critêÂ©rio</a></li>
-<li><a class="block py-1 text-neutral-400 hover:text-emerald-400 transition-colors" href="#topico-7">7. SeguranêÂ§a prof. e financeira</a></li>
+<li><a class="block py-1 text-neutral-400 hover:text-emerald-400 transition-colors" href="#topico-5">5. Trabalhar por iteração</a></li>
+<li><a class="block py-1 text-neutral-400 hover:text-emerald-400 transition-colors" href="#topico-6">6. Automatizar com critério</a></li>
+<li><a class="block py-1 text-neutral-400 hover:text-emerald-400 transition-colors" href="#topico-7">7. Segurança prof. e financeira</a></li>
 </ol>
 </nav>
-<main data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1" id="conteudo">
-<h2 class="text-2xl font-bold mb-6">ConteêÂºdo detalhado</h2>
-<!-- "Novo aqui?" ê¢â¬â termos base (erro #31) -->
+<main data-inema-module="1-1" data-inema-track="1" id="conteudo">
+<h2 class="text-2xl font-bold mb-6">Conteúdo detalhado</h2>
+<!-- "Novo aqui?" — termos base (erro #31) -->
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-12">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â­</span> Novo aqui? 4 palavras antes de comeêÂ§ar</h3>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">🧭</span> Novo aqui? 4 palavras antes de começar</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li><strong class="text-neutral-100">IA / LLM:</strong> um "LLM" (large language model, modelo de linguagem) êÂ© o tipo de IA que roda atrêÂ¡s do ChatGPT, do Claude ou do Gemini. VocêÂª conversa em texto e ele responde em texto.</li>
-<li><strong class="text-neutral-100">Prompt:</strong> êÂ© a mensagem que vocêÂª escreve para a IA. "Prompt bom" = pedido claro com contexto, nêÂ£o uma pergunta solta.</li>
-<li><strong class="text-neutral-100">Contexto:</strong> as informaêÂ§êÂµes que vocêÂª dêÂ¡ junto do pedido (seus dados, exemplos, regras). êâ° o que faz a resposta sair sob medida.</li>
-<li><strong class="text-neutral-100">AlucinaêÂ§êÂ£o:</strong> quando a IA inventa um dado com cara de verdade. Acontece ê¢â¬â por isso a revisêÂ£o humana êÂ© parte do ofêÂ­cio.</li>
+<li><strong class="text-neutral-100">IA / LLM:</strong> um "LLM" (large language model, modelo de linguagem) é o tipo de IA que roda atrás do ChatGPT, do Claude ou do Gemini. Você conversa em texto e ele responde em texto.</li>
+<li><strong class="text-neutral-100">Prompt:</strong> é a mensagem que você escreve para a IA. "Prompt bom" = pedido claro com contexto, não uma pergunta solta.</li>
+<li><strong class="text-neutral-100">Contexto:</strong> as informações que você dá junto do pedido (seus dados, exemplos, regras). É o que faz a resposta sair sob medida.</li>
+<li><strong class="text-neutral-100">Alucinação:</strong> quando a IA inventa um dado com cara de verdade. Acontece — por isso a revisão humana é parte do ofício.</li>
 </ul>
 </div>
 <!-- ===================== TOPICO 1 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-1" id="topico-1">
+<section class="mb-16" data-inema-topic="modulo-1-1#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span>
-<h2 class="text-2xl font-bold">ê°Å¸ÅÂ IA nêÂ£o êÂ© sêÂ³ para têÂ©cnico</h2>
+<h2 class="text-2xl font-bold">🌍 IA não é só para técnico</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button">
-<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button">
+<span aria-hidden="true">?</span><span>Tenho dúvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p1">
-          Existe um mito que trava muita gente: o de que "IA êÂ© coisa de programador". êâ° falso. VocêÂª
-          <strong class="text-emerald-400">nêÂ£o precisa escrever uma linha de cêÂ³digo</strong> para tirar vantagem real da
-          IA. Quem aplica IA nas tarefas concretas da prêÂ³pria êÂ¡rea ê¢â¬â redaêÂ§êÂ£o, vendas, planejamento,
-          atendimento, jurêÂ­dico, RH ê¢â¬â larga na frente de quem fica esperando "alguêÂ©m de TI" resolver.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t1-p1">
+          Existe um mito que trava muita gente: o de que "IA é coisa de programador". É falso. Você
+          <strong class="text-emerald-400">não precisa escrever uma linha de código</strong> para tirar vantagem real da
+          IA. Quem aplica IA nas tarefas concretas da própria área — redação, vendas, planejamento,
+          atendimento, jurídico, RH — larga na frente de quem fica esperando "alguém de TI" resolver.
         </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-emerald-400 mb-2">O que êÂ©</h3>
-<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t1-p2">
-            Tratar a IA como uma ferramenta de propêÂ³sito geral que vive dentro do seu trabalho, nêÂ£o como
-            um assunto têÂ©cnico êÂ  parte. A vantagem vem de aplicar IA no <strong class="text-neutral-100">domêÂ­nio que vocêÂª jêÂ¡
-            conhece</strong> ê¢â¬â onde vocêÂª sabe o que êÂ© uma boa resposta e o que êÂ© bobagem.
+<h3 class="text-lg font-semibold text-emerald-400 mb-2">O que é</h3>
+<p class="text-neutral-300" data-inema-block="m1-1-t1-p2">
+            Tratar a IA como uma ferramenta de propósito geral que vive dentro do seu trabalho, não como
+            um assunto técnico à parte. A vantagem vem de aplicar IA no <strong class="text-neutral-100">domínio que você já
+            conhece</strong> — onde você sabe o que é uma boa resposta e o que é bobagem.
           </p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ O que FAZER</h4>
+<h4 class="font-bold text-emerald-400 mb-4">✓ O que FAZER</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Pegar uma tarefa que vocêÂª jêÂ¡ domina e usar IA para fazêÂª-la mais rêÂ¡pido.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>ComeêÂ§ar pelo seu prêÂ³prio trabalho, onde vocêÂª consegue julgar o resultado.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Medir tempo: o que levava 1h, levou 20 min?</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Pegar uma tarefa que você já domina e usar IA para fazê-la mais rápido.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Começar pelo seu próprio trabalho, onde você consegue julgar o resultado.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Medir tempo: o que levava 1h, levou 20 min?</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">ê¢Åâ O que NêÆO fazer</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ O que NÃO fazer</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Esperar virar "têÂ©cnico" para comeêÂ§ar a usar.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Usar IA numa êÂ¡rea que vocêÂª nêÂ£o entende ê¢â¬â nêÂ£o saberêÂ¡ se a resposta presta.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Terceirizar para "o pessoal de TI" o que êÂ© tarefa sua.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Esperar virar "técnico" para começar a usar.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Usar IA numa área que você não entende — não saberá se a resposta presta.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Terceirizar para "o pessoal de TI" o que é tarefa sua.</span></li>
 </ul>
 </div>
 </div>
 <div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-2">Por que aprender</h3>
-<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t1-p3">
-            Porque a IA mais êÂºtil êÂ© a que entra no seu fluxo de trabalho atual, nêÂ£o a que exige vocêÂª virar
-            outra pessoa. O profissional que sabe usar IA na prêÂ³pria êÂ¡rea <strong class="text-neutral-100">aumenta o prêÂ³prio
-            valor sem trocar de carreira</strong>. E hêÂ¡ lastro nisso: no suporte ao cliente, a IA aumentou a
-            produtividade mêÂ©dia em +14% ê¢â¬â e em <strong class="text-emerald-400">+34% para os iniciantes</strong>, porque
-            espalha a melhor prêÂ¡tica dos mais experientes.
+<p class="text-neutral-300 mb-4" data-inema-block="m1-1-t1-p3">
+            Porque a IA mais útil é a que entra no seu fluxo de trabalho atual, não a que exige você virar
+            outra pessoa. O profissional que sabe usar IA na própria área <strong class="text-neutral-100">aumenta o próprio
+            valor sem trocar de carreira</strong>. E há lastro nisso: no suporte ao cliente, a IA aumentou a
+            produtividade média em +14% — e em <strong class="text-emerald-400">+34% para os iniciantes</strong>, porque
+            espalha a melhor prática dos mais experientes.
           </p>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> Por que isso importa (dado)</h3>
-<p class="text-neutral-300 text-sm"><strong>+14% na mêÂ©dia e +34% para novatos</strong> de produtividade no suporte ao cliente ê¢â¬â estudo peer-reviewed com 3 milhêÂµes de conversas reais (Brynjolfsson, Li &amp; Raymond, NBER w31161, publicado no <em>Quarterly Journal of Economics</em>). O ganho êÂ© real e maior para quem estêÂ¡ comeêÂ§ando.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📊</span> Por que isso importa (dado)</h3>
+<p class="text-neutral-300 text-sm"><strong>+14% na média e +34% para novatos</strong> de produtividade no suporte ao cliente — estudo peer-reviewed com 3 milhões de conversas reais (Brynjolfsson, Li &amp; Raymond, NBER w31161, publicado no <em>Quarterly Journal of Economics</em>). O ganho é real e maior para quem está começando.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">DomêÂ­nio &gt; cêÂ³digo</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Domínio &gt; código</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Tarefa real &gt; demo</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">+34% p/ iniciantes</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Iniciativa &gt; espera</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center justify-start gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span>
-<span class="ARCKHÉ-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center justify-start gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">○</span>
+<span aria-hidden="true" class="inema-ico-done">●</span>
+<span class="inema-label-todo">Marcar como lido</span>
+<span class="inema-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 2 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-2" id="topico-2">
+<section class="mb-16" data-inema-topic="modulo-1-1#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span>
-<h2 class="text-2xl font-bold">ê¢Â­Â Virar a "pessoa de IA" do time</h2>
+<h2 class="text-2xl font-bold">⭐ Virar a "pessoa de IA" do time</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button">
-<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button">
+<span aria-hidden="true">?</span><span>Tenho dúvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t2-p1">
           Em quase todo time existe uma vaga aberta: a da pessoa que <strong class="text-emerald-400">resolve problemas
-          reais com IA antes dos outros</strong>. NêÂ£o êÂ© o maior especialista têÂ©cnico ê¢â¬â êÂ© quem traz a soluêÂ§êÂ£o
-          pronta para a reuniêÂ£o. Essa posiêÂ§êÂ£o se conquista com pequenas vitêÂ³rias visêÂ­veis, nêÂ£o com diploma.
+          reais com IA antes dos outros</strong>. Não é o maior especialista técnico — é quem traz a solução
+          pronta para a reunião. Essa posição se conquista com pequenas vitórias visíveis, não com diploma.
         </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-emerald-400 mb-2">O que êÂ©</h3>
-<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t2-p2">
-            Tornar-se a referêÂªncia prêÂ¡tica da equipe aplicando IA em problemas concretos do dia a dia. A
-            chave êÂ© <strong class="text-neutral-100">resolver e mostrar</strong>: vocêÂª pega uma dor recorrente do time (um
-            relatêÂ³rio chato, um resumo de reuniêÂ£o, uma resposta padrêÂ£o) e entrega a soluêÂ§êÂ£o funcionando.
+<h3 class="text-lg font-semibold text-emerald-400 mb-2">O que é</h3>
+<p class="text-neutral-300" data-inema-block="m1-1-t2-p2">
+            Tornar-se a referência prática da equipe aplicando IA em problemas concretos do dia a dia. A
+            chave é <strong class="text-neutral-100">resolver e mostrar</strong>: você pega uma dor recorrente do time (um
+            relatório chato, um resumo de reunião, uma resposta padrão) e entrega a solução funcionando.
           </p>
 </div>
 <!-- Timeline: como virar referencia em 4 passos -->
-<h3 class="text-lg font-semibold text-emerald-400 mb-4">Como acontece na prêÂ¡tica (4 passos)</h3>
+<h3 class="text-lg font-semibold text-emerald-400 mb-4">Como acontece na prática (4 passos)</h3>
 <div class="space-y-6 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">1</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
 <h4 class="font-semibold text-neutral-100 mb-2">Escolha uma dor pequena e recorrente</h4>
-<p class="text-neutral-300 text-sm">Algo que o time faz toda semana e ninguêÂ©m gosta. Quanto mais repetitivo, melhor o ganho percebido.</p>
+<p class="text-neutral-300 text-sm">Algo que o time faz toda semana e ninguém gosta. Quanto mais repetitivo, melhor o ganho percebido.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">2</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-neutral-100 mb-2">Resolva vocêÂª mesmo, com IA, no canto</h4>
-<p class="text-neutral-300 text-sm">Sem prometer nada. Itere atêÂ© funcionar de verdade na tarefa real (nêÂ£o numa demo).</p>
+<h4 class="font-semibold text-neutral-100 mb-2">Resolva você mesmo, com IA, no canto</h4>
+<p class="text-neutral-300 text-sm">Sem prometer nada. Itere até funcionar de verdade na tarefa real (não numa demo).</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">3</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-neutral-100 mb-2">Mostre o resultado, nêÂ£o o processo</h4>
-<p class="text-neutral-300 text-sm">"Olha, automatizei o resumo das atas ê¢â¬â economiza 2h por semana." Resultado fala mais alto que jargêÂ£o.</p>
+<h4 class="font-semibold text-neutral-100 mb-2">Mostre o resultado, não o processo</h4>
+<p class="text-neutral-300 text-sm">"Olha, automatizei o resumo das atas — economiza 2h por semana." Resultado fala mais alto que jargão.</p>
 </div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-12 h-12 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">4</span></div>
 <div class="flex-1 bg-dark-800 rounded-xl p-6 border border-dark-600">
-<h4 class="font-semibold text-neutral-100 mb-2">Ensine o prêÂ³ximo</h4>
-<p class="text-neutral-300 text-sm">Compartilhar o que funcionou multiplica seu valor e fixa vocêÂª como a referêÂªncia da equipe.</p>
+<h4 class="font-semibold text-neutral-100 mb-2">Ensine o próximo</h4>
+<p class="text-neutral-300 text-sm">Compartilhar o que funcionou multiplica seu valor e fixa você como a referência da equipe.</p>
 </div>
 </div>
 </div>
 <div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-2">Por que aprender</h3>
-<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t2-p3">
+<p class="text-neutral-300 mb-4" data-inema-block="m1-1-t2-p3">
             Porque num mercado em que <strong class="text-emerald-400">63% das empresas</strong> apontam a falta de
-            qualificaêÂ§êÂ£o como a maior barreira (WEF, 2025), ser a pessoa que destrava o time com IA êÂ© capital
-            de carreira escasso. NêÂ£o êÂ© sobre saber tudo ê¢â¬â êÂ© sobre resolver com IA <strong class="text-neutral-100">antes</strong> dos
-            outros e tornar isso visêÂ­vel.
+            qualificação como a maior barreira (WEF, 2025), ser a pessoa que destrava o time com IA é capital
+            de carreira escasso. Não é sobre saber tudo — é sobre resolver com IA <strong class="text-neutral-100">antes</strong> dos
+            outros e tornar isso visível.
           </p>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> Por que isso importa (dado)</h3>
-<p class="text-neutral-300 text-sm"><strong>63% dos empregadores</strong> citam a lacuna de habilidades como a maior barreira de transformaêÂ§êÂ£o atêÂ© 2030, e <strong>85% planejam priorizar upskilling</strong> (WEF Future of Jobs Report 2025). Quem ocupa o papel de "pessoa de IA" preenche exatamente essa lacuna.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📊</span> Por que isso importa (dado)</h3>
+<p class="text-neutral-300 text-sm"><strong>63% dos empregadores</strong> citam a lacuna de habilidades como a maior barreira de transformação até 2030, e <strong>85% planejam priorizar upskilling</strong> (WEF Future of Jobs Report 2025). Quem ocupa o papel de "pessoa de IA" preenche exatamente essa lacuna.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Resolver &gt; explicar</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Pequenas vitêÂ³rias</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Tornar visêÂ­vel</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Ensinar o prêÂ³ximo</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Pequenas vitórias</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Tornar visível</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Ensinar o próximo</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center justify-start gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span>
-<span class="ARCKHÉ-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center justify-start gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">○</span>
+<span aria-hidden="true" class="inema-ico-done">●</span>
+<span class="inema-label-todo">Marcar como lido</span>
+<span class="inema-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 3 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-3" id="topico-3">
+<section class="mb-16" data-inema-topic="modulo-1-1#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span>
-<h2 class="text-2xl font-bold">ê¢Å¡âê¯Â¸Â Usar IA com julgamento humano</h2>
+<h2 class="text-2xl font-bold">⚖️ Usar IA com julgamento humano</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button">
-<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button">
+<span aria-hidden="true">?</span><span>Tenho dúvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p1">
-          A IA gera respostas <strong class="text-emerald-400">convincentes ê¢â¬â nem sempre corretas</strong>. Aceitar qualquer
-          saêÂ­da sem revisar êÂ© o jeito mais rêÂ¡pido de errar com confianêÂ§a. O hêÂ¡bito que separa o amador do
-          profissional êÂ© simples: revisar, adaptar ao seu estilo e decidir se o resultado merece levar o
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t3-p1">
+          A IA gera respostas <strong class="text-emerald-400">convincentes — nem sempre corretas</strong>. Aceitar qualquer
+          saída sem revisar é o jeito mais rápido de errar com confiança. O hábito que separa o amador do
+          profissional é simples: revisar, adaptar ao seu estilo e decidir se o resultado merece levar o
           seu nome.
         </p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> O que êÂ© "ground truth"?</h3>
-<p class="text-neutral-300 text-sm">"Ground truth" êÂ© o <strong class="text-neutral-100">gabarito real</strong> ê¢â¬â a verdade contra a qual vocêÂª confere a resposta da IA. Quando a IA diz "isso estêÂ¡ 92% correto", a pergunta nêÂº 1 a fazer êÂ©: <em>"o gabarito que ela usou êÂ© mesmo verdadeiro?"</em> Confiar na mêÂ©trica do material de venda, em vez de interrogar a ground truth, êÂ© a falha de avaliaêÂ§êÂ£o nêÂº 1 (MIT Sloan Management Review).</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> O que é "ground truth"?</h3>
+<p class="text-neutral-300 text-sm">"Ground truth" é o <strong class="text-neutral-100">gabarito real</strong> — a verdade contra a qual você confere a resposta da IA. Quando a IA diz "isso está 92% correto", a pergunta nº 1 a fazer é: <em>"o gabarito que ela usou é mesmo verdadeiro?"</em> Confiar na métrica do material de venda, em vez de interrogar a ground truth, é a falha de avaliação nº 1 (MIT Sloan Management Review).</p>
 </div>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-emerald-400 mb-2">O que êÂ©</h3>
-<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t3-p2">
-            Manter o ser humano no comando da decisêÂ£o. A IA propêÂµe; vocêÂª revisa, corrige, adapta e
-            <strong class="text-neutral-100">assume o resultado</strong>. VocêÂª êÂ© o editor responsêÂ¡vel, nêÂ£o um carimbo. Isso vale
-            principalmente para qualquer coisa com dado, nêÂºmero, nome prêÂ³prio ou afirmaêÂ§êÂ£o factual.
+<h3 class="text-lg font-semibold text-emerald-400 mb-2">O que é</h3>
+<p class="text-neutral-300" data-inema-block="m1-1-t3-p2">
+            Manter o ser humano no comando da decisão. A IA propõe; você revisa, corrige, adapta e
+            <strong class="text-neutral-100">assume o resultado</strong>. Você é o editor responsável, não um carimbo. Isso vale
+            principalmente para qualquer coisa com dado, número, nome próprio ou afirmação factual.
           </p>
 </div>
 <!-- Exemplo COPY-RUN: checklist de verificacao -->
-<h3 class="text-lg font-semibold text-emerald-400 mb-3">Exemplo prêÂ¡tico (copie e use)</h3>
+<h3 class="text-lg font-semibold text-emerald-400 mb-3">Exemplo prático (copie e use)</h3>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<p class="text-sm text-neutral-400 mb-1"><strong class="text-emerald-400">Objetivo:</strong> fazer a prêÂ³pria IA listar onde ela pode estar errada antes de vocêÂª confiar na resposta.</p>
-<p class="text-sm text-neutral-400 mb-3"><strong class="text-emerald-400">Como verificar:</strong> a resposta deve trazer uma lista de afirmaêÂ§êÂµes arriscadas e o que checar; se vier "tudo certo, confie", o prompt falhou.</p>
-<pre class="codebox bg-dark-900 border border-dark-600 rounded-lg p-4 overflow-auto text-sm text-neutral-300"><code>Aja como um revisor cêÂ©tico do texto abaixo.
-NêÂ£o reescreva. Em vez disso:
-1. Liste cada afirmaêÂ§êÂ£o factual (nêÂºmero, data, nome, citaêÂ§êÂ£o).
-2. Para cada uma, diga: "verificêÂ¡vel?" e "como eu confirmaria?".
-3. Marque o que pode ser alucinaêÂ§êÂ£o ou suposiêÂ§êÂ£o minha.
+<p class="text-sm text-neutral-400 mb-1"><strong class="text-emerald-400">Objetivo:</strong> fazer a própria IA listar onde ela pode estar errada antes de você confiar na resposta.</p>
+<p class="text-sm text-neutral-400 mb-3"><strong class="text-emerald-400">Como verificar:</strong> a resposta deve trazer uma lista de afirmações arriscadas e o que checar; se vier "tudo certo, confie", o prompt falhou.</p>
+<pre class="codebox bg-dark-900 border border-dark-600 rounded-lg p-4 overflow-auto text-sm text-neutral-300"><code>Aja como um revisor cético do texto abaixo.
+Não reescreva. Em vez disso:
+1. Liste cada afirmação factual (número, data, nome, citação).
+2. Para cada uma, diga: "verificável?" e "como eu confirmaria?".
+3. Marque o que pode ser alucinação ou suposição minha.
 4. Termine com 1 frase: o risco mais alto se eu publicar isto sem checar.
 
 TEXTO:
@@ -503,70 +502,70 @@ TEXTO:
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Julgamento humano</h4>
+<h4 class="font-bold text-emerald-400 mb-4">✓ Julgamento humano</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Checar nêÂºmeros, datas e nomes contra a fonte.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Adaptar o tom ao seu contexto e ao seu pêÂºblico.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>SêÂ³ publicar o que vocêÂª defenderia numa reuniêÂ£o.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Checar números, datas e nomes contra a fonte.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Adaptar o tom ao seu contexto e ao seu público.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Só publicar o que você defenderia numa reunião.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Carimbo automêÂ¡tico</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ Carimbo automático</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Copiar e colar a resposta como se fosse verdade.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Acreditar na mêÂ©trica que a prêÂ³pria ferramenta vende.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Culpar "a IA" pelo erro ê¢â¬â o nome na entrega êÂ© o seu.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Copiar e colar a resposta como se fosse verdade.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Acreditar na métrica que a própria ferramenta vende.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Culpar "a IA" pelo erro — o nome na entrega é o seu.</span></li>
 </ul>
 </div>
 </div>
 <div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-2">Por que aprender</h3>
-<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t3-p3">
-            Porque para trabalho crêÂ­tico <strong class="text-emerald-400">90% das pessoas ainda preferem humanos</strong> (MIT
-            NANDA) ê¢â¬â exatamente porque alguêÂ©m precisa garantir que estêÂ¡ certo. O julgamento êÂ© o que a IA nêÂ£o
-            entrega, e êÂ© o que mantêÂ©m vocêÂª no controle.
+<p class="text-neutral-300 mb-4" data-inema-block="m1-1-t3-p3">
+            Porque para trabalho crítico <strong class="text-emerald-400">90% das pessoas ainda preferem humanos</strong> (MIT
+            NANDA) — exatamente porque alguém precisa garantir que está certo. O julgamento é o que a IA não
+            entrega, e é o que mantém você no controle.
           </p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Convincente ê¢â°Â  correto</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Convincente ≠ correto</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Checar a ground truth</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">VocêÂª êÂ© o editor</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">VocêÂª assina</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Você é o editor</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Você assina</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center justify-start gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span>
-<span class="ARCKHÉ-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center justify-start gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">○</span>
+<span aria-hidden="true" class="inema-ico-done">●</span>
+<span class="inema-label-todo">Marcar como lido</span>
+<span class="inema-label-done">Lido</span>
 </button>
 </div>
 </section>
-<!-- ===================== TOPICO 4 ê¢â¬â ENGENHARIA DE CONTEXTO (com SVG + COPY-RUN principal) ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-4" id="topico-4">
+<!-- ===================== TOPICO 4 — ENGENHARIA DE CONTEXTO (com SVG + COPY-RUN principal) ===================== -->
+<section class="mb-16" data-inema-topic="modulo-1-1#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span>
-<h2 class="text-2xl font-bold">ê°Å¸Â§Â© Engenharia de contexto</h2>
+<h2 class="text-2xl font-bold">🧩 Engenharia de contexto</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button">
-<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button">
+<span aria-hidden="true">?</span><span>Tenho dúvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p1">
-          Esta êÂ© <strong class="text-emerald-400">a maior alavanca de todas</strong>. A diferenêÂ§a entre uma resposta medêÂ­ocre
-          e uma resposta sob medida quase nunca estêÂ¡ em "saber o prompt mêÂ¡gico" ê¢â¬â estêÂ¡ no contexto que vocêÂª
-          dêÂ¡. Em vez de conversar de forma genêÂ©rica, vocêÂª alimenta a IA com informaêÂ§êÂµes reais: seus
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t4-p1">
+          Esta é <strong class="text-emerald-400">a maior alavanca de todas</strong>. A diferença entre uma resposta medíocre
+          e uma resposta sob medida quase nunca está em "saber o prompt mágico" — está no contexto que você
+          dá. Em vez de conversar de forma genérica, você alimenta a IA com informações reais: seus
           projetos, prioridades, exemplos do seu jeito de fazer, e as regras que importam.
         </p>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> O que êÂ© "engenharia de contexto"?</h3>
-<p class="text-neutral-300 text-sm">êâ° o hêÂ¡bito de <strong class="text-neutral-100">montar de propêÂ³sito as informaêÂ§êÂµes que a IA recebe junto do pedido</strong> ê¢â¬â papel, dados reais, exemplos, restriêÂ§êÂµes e formato de saêÂ­da ê¢â¬â em vez de mandar uma pergunta solta. "Engenharia" aqui nêÂ£o êÂ© programar: êÂ© organizar o que entra. A IA êÂ© têÂ£o boa quanto o contexto que vocêÂª dêÂ¡ a ela.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> O que é "engenharia de contexto"?</h3>
+<p class="text-neutral-300 text-sm">É o hábito de <strong class="text-neutral-100">montar de propósito as informações que a IA recebe junto do pedido</strong> — papel, dados reais, exemplos, restrições e formato de saída — em vez de mandar uma pergunta solta. "Engenharia" aqui não é programar: é organizar o que entra. A IA é tão boa quanto o contexto que você dá a ela.</p>
 </div>
 <!-- SVG futurista: contexto bom vs ruim (erro #17) -->
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-4 overflow-hidden">
-<svg aria-label="ComparaêÂ§êÂ£o: pergunta solta gera resposta genêÂ©rica; pedido com contexto rico (papel, dados, exemplos, formato) gera resposta sob medida" class="w-full h-auto" role="img" viewbox="0 0 1000 300">
+<svg aria-label="Comparação: pergunta solta gera resposta genérica; pedido com contexto rico (papel, dados, exemplos, formato) gera resposta sob medida" class="w-full h-auto" role="img" viewbox="0 0 1000 300">
 <defs>
 <lineargradient id="m11-grad" x1="0" x2="1" y1="0" y2="1">
 <stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop>
@@ -590,13 +589,13 @@ TEXTO:
 <text fill="#e5e7eb" font-family="Inter,sans-serif" font-size="13" text-anchor="middle" x="245" y="151">"escreva um e-mail"</text>
 <path d="M245,170 L245,212" marker-end="url(#m11-ah)" opacity="0.5" stroke="#9ca3af" stroke-width="1.8"></path>
 <rect fill="#26201a" height="46" rx="10" stroke="#9ca3af" stroke-width="2" width="190" x="150" y="214"></rect>
-<text fill="#cbd5e1" font-family="Inter,sans-serif" font-size="12.5" text-anchor="middle" x="245" y="242">resposta genêÂ©rica</text>
+<text fill="#cbd5e1" font-family="Inter,sans-serif" font-size="12.5" text-anchor="middle" x="245" y="242">resposta genérica</text>
 <!-- direita: 4 blocos de contexto (ciano) -> resultado (verde glow) -->
 <g font-family="Inter,sans-serif" font-size="12" font-weight="600">
 <g class="wf-a"><rect fill="#0e1b26" height="30" rx="8" stroke="#38bdf8" stroke-width="2" width="150" x="560" y="58"></rect><text fill="#bfe6ff" text-anchor="middle" x="635" y="78">papel + objetivo</text></g>
 <g class="wf-a"><rect fill="#0e1b26" height="30" rx="8" stroke="#38bdf8" stroke-width="2" width="150" x="560" y="96"></rect><text fill="#bfe6ff" text-anchor="middle" x="635" y="116">dados reais</text></g>
 <g class="wf-a"><rect fill="#0e1b26" height="30" rx="8" stroke="#38bdf8" stroke-width="2" width="150" x="560" y="134"></rect><text fill="#bfe6ff" text-anchor="middle" x="635" y="154">exemplo do seu jeito</text></g>
-<g class="wf-a"><rect fill="#0e1b26" height="30" rx="8" stroke="#38bdf8" stroke-width="2" width="150" x="560" y="172"></rect><text fill="#bfe6ff" text-anchor="middle" x="635" y="192">formato + restriêÂ§êÂµes</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="30" rx="8" stroke="#38bdf8" stroke-width="2" width="150" x="560" y="172"></rect><text fill="#bfe6ff" text-anchor="middle" x="635" y="192">formato + restrições</text></g>
 </g>
 <g fill="none" opacity="0.55" stroke="#38bdf8" stroke-width="1.8">
 <path d="M710,73  C780,73 800,150 840,150" marker-end="url(#m11-ahc)"></path>
@@ -610,104 +609,104 @@ TEXTO:
 </svg>
 </div>
 <p class="text-sm text-neutral-400 mb-6 px-1">
-<strong class="text-emerald-400">Como ler:</strong> êÂ  esquerda, um pedido solto entra e sai uma resposta
-          genêÂ©rica. êâ¬ direita, os quatro blocos de contexto (ciano) ê¢â¬â papel, dados reais, um exemplo do seu
-          jeito e o formato esperado ê¢â¬â convergem numa resposta sob medida (verde). <strong class="text-neutral-100">O contexto êÂ© o
-          que muda o resultado</strong>, nêÂ£o a "palavra mêÂ¡gica".
+<strong class="text-emerald-400">Como ler:</strong> à esquerda, um pedido solto entra e sai uma resposta
+          genérica. À direita, os quatro blocos de contexto (ciano) — papel, dados reais, um exemplo do seu
+          jeito e o formato esperado — convergem numa resposta sob medida (verde). <strong class="text-neutral-100">O contexto é o
+          que muda o resultado</strong>, não a "palavra mágica".
         </p>
 <!-- COPY-RUN principal do modulo (erro #30) -->
-<h3 class="text-lg font-semibold text-emerald-400 mb-3">Exemplo prêÂ¡tico (copie, troque os campos e rode)</h3>
+<h3 class="text-lg font-semibold text-emerald-400 mb-3">Exemplo prático (copie, troque os campos e rode)</h3>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
-<p class="text-sm text-neutral-400 mb-1"><strong class="text-emerald-400">Objetivo:</strong> transformar uma tarefa vaga ("me ajuda com X") num pedido com contexto que gera resposta utilizêÂ¡vel de primeira.</p>
-<p class="text-sm text-neutral-400 mb-3"><strong class="text-emerald-400">Como verificar:</strong> a resposta deve soar como vocêÂª (nêÂ£o genêÂ©rica), respeitar o formato e usar os dados que vocêÂª colou. Se vier neutra e "de manual", faltou contexto.</p>
+<p class="text-sm text-neutral-400 mb-1"><strong class="text-emerald-400">Objetivo:</strong> transformar uma tarefa vaga ("me ajuda com X") num pedido com contexto que gera resposta utilizável de primeira.</p>
+<p class="text-sm text-neutral-400 mb-3"><strong class="text-emerald-400">Como verificar:</strong> a resposta deve soar como você (não genérica), respeitar o formato e usar os dados que você colou. Se vier neutra e "de manual", faltou contexto.</p>
 <pre class="codebox bg-dark-900 border border-dark-600 rounded-lg p-4 overflow-auto text-sm text-neutral-300"><code># PAPEL
-VocêÂª êÂ© &lt;seu cargo, ex.: analista de marketing&gt; e escreve no meu lugar.
+Você é &lt;seu cargo, ex.: analista de marketing&gt; e escreve no meu lugar.
 
 # OBJETIVO
 &lt;o que eu quero, em 1 frase, ex.: um e-mail pedindo prazo extra a um cliente&gt;
 
-# CONTEXTO REAL (use isto, nêÂ£o invente)
-- PêÂºblico: &lt;quem vai ler&gt;
-- SituaêÂ§êÂ£o: &lt;o que estêÂ¡ acontecendo&gt;
-- Dados/fatos: &lt;cole nêÂºmeros, nomes, datas reais&gt;
+# CONTEXTO REAL (use isto, não invente)
+- Público: &lt;quem vai ler&gt;
+- Situação: &lt;o que está acontecendo&gt;
+- Dados/fatos: &lt;cole números, nomes, datas reais&gt;
 
 # COMO EU FALO (imite este tom)
-&lt;cole 1 exemplo curto de algo que vocêÂª jêÂ¡ escreveu&gt;
+&lt;cole 1 exemplo curto de algo que você já escreveu&gt;
 
-# RESTRIêâ¡êâ¢ES
-- Tamanho: &lt;ex.: atêÂ© 120 palavras&gt;
-- NêÂ£o usar: &lt;jargêÂ£o, promessas que nêÂ£o posso cumprir&gt;
+# RESTRIÇÕES
+- Tamanho: &lt;ex.: até 120 palavras&gt;
+- Não usar: &lt;jargão, promessas que não posso cumprir&gt;
 
-# SAêÂDA
-Entregue sêÂ³ o texto final. Depois, em 1 linha, diga o que vocêÂª assumiu.</code></pre>
+# SAÍDA
+Entregue só o texto final. Depois, em 1 linha, diga o que você assumiu.</code></pre>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica prêÂ¡tica</h3>
-<p class="text-neutral-300 text-sm">Guarde esse esqueleto num bloco de notas e reaproveite. Em poucas semanas vocêÂª terêÂ¡ um "contexto base" do seu trabalho que faz qualquer IA responder do seu jeito ê¢â¬â êÂ© o ativo que mais economiza tempo no dia a dia.</p>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica prática</h3>
+<p class="text-neutral-300 text-sm">Guarde esse esqueleto num bloco de notas e reaproveite. Em poucas semanas você terá um "contexto base" do seu trabalho que faz qualquer IA responder do seu jeito — é o ativo que mais economiza tempo no dia a dia.</p>
 </div>
 <div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-2">Por que aprender</h3>
-<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t4-p2">
-            Porque a causa raiz que o MIT identificou para tantos projetos de IA falharem êÂ© a
-            <strong class="text-emerald-400">"lacuna de aprendizado"</strong>: a ferramenta esquece o contexto e exige que vocêÂª
-            o forneêÂ§a toda vez. Quem domina engenharia de contexto contorna exatamente esse gargalo ê¢â¬â e
+<p class="text-neutral-300 mb-4" data-inema-block="m1-1-t4-p2">
+            Porque a causa raiz que o MIT identificou para tantos projetos de IA falharem é a
+            <strong class="text-emerald-400">"lacuna de aprendizado"</strong>: a ferramenta esquece o contexto e exige que você
+            o forneça toda vez. Quem domina engenharia de contexto contorna exatamente esse gargalo — e
             extrai da mesma IA um resultado muito melhor que o vizinho.
           </p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Dado real &gt; prompt genêÂ©rico</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Exemplo &gt; instruêÂ§êÂ£o vaga</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Dado real &gt; prompt genérico</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Exemplo &gt; instrução vaga</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Papel + formato</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Contexto base reutilizêÂ¡vel</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Contexto base reutilizável</p></div>
 </div>
 <!-- Checagem leve opcional (camada v2) -->
-<div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-1#q1">
-<p class="ARCKHÉ-check__q font-medium mb-4">Auto-recuperaêÂ§êÂ£o (opcional): qual destes êÂ© o melhor uso de engenharia de contexto?</p>
-<div class="ARCKHÉ-check__options ARCKHÉ-check-options space-y-2">
-<button class="ARCKHÉ-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Descobrir a "palavra mêÂ¡gica" que faz a IA acertar.</button>
-<button class="ARCKHÉ-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Dar papel, dados reais, um exemplo do seu jeito e o formato de saêÂ­da.</button>
-<button class="ARCKHÉ-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Escrever o prompt mais longo possêÂ­vel, com tudo que vier êÂ  cabeêÂ§a.</button>
+<div class="inema-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-1-1#q1">
+<p class="inema-check__q font-medium mb-4">Auto-recuperação (opcional): qual destes é o melhor uso de engenharia de contexto?</p>
+<div class="inema-check__options inema-check-options space-y-2">
+<button class="inema-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Descobrir a "palavra mágica" que faz a IA acertar.</button>
+<button class="inema-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Dar papel, dados reais, um exemplo do seu jeito e o formato de saída.</button>
+<button class="inema-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Escrever o prompt mais longo possível, com tudo que vier à cabeça.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center justify-start gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span>
-<span class="ARCKHÉ-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center justify-start gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">○</span>
+<span aria-hidden="true" class="inema-ico-done">●</span>
+<span class="inema-label-todo">Marcar como lido</span>
+<span class="inema-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 5 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-5" id="topico-5">
+<section class="mb-16" data-inema-topic="modulo-1-1#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">5</span>
-<h2 class="text-2xl font-bold">ê°Å¸âÂ Trabalhar por iteraêÂ§êÂ£o</h2>
+<h2 class="text-2xl font-bold">🔁 Trabalhar por iteração</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button">
-<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button">
+<span aria-hidden="true">?</span><span>Tenho dúvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p1">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t5-p1">
           Pare de tentar acertar tudo na primeira tentativa. Com IA, a velocidade vem do
-          <strong class="text-emerald-400">ciclo curto</strong>: faêÂ§a um rascunho rêÂ¡pido, teste, veja o que estêÂ¡ errado, corrija e
-          repita. Cada volta te ensina o que pedir melhor na prêÂ³xima. êâ° o oposto de ficar paralisado
+          <strong class="text-emerald-400">ciclo curto</strong>: faça um rascunho rápido, teste, veja o que está errado, corrija e
+          repita. Cada volta te ensina o que pedir melhor na próxima. É o oposto de ficar paralisado
           buscando o prompt perfeito.
         </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-emerald-400 mb-2">O que êÂ©</h3>
-<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t5-p0">
+<h3 class="text-lg font-semibold text-emerald-400 mb-2">O que é</h3>
+<p class="text-neutral-300" data-inema-block="m1-1-t5-p0">
             Tratar o trabalho como um <strong class="text-neutral-100">loop</strong> em vez de uma linha reta: rascunhar,
-            testar, avaliar e corrigir, repetindo. Cada volta aproveita o que vocêÂª aprendeu na anterior ê¢â¬â vocêÂª
-            nêÂ£o recomeêÂ§a do zero, vocêÂª melhora a versêÂ£o que jêÂ¡ tem.
+            testar, avaliar e corrigir, repetindo. Cada volta aproveita o que você aprendeu na anterior — você
+            não recomeça do zero, você melhora a versão que já tem.
           </p>
 </div>
 <!-- SVG: ciclo de iteracao -->
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-4 overflow-hidden">
-<svg aria-label="Ciclo de iteraêÂ§êÂ£o: rascunhar, testar, avaliar e corrigir, voltando ao rascunho ê¢â¬â cada volta melhora o resultado" class="w-full h-auto" role="img" viewbox="0 0 900 230">
+<svg aria-label="Ciclo de iteração: rascunhar, testar, avaliar e corrigir, voltando ao rascunho — cada volta melhora o resultado" class="w-full h-auto" role="img" viewbox="0 0 900 230">
 <defs>
 <filter height="180%" id="m11i-glow" width="180%" x="-40%" y="-40%">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
@@ -732,88 +731,88 @@ Entregue sêÂ³ o texto final. Depois, em 1 linha, diga o que vocêÂª ass
 </g>
 <!-- volta (ciano) -->
 <path d="M645,138 C645,205 240,205 135,150" fill="none" marker-end="url(#m11i-ahc)" opacity="0.55" stroke="#38bdf8" stroke-dasharray="7 6" stroke-width="1.8"></path>
-<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="400" y="222">volta ao rascunho ê¢â¬â melhor a cada ciclo</text>
+<text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="400" y="222">volta ao rascunho — melhor a cada ciclo</text>
 </svg>
 </div>
 <p class="text-sm text-neutral-400 mb-6 px-1">
-<strong class="text-emerald-400">Como ler:</strong> o trabalho nêÂ£o êÂ© uma linha reta atêÂ© a perfeiêÂ§êÂ£o ê¢â¬â êÂ© um
-          <strong class="text-neutral-100">loop</strong>. A seta ciano de volta êÂ© o segredo: cada volta carrega o que vocêÂª aprendeu e
-          deixa o prêÂ³ximo rascunho melhor. Ciclo curto vence tentativa perfeita.
+<strong class="text-emerald-400">Como ler:</strong> o trabalho não é uma linha reta até a perfeição — é um
+          <strong class="text-neutral-100">loop</strong>. A seta ciano de volta é o segredo: cada volta carrega o que você aprendeu e
+          deixa o próximo rascunho melhor. Ciclo curto vence tentativa perfeita.
         </p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Iterar</h4>
+<h4 class="font-bold text-emerald-400 mb-4">✓ Iterar</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Entregar um rascunho "bom o bastante" e melhorar com feedback.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Dizer êÂ  IA o que ficou ruim e pedir sêÂ³ a correêÂ§êÂ£o.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Tratar erro como informaêÂ§êÂ£o, nêÂ£o como fracasso.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Entregar um rascunho "bom o bastante" e melhorar com feedback.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Dizer à IA o que ficou ruim e pedir só a correção.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Tratar erro como informação, não como fracasso.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Paralisia</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ Paralisia</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Reescrever o prompt 10 vezes antes de testar uma vez.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Esperar a versêÂ£o perfeita para mostrar a alguêÂ©m.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>RecomeêÂ§ar do zero a cada ajuste, em vez de corrigir.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Reescrever o prompt 10 vezes antes de testar uma vez.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Esperar a versão perfeita para mostrar a alguém.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Recomeçar do zero a cada ajuste, em vez de corrigir.</span></li>
 </ul>
 </div>
 </div>
 <div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-2">Por que aprender</h3>
-<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t5-p2">
-            Porque a IA torna o ciclo curto barato ê¢â¬â gerar a prêÂ³xima versêÂ£o custa segundos. Quem trabalha por
-            iteraêÂ§êÂ£o aproveita isso; quem busca a perfeiêÂ§êÂ£o inicial joga essa vantagem fora. O resultado bom
-            <strong class="text-emerald-400">emerge das voltas</strong>, nêÂ£o da primeira tacada.
+<p class="text-neutral-300 mb-4" data-inema-block="m1-1-t5-p2">
+            Porque a IA torna o ciclo curto barato — gerar a próxima versão custa segundos. Quem trabalha por
+            iteração aproveita isso; quem busca a perfeição inicial joga essa vantagem fora. O resultado bom
+            <strong class="text-emerald-400">emerge das voltas</strong>, não da primeira tacada.
           </p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Rascunho &gt; perfeiêÂ§êÂ£o</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Rascunho &gt; perfeição</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Ciclo curto</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Erro = informaêÂ§êÂ£o</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Feedback vira correêÂ§êÂ£o</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Erro = informação</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Feedback vira correção</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center justify-start gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span>
-<span class="ARCKHÉ-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center justify-start gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">○</span>
+<span aria-hidden="true" class="inema-ico-done">●</span>
+<span class="inema-label-todo">Marcar como lido</span>
+<span class="inema-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 6 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-6" id="topico-6">
+<section class="mb-16" data-inema-topic="modulo-1-1#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span>
-<h2 class="text-2xl font-bold">ê¢Å¡â¢ê¯Â¸Â Automatizar tarefas previsêÂ­veis</h2>
+<h2 class="text-2xl font-bold">⚙️ Automatizar tarefas previsíveis</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button">
-<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button">
+<span aria-hidden="true">?</span><span>Tenho dúvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p1">
-          Olhe sua semana e marque o que êÂ© <strong class="text-emerald-400">repetitivo e previsêÂ­vel</strong>: o mesmo relatêÂ³rio,
-          a mesma resposta padrêÂ£o, a mesma planilha. Isso êÂ© candidato a automaêÂ§êÂ£o. Mas tem uma parte que
-          quase ninguêÂ©m ensina: <strong class="text-neutral-100">saber quando NêÆO usar IA</strong>. Se a tarefa segue uma regra
-          fixa, uma automaêÂ§êÂ£o simples êÂ© mais barata, mais confiêÂ¡vel e mais fêÂ¡cil de auditar que IA.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t6-p1">
+          Olhe sua semana e marque o que é <strong class="text-emerald-400">repetitivo e previsível</strong>: o mesmo relatório,
+          a mesma resposta padrão, a mesma planilha. Isso é candidato a automação. Mas tem uma parte que
+          quase ninguém ensina: <strong class="text-neutral-100">saber quando NÃO usar IA</strong>. Se a tarefa segue uma regra
+          fixa, uma automação simples é mais barata, mais confiável e mais fácil de auditar que IA.
         </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-emerald-400 mb-2">O que êÂ©</h3>
-<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t6-p0">
-            Dois movimentos juntos: <strong class="text-neutral-100">identificar o que êÂ© repetitivo e previsêÂ­vel</strong> para tirar
-            do seu prato, e <strong class="text-neutral-100">escolher a ferramenta certa</strong> para cada caso ê¢â¬â êÂ s vezes uma regra
-            simples, êÂ s vezes a IA. Automatizar bem êÂ© tanto saber usar IA quanto saber quando ela êÂ© exagero.
+<h3 class="text-lg font-semibold text-emerald-400 mb-2">O que é</h3>
+<p class="text-neutral-300" data-inema-block="m1-1-t6-p0">
+            Dois movimentos juntos: <strong class="text-neutral-100">identificar o que é repetitivo e previsível</strong> para tirar
+            do seu prato, e <strong class="text-neutral-100">escolher a ferramenta certa</strong> para cada caso — às vezes uma regra
+            simples, às vezes a IA. Automatizar bem é tanto saber usar IA quanto saber quando ela é exagero.
           </p>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Regra fixa vs. IA</h3>
-<p class="text-neutral-300 text-sm">Uma <strong class="text-neutral-100">"automaêÂ§êÂ£o simples"</strong> êÂ© uma sequêÂªncia de passos fixos (ex.: "toda 6êÂª-feira, pegue a planilha, some a coluna C e envie por e-mail"). NêÂ£o pensa, nêÂ£o erra por criatividade, custa quase nada. Use IA quando a tarefa tem <strong class="text-neutral-100">ambiguidade</strong> ê¢â¬â texto livre, julgamento, casos que variam. Tarefa determinêÂ­stica ê¢â â regra. Tarefa ambêÂ­gua ê¢â â IA.</p>
+<h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">💡</span> Regra fixa vs. IA</h3>
+<p class="text-neutral-300 text-sm">Uma <strong class="text-neutral-100">"automação simples"</strong> é uma sequência de passos fixos (ex.: "toda 6ª-feira, pegue a planilha, some a coluna C e envie por e-mail"). Não pensa, não erra por criatividade, custa quase nada. Use IA quando a tarefa tem <strong class="text-neutral-100">ambiguidade</strong> — texto livre, julgamento, casos que variam. Tarefa determinística → regra. Tarefa ambígua → IA.</p>
 </div>
 <!-- Fluxo de decisao (visual) -->
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-4 overflow-hidden">
-<svg aria-label="Fluxo de decisêÂ£o: a tarefa sempre segue a mesma regra? Sim, use automaêÂ§êÂ£o simples; nêÂ£o, use IA com revisêÂ£o humana" class="w-full h-auto" role="img" viewbox="0 0 900 260">
+<svg aria-label="Fluxo de decisão: a tarefa sempre segue a mesma regra? Sim, use automação simples; não, use IA com revisão humana" class="w-full h-auto" role="img" viewbox="0 0 900 260">
 <defs>
 <filter height="180%" id="m11d-glow" width="180%" x="-40%" y="-40%">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
@@ -832,144 +831,144 @@ Entregue sêÂ³ o texto final. Depois, em 1 linha, diga o que vocêÂª ass
 <path d="M280,118 C360,100 400,90 470,90" fill="none" marker-end="url(#m11d-ah)" opacity="0.7" stroke="#7bc96f" stroke-width="2"></path>
 <text fill="#7bc96f" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="375" y="84">sim</text>
 <rect fill="#1f2937" height="56" rx="12" stroke="#7bc96f" stroke-width="2" width="360" x="470" y="62"></rect>
-<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="650" y="86">AutomaêÂ§êÂ£o simples (regra fixa)</text>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="650" y="105">barata êÂ· confiêÂ¡vel êÂ· auditêÂ¡vel</text>
+<text fill="#a7f3d0" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="650" y="86">Automação simples (regra fixa)</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="650" y="105">barata · confiável · auditável</text>
 <!-- NAO -->
 <path d="M280,142 C360,160 400,170 470,170" fill="none" marker-end="url(#m11d-ah)" opacity="0.7" stroke="#e07a5f" stroke-width="2"></path>
-<text fill="#e07a5f" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="375" y="186">nêÂ£o (ambêÂ­gua)</text>
+<text fill="#e07a5f" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="375" y="186">não (ambígua)</text>
 <g filter="url(#m11d-glow)"><rect fill="#0e2018" height="56" rx="12" stroke="#34d399" stroke-width="2" width="360" x="470" y="146"></rect></g>
-<text fill="#34d399" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="650" y="170">IA + revisêÂ£o humana</text>
-<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="650" y="189">texto livre êÂ· julgamento êÂ· casos que variam</text>
+<text fill="#34d399" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="650" y="170">IA + revisão humana</text>
+<text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="650" y="189">texto livre · julgamento · casos que variam</text>
 </svg>
 </div>
 <p class="text-sm text-neutral-400 mb-6 px-1">
 <strong class="text-emerald-400">Como ler:</strong> antes de "jogar IA no problema", pergunte se a tarefa segue
-          sempre a mesma regra. Se <strong class="text-neutral-100">sim</strong>, automaêÂ§êÂ£o simples resolve mais barato. Se a tarefa êÂ©
-          <strong class="text-neutral-100">ambêÂ­gua</strong>, aêÂ­ a IA brilha ê¢â¬â sempre com revisêÂ£o humana.
+          sempre a mesma regra. Se <strong class="text-neutral-100">sim</strong>, automação simples resolve mais barato. Se a tarefa é
+          <strong class="text-neutral-100">ambígua</strong>, aí a IA brilha — sempre com revisão humana.
         </p>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> Por que isso importa (dado)</h3>
-<p class="text-neutral-300 text-sm">O Gartner prevêÂª que <strong>40%+ dos projetos de IA agêÂªntica serêÂ£o cancelados atêÂ© 2027</strong> ê¢â¬â por custo crescente e valor incerto (êÂ© uma previsêÂ£o, nêÂ£o um fato consolidado). TraduêÂ§êÂ£o prêÂ¡tica: jogar IA em tudo, inclusive no que uma regra simples resolveria, êÂ© caro e arriscado. Escolher a ferramenta certa para cada tarefa êÂ© parte do ofêÂ­cio.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📊</span> Por que isso importa (dado)</h3>
+<p class="text-neutral-300 text-sm">O Gartner prevê que <strong>40%+ dos projetos de IA agêntica serão cancelados até 2027</strong> — por custo crescente e valor incerto (é uma previsão, não um fato consolidado). Tradução prática: jogar IA em tudo, inclusive no que uma regra simples resolveria, é caro e arriscado. Escolher a ferramenta certa para cada tarefa é parte do ofício.</p>
 </div>
 <div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-2">Por que aprender</h3>
-<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t6-p2">
-            Porque automaêÂ§êÂ£o bem escolhida devolve horas da sua semana para o trabalho que importa ê¢â¬â e
-            <strong class="text-emerald-400">saber a hora de nêÂ£o usar IA</strong> evita custo, risco e fragilidade. Maturidade com IA
-            êÂ© tanto usar quanto recusar quando nêÂ£o compensa.
+<p class="text-neutral-300 mb-4" data-inema-block="m1-1-t6-p2">
+            Porque automação bem escolhida devolve horas da sua semana para o trabalho que importa — e
+            <strong class="text-emerald-400">saber a hora de não usar IA</strong> evita custo, risco e fragilidade. Maturidade com IA
+            é tanto usar quanto recusar quando não compensa.
           </p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">PrevisêÂ­vel ê¢â â regra</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">AmbêÂ­guo ê¢â â IA</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Previsível → regra</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Ambíguo → IA</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Menos custo, menos risco</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Recusar tambêÂ©m êÂ© skill</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Recusar também é skill</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center justify-start gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span>
-<span class="ARCKHÉ-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center justify-start gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">○</span>
+<span aria-hidden="true" class="inema-ico-done">●</span>
+<span class="inema-label-todo">Marcar como lido</span>
+<span class="inema-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== TOPICO 7 ===================== -->
-<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-7" id="topico-7">
+<section class="mb-16" data-inema-topic="modulo-1-1#topico-7" id="topico-7">
 <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">7</span>
-<h2 class="text-2xl font-bold">ê°Å¸âºÂ¡ê¯Â¸Â Criar seguranêÂ§a profissional e financeira</h2>
+<h2 class="text-2xl font-bold">🛡️ Criar segurança profissional e financeira</h2>
 </div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" type="button">
-<span aria-hidden="true">?</span><span>Tenho dêÂºvida</span>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" type="button">
+<span aria-hidden="true">?</span><span>Tenho dúvida</span>
 </button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t7-p1">
-          Os seis hêÂ¡bitos anteriores te deixam mais produtivo. Este transforma produtividade em
-          <strong class="text-emerald-400">seguranêÂ§a</strong>. A ideia: usar IA para construir novas fontes de renda em torno de
-          uma êÂ¡rea que vocêÂª jêÂ¡ domina, reduzindo a dependêÂªncia de um êÂºnico emprego. Produtividade que fica
-          sêÂ³ na empresa some se o emprego some; produtividade que vira ativo seu, nêÂ£o.
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t7-p1">
+          Os seis hábitos anteriores te deixam mais produtivo. Este transforma produtividade em
+          <strong class="text-emerald-400">segurança</strong>. A ideia: usar IA para construir novas fontes de renda em torno de
+          uma área que você já domina, reduzindo a dependência de um único emprego. Produtividade que fica
+          só na empresa some se o emprego some; produtividade que vira ativo seu, não.
         </p>
 <div class="bg-gradient-to-br from-emerald-900/30 to-dark-800 rounded-xl border border-emerald-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-emerald-400 mb-2">O que êÂ©</h3>
-<p class="text-neutral-300" data-ARCKHÉ-block="m1-1-t7-p2">
-            Usar a alavanca da IA para criar <strong class="text-neutral-100">opcionalidade</strong>: um serviêÂ§o paralelo, um produto
-            digital, uma consultoria pequena, um conteêÂºdo que gera renda. NêÂ£o êÂ© "largar tudo" ê¢â¬â êÂ© construir,
-            aos poucos, algo que dependa de vocêÂª e nêÂ£o sêÂ³ de um êÂºnico contracheque.
+<h3 class="text-lg font-semibold text-emerald-400 mb-2">O que é</h3>
+<p class="text-neutral-300" data-inema-block="m1-1-t7-p2">
+            Usar a alavanca da IA para criar <strong class="text-neutral-100">opcionalidade</strong>: um serviço paralelo, um produto
+            digital, uma consultoria pequena, um conteúdo que gera renda. Não é "largar tudo" — é construir,
+            aos poucos, algo que dependa de você e não só de um único contracheque.
           </p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
-<h4 class="font-bold text-emerald-400 mb-4">ê¢Åâ Construir seguranêÂ§a</h4>
+<h4 class="font-bold text-emerald-400 mb-4">✓ Construir segurança</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Empacotar o que vocêÂª sabe num serviêÂ§o ou produto pequeno.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>Usar IA para fazer sozinho o que antes exigia um time.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">ê¢Åâ</span><span>ComeêÂ§ar pequeno, ao lado do emprego, e iterar.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Empacotar o que você sabe num serviço ou produto pequeno.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Usar IA para fazer sozinho o que antes exigia um time.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Começar pequeno, ao lado do emprego, e iterar.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Armadilhas</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ Armadilhas</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Cair em "renda passiva mêÂ¡gica com IA" (grift clêÂ¡ssico).</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Largar o emprego antes de validar qualquer renda.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Construir num assunto que vocêÂª nêÂ£o domina de verdade.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Cair em "renda passiva mágica com IA" (grift clássico).</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Largar o emprego antes de validar qualquer renda.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Construir num assunto que você não domina de verdade.</span></li>
 </ul>
 </div>
 </div>
 <div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-2">Por que aprender</h3>
-<p class="text-neutral-300 mb-4" data-ARCKHÉ-block="m1-1-t7-p3">
-            Porque o mercado estêÂ¡ em movimento: o WEF projeta <strong class="text-emerald-400">+78 milhêÂµes de empregos
-            lêÂ­quidos</strong> atêÂ© 2030, mas com <strong class="text-neutral-100">22% dos empregos atuais</strong> sofrendo disrupêÂ§êÂ£o e
-            ~39% das habilidades mudando. Nesse cenêÂ¡rio, ter mais de uma perna onde se apoiar nêÂ£o êÂ© luxo ê¢â¬â êÂ©
-            prudêÂªncia. A IA baixou o custo de construir essa segunda perna.
+<p class="text-neutral-300 mb-4" data-inema-block="m1-1-t7-p3">
+            Porque o mercado está em movimento: o WEF projeta <strong class="text-emerald-400">+78 milhões de empregos
+            líquidos</strong> até 2030, mas com <strong class="text-neutral-100">22% dos empregos atuais</strong> sofrendo disrupção e
+            ~39% das habilidades mudando. Nesse cenário, ter mais de uma perna onde se apoiar não é luxo — é
+            prudência. A IA baixou o custo de construir essa segunda perna.
           </p>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸âÅ </span> Por que isso importa (dado)</h3>
-<p class="text-neutral-300 text-sm"><strong>+78M empregos lêÂ­quidos</strong> atêÂ© 2030 (170M criados, 92M deslocados), <strong>22% dos empregos</strong> em disrupêÂ§êÂ£o e <strong>~39% das habilidades</strong> mudando (WEF Future of Jobs 2025). A mudanêÂ§a cria oportunidade para quem se posiciona ê¢â¬â e risco para quem depende de uma fonte sêÂ³.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📊</span> Por que isso importa (dado)</h3>
+<p class="text-neutral-300 text-sm"><strong>+78M empregos líquidos</strong> até 2030 (170M criados, 92M deslocados), <strong>22% dos empregos</strong> em disrupção e <strong>~39% das habilidades</strong> mudando (WEF Future of Jobs 2025). A mudança cria oportunidade para quem se posiciona — e risco para quem depende de uma fonte só.</p>
 </div>
 <h3 class="text-lg font-semibold text-emerald-400 mb-3">Conceitos-chave</h3>
 <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Renda mêÂºltipla</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Ativo prêÂ³prio</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Renda múltipla</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Ativo próprio</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Opcionalidade</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">ComeêÂ§ar pequeno</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-center"><p class="text-sm font-semibold text-neutral-100">Começar pequeno</p></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center justify-start gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span>
-<span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span>
-<span class="ARCKHÉ-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center justify-start gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">○</span>
+<span aria-hidden="true" class="inema-ico-done">●</span>
+<span class="inema-label-todo">Marcar como lido</span>
+<span class="inema-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- ===================== RESUMO DO MODULO ===================== -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸ÂÂ</span> Resumo do mêÂ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🏁</span> Resumo do módulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">IA êÂ© ofêÂ­cio, nêÂ£o mêÂ¡gica</strong><span class="text-neutral-400"> - qualquer êÂ¡rea usa IA na prêÂ³pria tarefa, sem virar têÂ©cnico.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Vire a referêÂªncia</strong><span class="text-neutral-400"> - resolva problemas reais com IA antes dos outros e torne isso visêÂ­vel.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Julgamento humano sempre</strong><span class="text-neutral-400"> - convincente ê¢â°Â  correto; vocêÂª revisa, adapta e assina.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Contexto êÂ© a maior alavanca</strong><span class="text-neutral-400"> - dados reais e exemplos &gt; "prompt mêÂ¡gico".</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Iterar &gt; perfeiêÂ§êÂ£o</strong><span class="text-neutral-400"> - ciclo curto: rascunhar, testar, corrigir, repetir.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Automatizar com critêÂ©rio</strong><span class="text-neutral-400"> - previsêÂ­vel ê¢â â regra; ambêÂ­guo ê¢â â IA. E saber recusar.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Produtividade vira seguranêÂ§a</strong><span class="text-neutral-400"> - construir renda e opcionalidade em torno do que vocêÂª domina.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">IA é ofício, não mágica</strong><span class="text-neutral-400"> - qualquer área usa IA na própria tarefa, sem virar técnico.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Vire a referência</strong><span class="text-neutral-400"> - resolva problemas reais com IA antes dos outros e torne isso visível.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Julgamento humano sempre</strong><span class="text-neutral-400"> - convincente ≠ correto; você revisa, adapta e assina.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Contexto é a maior alavanca</strong><span class="text-neutral-400"> - dados reais e exemplos &gt; "prompt mágico".</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Iterar &gt; perfeição</strong><span class="text-neutral-400"> - ciclo curto: rascunhar, testar, corrigir, repetir.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Automatizar com critério</strong><span class="text-neutral-400"> - previsível → regra; ambíguo → IA. E saber recusar.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Produtividade vira segurança</strong><span class="text-neutral-400"> - construir renda e opcionalidade em torno do que você domina.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-emerald-400 mb-2">PrêÂ³ximo passo:</h3>
-<p class="text-neutral-300">Trilha 2 êÂ· <strong>Ser insubstituêÂ­vel</strong> ê¢â¬â as habilidades humanas que a IA nêÂ£o substitui. Alavancar com IA sem isso êÂ© meio caminho; juntos, formam a qualificaêÂ§êÂ£o completa.</p>
+<h3 class="font-semibold text-emerald-400 mb-2">Próximo passo:</h3>
+<p class="text-neutral-300">Trilha 2 · <strong>Ser insubstituível</strong> — as habilidades humanas que a IA não substitui. Alavancar com IA sem isso é meio caminho; juntos, formam a qualificação completa.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">
-              ê¢â Â Voltar para a Trilha 1
+              ← Voltar para a Trilha 1
             </a>
 <a class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition-colors" href="../trilha2/index.html">
-              Trilha 2 êÂ· Ser insubstituêÂ­vel ê¢â â
+              Trilha 2 · Ser insubstituível →
             </a>
 </div>
 </div>
@@ -978,7 +977,7 @@ Entregue sêÂ³ o texto final. Depois, em 1 linha, diga o que vocêÂª ass
 </div>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>O Caminho Certo da IA êÂ· qualificaêÂ§êÂ£o real em IA êÂ· <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a> êÂ· 2026</p>
+<p>O Caminho Certo da IA · qualificação real em IA · <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-caminho-certo-da-ia" rel="noopener" target="_blank">ARCKHÉ AI.CLUB</a> · 2026</p>
 </div>
 </footer>
 <!-- ===================== JS-NUCLEO v1 ===================== -->
@@ -1001,25 +1000,25 @@ Entregue sêÂ³ o texto final. Depois, em 1 linha, diga o que vocêÂª ass
       localStorage.setItem('theme', isDark ? 'dark' : 'light');
       htmlEl.style.colorScheme = isDark ? 'dark' : 'light';
       try {
-        if (window.ARCKHÉ && ARCKHÉ.setPref) ARCKHÉ.setPref('theme', isDark ? 'ARCKHÉ-dark' : 'claro');
+        if (window.ARCKHÉ AI && ARCKHÉ AI.setPref) ARCKHÉ AI.setPref('theme', isDark ? 'inema-dark' : 'claro');
       } catch (e) {}
     });
   </script>
-<!-- ===================== BLOCO VERBATIM 3 ê¢â¬â Init ===================== -->
+<!-- ===================== BLOCO VERBATIM 3 — Init ===================== -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
-      window.ARCKHÉ.init();
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === 'function') {
+      window.ARCKHÉ AI.init();
     }
     // Checagem leve opcional do topico 4
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-1-1#q1', {
+      if (window.ARCKHÉ AI && ARCKHÉ AI.registerCheck) {
+        ARCKHÉ AI.registerCheck('modulo-1-1#q1', {
           answer: 1,
           explain: {
-            0: 'NêÂ£o existe "palavra mêÂ¡gica" ê¢â¬â o que muda o resultado êÂ© o contexto que vocêÂª fornece, nêÂ£o um truque secreto.',
-            1: 'Isso. Papel + dados reais + exemplo do seu jeito + formato de saêÂ­da êÂ© exatamente engenharia de contexto.',
-            2: 'Tamanho nêÂ£o êÂ© qualidade. Despejar tudo sem estrutura confunde a IA; o que vale êÂ© contexto relevante e organizado.'
+            0: 'Não existe "palavra mágica" — o que muda o resultado é o contexto que você fornece, não um truque secreto.',
+            1: 'Isso. Papel + dados reais + exemplo do seu jeito + formato de saída é exatamente engenharia de contexto.',
+            2: 'Tamanho não é qualidade. Despejar tudo sem estrutura confunde a IA; o que vale é contexto relevante e organizado.'
           }
         });
       }
